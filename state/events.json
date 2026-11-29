@@ -999,7 +999,7 @@
    "@wwaikz"
   ],
   "first_seen": "2026-11-19T12:23:22.077606+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-29T04:11:22.117274+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -3927,7 +3927,7 @@
    "Opportunity Desk"
   ],
   "first_seen": "2026-11-20T12:14:51.279793+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-29T04:11:22.117274+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -4385,7 +4385,7 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-11-21T04:10:39.090643+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-29T04:11:22.117274+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -4439,7 +4439,7 @@
    "Opportunities for Youth"
   ],
   "first_seen": "2026-11-21T04:10:39.097371+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-29T04:11:22.117274+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -5867,7 +5867,7 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-11-23T04:10:20.244659+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-29T04:11:22.117274+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -6448,7 +6448,7 @@
    "@astana_hub"
   ],
   "first_seen": "2026-11-24T13:12:26.235555+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-29T04:11:22.117274+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -8023,7 +8023,7 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-11-26T04:11:04.431831+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-29T04:11:22.117274+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -8695,7 +8695,7 @@
    "Opportunity Desk"
   ],
   "first_seen": "2026-11-27T04:11:16.068883+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-29T04:11:22.117274+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -8781,7 +8781,7 @@
    "@startupchoyxona"
   ],
   "first_seen": "2026-11-27T13:10:08.148313+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-29T04:11:22.117274+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -9089,9 +9089,10 @@
    "@hackathonsrus"
   ],
   "first_seen": "2026-11-28T13:11:13.519312+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-29T04:11:22.117274+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Uzum Future Makers — идеатон и вайбкодинг",
@@ -9225,6 +9226,287 @@
   ],
   "first_seen": "2026-11-28T13:11:13.561293+00:00",
   "sent_at": "dupe",
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Heidelberg Laureate Forum 2027",
+  "kind": "forum",
+  "summary": "Это полностью финансируемый 8-дневный международный форум в Германии для студентов бакалавриата, магистратуры, докторантуры и постдоков, который покрывает все расходы на поездку и участие.",
+  "city": "Германия",
+  "online": false,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-02-11",
+  "who": "Студенты бакалавриата, магистратуры, докторантуры, постдоки",
+  "prize": "Полностью оплачиваемая поездка (авиабилеты, проживание, питание, стипендия, страховка)",
+  "flags": [],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Полностью оплачиваемая поездка за рубеж, что соответствует запросу пользователя. Форум предоставляет ценный опыт и не имеет ограничений по гражданству.",
+  "link": "https://opportunitiescorners.com/heidelberg-laureate-forum-2027/",
+  "post_url": "https://t.me/mentoria_organization/841",
+  "source": "@mentoria_organization",
+  "id": "d0bf908edc",
+  "sources": [
+   "@mentoria_organization"
+  ],
+  "first_seen": "2026-11-29T04:11:17.043376+00:00",
+  "sent_at": "2026-11-29T04:11:22.117274+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
+ },
+ {
+  "title": "Buildsgiving - Lovable Build Event",
+  "kind": "hackathon",
+  "summary": "Это хакатон, организованный Women in Computer Science @ De Anza, с темой, дружелюбной для новичков.",
+  "city": "Cupertino",
+  "online": false,
+  "start_date": "2026-11-28",
+  "end_date": "2026-11-29",
+  "deadline": "2026-11-29",
+  "who": "Все желающие",
+  "prize": "$ 0",
+  "flags": [],
+  "is_freebie": false,
+  "score": 0,
+  "why": "Мероприятие только по приглашению и проходит очно в США, что не подходит пользователю.",
+  "link": "",
+  "post_url": "https://buildsgiving.devpost.com/",
+  "source": "Devpost",
+  "id": "500fdce6fe",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-11-29T04:11:17.064194+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "HackSheffield11",
+  "kind": "hackathon",
+  "summary": "Это хакатон от Sheffield CompSoc с темами, дружелюбными для новичков и направленными на социальное благо.",
+  "city": "Sheffield",
+  "online": false,
+  "start_date": "2026-11-28",
+  "end_date": "2026-11-29",
+  "deadline": "2026-11-29",
+  "who": "Все желающие",
+  "prize": "£ 0",
+  "flags": [],
+  "is_freebie": false,
+  "score": 0,
+  "why": "Мероприятие только по приглашению и проходит очно в Великобритании, что не подходит пользователю.",
+  "link": "",
+  "post_url": "https://hacksheffield11.devpost.com/",
+  "source": "Devpost",
+  "id": "0b1f0e74db",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-11-29T04:11:17.073825+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "WHAT THE HACK 2026",
+  "kind": "hackathon",
+  "summary": "Это хакатон с призовым фондом $1,900, посвященный дизайну, IoT и социальному благу.",
+  "city": "SUTD",
+  "online": false,
+  "start_date": "2026-11-28",
+  "end_date": "2026-11-29",
+  "deadline": "2026-11-29",
+  "who": "Все желающие",
+  "prize": "$ 1,900",
+  "flags": [],
+  "is_freebie": false,
+  "score": 4,
+  "why": "Хакатон с призами, но дедлайн сегодня и проходит очно в Сингапуре, что требует оплаты дороги.",
+  "link": "",
+  "post_url": "https://what-the-hack-2026.devpost.com/",
+  "source": "Devpost",
+  "id": "e76e99b0bf",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-11-29T04:11:17.084504+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "2027 Chase Leadership Development Program in the USA: Full-Time Analyst Opportunity in Communications at JPMorgan Chase",
+  "kind": "internship",
+  "summary": "Оплачиваемая программа развития лидерства для начинающих специалистов в области коммуникаций в JPMorgan Chase в США.",
+  "city": "New York Metro, Columbus",
+  "online": false,
+  "start_date": "2027-03-01",
+  "end_date": "",
+  "deadline": "",
+  "who": "Недавние выпускники или специалисты на ранних этапах карьеры",
+  "prize": "Оплачиваемая стажировка",
+  "flags": [
+   "country_only",
+   "sales_hr"
+  ],
+  "is_freebie": false,
+  "score": 0,
+  "why": "Программа предназначена только для граждан или резидентов США и проходит очно, что не подходит пользователю.",
+  "link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808935/apply/email",
+  "post_url": "https://opportunitiesforyouth.org/2026/11/28/2027-chase-leadership-development-program-in-the-usa-full-time-analyst-opportunity-in-communications-at-jpmorgan-chase/",
+  "source": "Opportunities for Youth",
+  "id": "b7f5f1a3a1",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-11-29T04:11:17.109094+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "FATE Foundation Youth Entrepreneurship Incubation Programme (YEIP) 2027",
+  "kind": "startup",
+  "summary": "Это бесплатная программа инкубации для молодых предпринимателей, которая предоставляет финансовую грамотность, бизнес-навыки, наставничество и финансирование для создания бизнеса.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-01-16",
+  "who": "Молодые предприниматели из Нигерии 18-35 лет",
+  "prize": "Финансирование",
+  "flags": [
+   "country_only",
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 0,
+  "why": "Программа только для граждан Нигерии.",
+  "link": "",
+  "post_url": "https://opportunitydesk.org/2026/11/28/youth-entrepreneurship-incubation-programme-2027/",
+  "source": "Opportunity Desk",
+  "id": "0cb4ec77aa",
+  "sources": [
+   "Opportunity Desk"
+  ],
+  "first_seen": "2026-11-29T04:11:17.167809+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Harry Frank Guggenheim African Fellow Awards 2027-2028",
+  "kind": "other",
+  "summary": "Гранты для африканских докторантов, изучающих аспекты насилия на африканском континенте или связанные с ним.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-01-15",
+  "who": "Африканские докторанты",
+  "prize": "Грант $10,000",
+  "flags": [
+   "country_only"
+  ],
+  "is_freebie": false,
+  "score": 0,
+  "why": "Программа только для африканских докторантов.",
+  "link": "",
+  "post_url": "https://opportunitydesk.org/2026/11/28/harry-frank-guggenheim-african-fellow-awards-2027-2028/",
+  "source": "Opportunity Desk",
+  "id": "dbca9d27bb",
+  "sources": [
+   "Opportunity Desk"
+  ],
+  "first_seen": "2026-11-29T04:11:17.192208+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Hoffmann Leaders for Planetary Futures 2027",
+  "kind": "project",
+  "summary": "Программа объединяет мировое сообщество лидеров из разных секторов для решения проблем изменения климата и восстановления природы.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "Лидеры из разных секторов",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Международная онлайн-программа, которая может быть интересна для получения опыта и не имеет явных ограничений по гражданству. Однако, нет информации о призах или грантах.",
+  "link": "",
+  "post_url": "https://opportunitydesk.org/2026/11/28/hoffmann-leaders-for-planetary-futures-2027/",
+  "source": "Opportunity Desk",
+  "id": "d3abfaafb1",
+  "sources": [
+   "Opportunity Desk"
+  ],
+  "first_seen": "2026-11-29T04:11:17.215959+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "African Reinsurance Corporation (Africa Re) Young Insurance Professionals Programme (YIPP) – 2027",
+  "kind": "other",
+  "summary": "Бесплатная онлайн-программа обучения для молодых специалистов в сфере страхования и перестрахования.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-02-15",
+  "who": "Молодые специалисты в сфере страхования и перестрахования до 35 лет",
+  "prize": "",
+  "flags": [
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 4,
+  "why": "Программа ориентирована на специалистов в сфере страхования, что не соответствует основным интересам пользователя, хотя и может быть полезно для расширения кругозора.",
+  "link": "",
+  "post_url": "https://opportunitydesk.org/2026/11/28/africa-re-young-insurance-professionals-programme-2027/",
+  "source": "Opportunity Desk",
+  "id": "b9b74ba593",
+  "sources": [
+   "Opportunity Desk"
+  ],
+  "first_seen": "2026-11-29T04:11:17.251386+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "AI Diffusion Pathways for Agriculture (AIDPA) 2027",
+  "kind": "project",
+  "summary": "Шестимесячная программа, посвященная применению искусственного интеллекта в сельском хозяйстве.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2026-12-15",
+  "who": "Все желающие",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Онлайн-программа по ИИ, что соответствует навыкам пользователя в программировании. Может дать опыт в интересной сфере, хотя нет информации о призах.",
+  "link": "",
+  "post_url": "https://opportunitydesk.org/2026/11/28/ai-diffusion-pathways-for-agriculture-2027/",
+  "source": "Opportunity Desk",
+  "id": "6885248b3d",
+  "sources": [
+   "Opportunity Desk"
+  ],
+  "first_seen": "2026-11-29T04:11:17.274206+00:00",
+  "sent_at": null,
   "reminded_at": null,
   "feedback": null
  }
