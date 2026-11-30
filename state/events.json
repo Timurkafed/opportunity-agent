@@ -5785,7 +5785,7 @@
   ],
   "first_seen": "2026-11-23T04:10:20.209274+00:00",
   "sent_at": "2026-11-23T04:10:27.981964+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-11-30T19:06:47.647951+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -6393,7 +6393,7 @@
    "Opportunities for Youth"
   ],
   "first_seen": "2026-11-24T04:12:16.513828+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-30T19:06:47.647951+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -6692,7 +6692,7 @@
   "end_date": "2026-12-01",
   "deadline": "",
   "who": "Все желающие попробовать себя в геймдеве, проверить идею для проекта или разобраться в Web3",
-  "prize": "",
+  "prize": "Опыт создания и запуска Web3-игры",
   "flags": [],
   "is_freebie": false,
   "score": 9,
@@ -7188,7 +7188,7 @@
    "Opportunity Desk"
   ],
   "first_seen": "2026-11-25T04:10:52.044174+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-30T19:06:47.647951+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -7298,7 +7298,7 @@
    "Opportunity Desk"
   ],
   "first_seen": "2026-11-25T04:10:52.101204+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-30T19:06:47.647951+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -9120,7 +9120,7 @@
   ],
   "first_seen": "2026-11-28T13:11:13.528455+00:00",
   "sent_at": "2026-11-29T13:10:50.414874+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-11-30T19:06:47.647951+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -9775,7 +9775,7 @@
   "online": true,
   "start_date": "",
   "end_date": "",
-  "deadline": "",
+  "deadline": "2027-01-15",
   "who": "Основатели стартапов, использующие ПО, сервисы и ИИ для помощи малому бизнесу",
   "prize": "Гранты до $50 000, менторство, бизнес-поддержка",
   "flags": [
@@ -9789,7 +9789,8 @@
   "source": "Opportunities for Youth",
   "id": "336035ada6",
   "sources": [
-   "Opportunities for Youth"
+   "Opportunities for Youth",
+   "Opportunity Desk"
   ],
   "first_seen": "2026-11-30T04:09:37.230929+00:00",
   "sent_at": "2026-11-30T04:09:44.882870+00:00",
@@ -9821,7 +9822,7 @@
    "@thetechkz"
   ],
   "first_seen": "2026-11-30T13:12:10.225113+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-30T19:06:47.647951+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -9848,7 +9849,7 @@
    "@thetechkz"
   ],
   "first_seen": "2026-11-30T13:12:10.238931+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-30T19:06:47.647951+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -9877,9 +9878,10 @@
    "@thetechkz"
   ],
   "first_seen": "2026-11-30T13:12:10.275042+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-30T19:06:47.647951+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Хакатон Devpost: STEM For Tomorrow",
@@ -10327,7 +10329,7 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-11-30T13:12:10.512027+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-30T19:06:47.647951+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -10354,6 +10356,370 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-11-30T13:12:10.519559+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "CNCF Community Meetup: Independence Day Edition",
+  "kind": "meetup",
+  "summary": "Митап, где Тимур Кумакбаев из Kolesa Group расскажет о построении RUM и observability, с последующим открытым обсуждением и нетворкингом.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2026-12-15",
+  "end_date": "",
+  "deadline": "",
+  "who": "IT-специалисты, разработчики",
+  "prize": "Нетворкинг, новые знания",
+  "flags": [],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Интересный митап по IT-тематике в Алматы, возможность нетворкинга и получения новых знаний, что соответствует интересу к IT-встречам и опыту.",
+  "link": "https://ocgroups.dev/cncf/group/cloud-native-kazakhstan/event/jea59rk",
+  "post_url": "https://t.me/techozimiz/3014",
+  "source": "@techozimiz",
+  "id": "00afb9bd70",
+  "sources": [
+   "@techozimiz"
+  ],
+  "first_seen": "2026-11-30T19:06:35.884664+00:00",
+  "sent_at": "2026-11-30T19:06:47.647951+00:00",
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "SAP Young Professionals Program 2027",
+  "kind": "internship",
+  "summary": "Это бесплатная программа обучения для недавних выпускников, желающих начать карьеру в сфере IT-консалтинга, предлагающая практический опыт работы с продуктами SAP.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "Недавние выпускники, безработные или частично занятые",
+  "prize": "Опыт, обучение",
+  "flags": [
+   "sales_hr"
+  ],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Отличная возможность для получения опыта и стажировки в IT-консалтинге, что соответствует интересам пользователя в бизнесе и продажах. Бесплатно и онлайн.",
+  "link": "",
+  "post_url": "https://opportunitydesk.org/2026/11/30/sap-young-professionals-program-2027/",
+  "source": "Opportunity Desk",
+  "id": "8afa1c80e9",
+  "sources": [
+   "Opportunity Desk"
+  ],
+  "first_seen": "2026-11-30T19:06:36.014180+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Jacobs CIFAR Research Fellowship 2028–2030",
+  "kind": "project",
+  "summary": "Трехлетняя исследовательская стипендия для ранних и средних карьерных исследователей, изучающих развитие детей и молодежи, с гибким финансированием и возможностями сотрудничества.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-01-13",
+  "who": "Исследователи на ранних и средних этапах карьеры, изучающие развитие детей и молодежи",
+  "prize": "Финансирование исследований",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Хотя это исследовательская стипендия, она предлагает финансирование и опыт в проекте, что может быть интересно пользователю, если он захочет попробовать себя в исследовательской деятельности. Онлайн-формат удобен.",
+  "link": "https://cifarportal.smapply.io/prog/2026_jacobs_cifar_research_fellowship_program/",
+  "post_url": "https://opportunitiesforyouth.org/2026/11/30/jacobs-cifar-research-fellowship-2028-2030-three-year-research-funding-for-early-and-mid-career-researchers-studying-child-and-youth-development/",
+  "source": "Opportunities for Youth",
+  "id": "49a0ef4e2a",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-11-30T19:06:36.159011+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "CDC Evaluation Fellowship Program Class of 2027",
+  "kind": "internship",
+  "summary": "Двухлетняя стипендиальная программа, направленная на повышение качества и эффективности программ и услуг общественного здравоохранения.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-01-07",
+  "who": "Специалисты в области общественного здравоохранения",
+  "prize": "Опыт, развитие навыков",
+  "flags": [],
+  "is_freebie": false,
+  "score": 5,
+  "why": "Это стажировка, но в области общественного здравоохранения, что не является основным интересом пользователя. Однако, это опыт и развитие навыков, что ему нужно. Онлайн-формат удобен.",
+  "link": "",
+  "post_url": "https://opportunitydesk.org/2026/11/30/cdc-evaluation-fellowship-program-class-of-2027/",
+  "source": "Opportunity Desk",
+  "id": "ae60ccd3ed",
+  "sources": [
+   "Opportunity Desk"
+  ],
+  "first_seen": "2026-11-30T19:06:36.242878+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "STIAS Iso Lomso Fellowship 2028 for African Researchers",
+  "kind": "project",
+  "summary": "Стипендия для выдающихся африканских исследователей на ранних этапах карьеры, предназначенная для поддержки академического превосходства и оригинальных исследований в Южной Африке.",
+  "city": "Stellenbosch, South Africa",
+  "online": false,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "Африканские исследователи на ранних этапах карьеры с докторской степенью",
+  "prize": "Поддержка исследований, развитие карьеры",
+  "flags": [
+   "country_only"
+  ],
+  "is_freebie": false,
+  "score": 0,
+  "why": "Только для граждан Африки, не подходит пользователю.",
+  "link": "https://www.stias.ac.za/fellowships/apply/iso-lomso/",
+  "post_url": "https://opportunitiesforyouth.org/2026/11/30/stias-iso-lomso-fellowship-2028-for-african-researchers-apply-for-a-prestigious-research-fellowship-in-south-africa/",
+  "source": "Opportunities for Youth",
+  "id": "c9a329fa4a",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-11-30T19:06:36.329642+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Kenya Revenue Authority (KRA) 2027 Internship, Pupillage and Industrial Attachment Opportunities",
+  "kind": "internship",
+  "summary": "Возможности стажировки, обучения и производственной практики в Налоговом управлении Кении для студентов и выпускников.",
+  "city": "Кения",
+  "online": false,
+  "start_date": "2027-01-01",
+  "end_date": "2027-12-31",
+  "deadline": "2026-12-14",
+  "who": "Студенты, недавние выпускники, выпускники юридических факультетов",
+  "prize": "Практический опыт, развитие профессиональных навыков",
+  "flags": [
+   "country_only"
+  ],
+  "is_freebie": false,
+  "score": 0,
+  "why": "Только для граждан Кении, не подходит пользователю.",
+  "link": "https://www.kra.go.ke/careers",
+  "post_url": "https://opportunitiesforyouth.org/2026/11/30/kenya-revenue-authority-kra-announces-2027-internship-pupillage-and-industrial-attachment-opportunities-apply-for-the-january-2027-intake-before-the-december-14-deadline/",
+  "source": "Opportunities for Youth",
+  "id": "835d46b5d0",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-11-30T19:06:36.386226+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "JUSFC Summer Institute in Japan 2027",
+  "kind": "project",
+  "summary": "Полностью финансируемая двухнедельная программа лидерства и культурного погружения в Японии для американских студентов бакалавриата.",
+  "city": "Киото, Токио, Япония",
+  "online": false,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "Американские студенты бакалавриата",
+  "prize": "Полное финансирование, опыт, развитие лидерских качеств",
+  "flags": [
+   "country_only"
+  ],
+  "is_freebie": false,
+  "score": 0,
+  "why": "Только для граждан США, не подходит пользователю.",
+  "link": "https://jusfc.submittable.com/submit/369883/jusfc-summer-institute-2027",
+  "post_url": "https://opportunitiesforyouth.org/2026/11/30/jusfc-summer-institute-in-japan-2027-fully-funded-two-week-leadership-and-cultural-immersion-program-for-american-undergraduate-students/",
+  "source": "Opportunities for Youth",
+  "id": "c21dbeb3cd",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-11-30T19:06:36.461238+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Oxford University Fully Funded PhD Scholarship in Global Governance and Human Security for 2027/2028",
+  "kind": "other",
+  "summary": "Полностью финансируемая докторская стипендия в Оксфордском университете для выдающихся исследователей, интересующихся глобальным управлением и человеческой безопасностью.",
+  "city": "Оксфорд, Великобритания",
+  "online": false,
+  "start_date": "2027-09-01",
+  "end_date": "",
+  "deadline": "",
+  "who": "Выпускники с сильным академическим образованием в истории или смежных дисциплинах",
+  "prize": "Полное покрытие стоимости обучения и проживания",
+  "flags": [],
+  "is_freebie": false,
+  "score": 0,
+  "why": "Это PhD стипендия, что не соответствует текущим интересам пользователя. Также это очное обучение за рубежом без оплаты дороги.",
+  "link": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+  "post_url": "https://opportunitiesforyouth.org/2026/11/30/oxford-university-announces-fully-funded-phd-scholarship-in-global-governance-and-human-security-for-2027-2028-covers-tuition-fees-and-living-costs/",
+  "source": "Opportunities for Youth",
+  "id": "7bebfd0ffc",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-11-30T19:06:36.512872+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Green RISE East Africa Fellowship 2027",
+  "kind": "startup",
+  "summary": "Шестимесячная программа лидерства и развития предпринимательства для зеленых предпринимателей, создающих бизнес, который решает проблемы изменения климата, бедности и безработицы в Восточной Африке.",
+  "city": "Восточная Африка",
+  "online": false,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2026-12-22",
+  "who": "Предприниматели, создающие зеленый бизнес в Восточной Африке",
+  "prize": "Обучение, ресурсы, менторство, доступ к сообществу",
+  "flags": [
+   "country_only",
+   "needs_project"
+  ],
+  "is_freebie": false,
+  "score": 0,
+  "why": "Только для предпринимателей из Восточной Африки, не подходит пользователю.",
+  "link": "https://fellowship.acumenacademy.org/green-rise-east-africa-fellowship",
+  "post_url": "https://opportunitiesforyouth.org/2026/11/30/green-rise-east-africa-fellowship-2027-applications-open-for-a-fully-transformative-6-month-leadership-programme-for-green-entrepreneurs-deadline-december-22-2026/",
+  "source": "Opportunities for Youth",
+  "id": "7cbe8cddc6",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-11-30T19:06:36.587423+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "United Nations University Postgraduate Opportunities for MSc and PhD in Sustainability",
+  "kind": "other",
+  "summary": "Возможности для получения степени магистра или доктора наук в области устойчивого развития в Университете Организации Объединенных Наций в Токио, Япония.",
+  "city": "Токио, Япония",
+  "online": false,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "Аспиранты, интересующиеся устойчивым развитием",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 0,
+  "why": "Это программы магистратуры и докторантуры, что не соответствует текущим интересам пользователя. Также это очное обучение за рубежом без оплаты дороги.",
+  "link": "https://unu.edu/ias/admissions/degree-programmes",
+  "post_url": "https://opportunitiesforyouth.org/2026/11/30/study-in-japan-united-nations-university-opens-postgraduate-opportunities-for-msc-and-phd-in-sustainability/",
+  "source": "Opportunities for Youth",
+  "id": "8f3ada89b7",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-11-30T19:06:36.710388+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "UNDP Energy Specialist Job in Rome, Italy 2026",
+  "kind": "other",
+  "summary": "Международная профессиональная возможность для опытных специалистов в области устойчивой энергетики и изменения климата в Риме, Италия.",
+  "city": "Рим, Италия",
+  "online": false,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "Опытные специалисты в области устойчивой энергетики, изменения климата",
+  "prize": "Зарплата",
+  "flags": [],
+  "is_freebie": false,
+  "score": 0,
+  "why": "Это вакансия, а не стажировка или конкурс. Также это очная работа за рубежом без оплаты дороги.",
+  "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37926",
+  "post_url": "https://opportunitiesforyouth.org/2026/11/30/undp-energy-specialist-job-in-rome-italy-2026-apply-for-an-international-energy-and-climate-development-position/",
+  "source": "Opportunities for Youth",
+  "id": "0c88b38b13",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-11-30T19:06:36.801159+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Africa Climate Collaborative Young Leaders’ Committee 2026",
+  "kind": "volunteer",
+  "summary": "Приглашение для молодых лидеров со всей Африки присоединиться к Комитету молодых лидеров Africa Climate Collaborative, чтобы формировать приоритеты и стратегии в области климата.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "Молодые люди со всей Африки, увлеченные климатическими действиями",
+  "prize": "Опыт, возможность влиять на решения",
+  "flags": [
+   "country_only"
+  ],
+  "is_freebie": false,
+  "score": 0,
+  "why": "Только для граждан Африки, не подходит пользователю.",
+  "link": "https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fforms.cloud.microsoft%2FPages%2FResponsePage.aspx%3Fid%3DZDIG_HEQC0elgxzC-lC4v0d3faFhaFJKu_9TSj10zQ1UMTBBWEQxTlpQQjhJQkFJQ1Y4MFlDQlJTNy4u&data=05%7C02%7Cidf23%40cam.ac.uk%7C880bade3b0f7424f6cd608df41d265c3%7C49a50445bdfa4b79ade3547b4f3986e9%7C1%7C0%7C639302044513510870%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=sfnS48t7ONJR4r7LkzV%2FfWbx2JlA7R1HPWy%2BdXiQvi0%3D&reserved=0",
+  "post_url": "https://opportunitiesforyouth.org/2026/11/30/africa-climate-collaborative-young-leaders-committee-2026-call-for-applications-and-nominations-for-young-african-climate-leaders/",
+  "source": "Opportunities for Youth",
+  "id": "04b865b8e9",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-11-30T19:06:36.900058+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "UNICEF Global Roster 2027–2030: International Child Protection Consultant Opportunities",
+  "kind": "other",
+  "summary": "Международные консультационные возможности для опытных специалистов по защите детей через Глобальный реестр консультантов ЮНИСЕФ.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2027-01-01",
+  "end_date": "2030-12-31",
+  "deadline": "",
+  "who": "Опытные специалисты по защите детей",
+  "prize": "Контракт на консультационные услуги",
+  "flags": [],
+  "is_freebie": false,
+  "score": 0,
+  "why": "Это консультационная работа, требующая значительного опыта, что не соответствует профилю пользователя, который ищет стажировки, конкурсы или свой проект.",
+  "link": "https://jobs.unicef.org/jobs/global-roster-child-protection-consultants-on-violence-prevention-and-response-solutions-vprs-child-protection-and-migration-practice-global-programme-division-remote-based-req-597153",
+  "post_url": "https://opportunitiesforyouth.org/2026/11/30/unicef-global-roster-2027-2030-international-child-protection-consultant-opportunities-in-violence-prevention-and-response-solutions-remote-based/",
+  "source": "Opportunities for Youth",
+  "id": "833d654492",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-11-30T19:06:36.953151+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
