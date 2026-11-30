@@ -3024,7 +3024,7 @@
    "Unstop"
   ],
   "first_seen": "2026-11-19T12:23:22.650617+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-30T04:09:44.882870+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -7939,7 +7939,7 @@
    "Opportunities for Youth"
   ],
   "first_seen": "2026-11-26T04:11:04.369006+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-30T04:09:44.882870+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -8835,7 +8835,7 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-11-27T13:10:08.201404+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-30T04:09:44.882870+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -9675,7 +9675,7 @@
    "Devpost"
   ],
   "first_seen": "2026-11-29T13:10:43.597833+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-30T04:09:44.882870+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -9702,7 +9702,95 @@
    "Devpost"
   ],
   "first_seen": "2026-11-29T13:10:43.607303+00:00",
-  "sent_at": null,
+  "sent_at": "2026-11-30T04:09:44.882870+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
+ },
+ {
+  "title": "ORTAQ 2026 — студенттік жобалар байқауы",
+  "kind": "contest",
+  "summary": "Конкурс студенческих проектов, направленных на улучшение безопасности в кампусе и городе, с возможностью тестирования лучших решений на практике.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "",
+  "end_date": "2026-12-11",
+  "deadline": "2026-12-04",
+  "who": "Студенты вузов Алматы, 17–25 лет, индивидуально или в команде 2–5 человек.",
+  "prize": "3 000 000 ₸",
+  "flags": [
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 9,
+  "why": "Отличная возможность для тебя попробовать себя в бизнесе и дизайне, получить опыт работы над проектом и побороться за денежный приз. Подходит по возрасту и городу, участие бесплатное.",
+  "link": "https://ortaq.aues-promo.kz/",
+  "post_url": "https://t.me/qazstartup/298",
+  "source": "@qazstartup",
+  "id": "18c5a567e8",
+  "sources": [
+   "@qazstartup"
+  ],
+  "first_seen": "2026-11-30T04:09:37.196754+00:00",
+  "sent_at": "2026-11-30T04:09:44.882870+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
+ },
+ {
+  "title": "200AIDisruptors Beeline Казахстан",
+  "kind": "internship",
+  "summary": "Программа стажировок для студентов и начинающих специалистов в Beeline Казахстан, предлагающая практический опыт в IT, Data, Digital и других направлениях с возможностью трудоустройства.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2026-12-04",
+  "end_date": "",
+  "deadline": "",
+  "who": "Студенты, выпускники, начинающие специалисты в сфере ИИ и цифровых технологий",
+  "prize": "Практический опыт, обучение, возможность трудоустройства",
+  "flags": [],
+  "is_freebie": false,
+  "score": 9,
+  "why": "Отличная возможность для получения опыта и потенциального трудоустройства в крупной компании в Казахстане, соответствует интересам в IT и бизнесе.",
+  "link": "https://people.beeline.kz/BeelinePeople/Internship",
+  "post_url": "https://t.me/startupchoyxona/3992",
+  "source": "@startupchoyxona",
+  "id": "dab4d56f5f",
+  "sources": [
+   "@startupchoyxona"
+  ],
+  "first_seen": "2026-11-30T04:09:37.210055+00:00",
+  "sent_at": "2026-11-30T04:09:44.882870+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
+ },
+ {
+  "title": "Sage Impact Entrepreneurship Europe 2027",
+  "kind": "startup",
+  "summary": "Программа для стартапов, разрабатывающих инновационные программные решения для малого и среднего бизнеса, с грантами до $50 000, менторством и бизнес-поддержкой.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "Основатели стартапов, использующие ПО, сервисы и ИИ для помощи малому бизнесу",
+  "prize": "Гранты до $50 000, менторство, бизнес-поддержка",
+  "flags": [
+   "needs_project"
+  ],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Подходит для развития собственного проекта, есть гранты и менторство, можно участвовать онлайн. Соответствует интересу к бизнесу и программированию.",
+  "link": "https://my.abaca.app/entrepreneurs/program?a=sageeurope2027&__hstc=125284117.906238a715e8b147ce7da6a4c23f6e92.1795996413697.1795996413697.1795996413697.1&__hssc=125284117.2.1795996413697&__hsfp=3ef761afe0e3021d6083dac43a2b9c5f",
+  "post_url": "https://opportunitiesforyouth.org/2026/11/30/sage-impact-entrepreneurship-europe-2027-grants-of-up-to-us50000-mentorship-and-business-support-for-impact-driven-startups/",
+  "source": "Opportunities for Youth",
+  "id": "336035ada6",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-11-30T04:09:37.230929+00:00",
+  "sent_at": "2026-11-30T04:09:44.882870+00:00",
   "reminded_at": null,
   "feedback": null
  }
