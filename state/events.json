@@ -1112,9 +1112,10 @@
    "@thetechkz"
   ],
   "first_seen": "2026-11-19T12:23:22.097398+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-01T04:09:48.812125+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "ИИ сотрудники: личный пример внедрения",
@@ -3108,7 +3109,7 @@
    "Unstop"
   ],
   "first_seen": "2026-11-19T12:23:22.691790+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-01T04:09:48.812125+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -3162,9 +3163,10 @@
    "Unstop"
   ],
   "first_seen": "2026-11-19T12:23:22.748510+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-01T04:09:48.812125+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Project Elevate: Young Business Strategists",
@@ -4819,7 +4821,7 @@
    "Unstop"
   ],
   "first_seen": "2026-11-21T13:13:14.953129+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-01T04:09:48.812125+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -5367,7 +5369,7 @@
    "Unstop"
   ],
   "first_seen": "2026-11-22T04:10:51.634774+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-01T04:09:48.812125+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -5664,7 +5666,8 @@
   "id": "8307480ee3",
   "sources": [
    "@hackathon_kz",
-   "@techozimiz"
+   "@techozimiz",
+   "@uppertunity"
   ],
   "first_seen": "2026-11-23T04:10:20.189991+00:00",
   "sent_at": "2026-11-26T04:11:08.869872+00:00",
@@ -9735,7 +9738,7 @@
   ],
   "first_seen": "2026-11-30T04:09:37.196754+00:00",
   "sent_at": "2026-11-30T04:09:44.882870+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-01T04:09:48.812125+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -10720,6 +10723,33 @@
    "Opportunities for Youth"
   ],
   "first_seen": "2026-11-30T19:06:36.953151+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Beimaral Cup 2026",
+  "kind": "contest",
+  "summary": "Командный алгоритмический контест по правилам ICPC, где команды решают задачи за 4 часа, с призовым фондом до 200 000 ₸.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-06",
+  "end_date": "",
+  "deadline": "2026-12-04",
+  "who": "Все желающие (онлайн), студенты вузов (очно)",
+  "prize": "До 200 000 ₸",
+  "flags": [],
+  "is_freebie": false,
+  "score": 4,
+  "why": "Это олимпиадное программирование (ICPC-подобный контест), что не является основным интересом пользователя. Призы разыгрываются среди очных команд, а пользователь будет участвовать онлайн.",
+  "link": "https://hackathon.kz/event?slug=beimaral-cup-2026",
+  "post_url": "https://t.me/hackathon_kz/172",
+  "source": "@hackathon_kz",
+  "id": "7851c72a77",
+  "sources": [
+   "@hackathon_kz"
+  ],
+  "first_seen": "2026-12-01T04:09:41.318621+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
