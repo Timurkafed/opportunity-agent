@@ -5534,7 +5534,7 @@
    "Unstop"
   ],
   "first_seen": "2026-11-22T13:10:56.900683+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-02T04:11:37.308123+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -5561,7 +5561,7 @@
    "Unstop"
   ],
   "first_seen": "2026-11-22T13:10:56.909759+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-02T04:11:37.308123+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -5668,7 +5668,8 @@
   "sources": [
    "@hackathon_kz",
    "@techozimiz",
-   "@uppertunity"
+   "@uppertunity",
+   "@startup_course_com"
   ],
   "first_seen": "2026-11-23T04:10:20.189991+00:00",
   "sent_at": "2026-11-26T04:11:08.869872+00:00",
@@ -10417,7 +10418,7 @@
    "Opportunity Desk"
   ],
   "first_seen": "2026-11-30T19:06:36.014180+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-02T04:11:37.308123+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -10839,7 +10840,7 @@
    "@asmsalmaty"
   ],
   "first_seen": "2026-12-01T13:11:24.774012+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-02T04:11:37.308123+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -10949,7 +10950,7 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-12-01T13:11:24.856334+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-02T04:11:37.308123+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -10976,9 +10977,10 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-12-01T13:11:24.868515+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-02T04:11:37.308123+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Как повысить доходность CRM?",
@@ -11032,7 +11034,7 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-12-01T13:11:24.893146+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-02T04:11:37.308123+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -11059,7 +11061,7 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-12-01T13:11:24.914460+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-02T04:11:37.308123+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -11120,5 +11122,88 @@
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
+ },
+ {
+  "title": "Вебинар «Казахстан и Кипр: возможности двух юрисдикций для IT-бизнеса»",
+  "kind": "meetup",
+  "summary": "Вебинар Astana Hub и Main Partner Trust об открытии компании, налогах и масштабировании на Кипре и в РК.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-04",
+  "end_date": "2026-12-04",
+  "deadline": "",
+  "who": "основатели стартапов, IT-компании, предприниматели",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 5,
+  "why": "Онлайн-вебинар по международному бизнесу и налогам; познавательно для погружения в стартап-тему, но без практического участия/призов.",
+  "link": "https://astanahub.com/ru/event/vebinar-kipr-dlia-it-biznesa-otkrytie-nalogi-i-mezhdunarodnoe-masshtabirovanie/",
+  "post_url": "https://t.me/astana_hub/7504",
+  "source": "@astana_hub",
+  "id": "37cfb1a43e",
+  "sources": [
+   "@astana_hub"
+  ],
+  "first_seen": "2026-12-02T04:11:29.730016+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Хакатон и стартап-питч Qazaq CyberKórme 2026",
+  "kind": "hackathon",
+  "summary": "Мероприятие по кибербезопасности и AI с хакатоном, стартап-питчами и выставкой отечественных разработок.",
+  "city": "Астана",
+  "online": false,
+  "start_date": "2026-12-24",
+  "end_date": "2026-12-24",
+  "deadline": "",
+  "who": "разработчики, IT-специалисты, стартапы",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Интересный технологический хакатон и стартап-питч в Казахстане, но проходит очно в Астане (дорога не оплачивается по умолчанию).",
+  "link": "https://hackathon.kz/event?slug=qazaq-cyberkorme-2026",
+  "post_url": "https://t.me/hackathon_kz/174",
+  "source": "@hackathon_kz",
+  "id": "1d7eb75f4e",
+  "sources": [
+   "@hackathon_kz"
+  ],
+  "first_seen": "2026-12-02T04:11:29.739006+00:00",
+  "sent_at": "2026-12-02T04:11:37.308123+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
+ },
+ {
+  "title": "Twilio Voice AI Hackathon",
+  "kind": "hackathon",
+  "summary": "Международный онлайн-хакатон по машинному обучению и голосовому ИИ от Twilio с призовым фондом $30,000.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-01",
+  "end_date": "2027-01-25",
+  "deadline": "2027-01-25",
+  "who": "разработчики, все желающие",
+  "prize": "$30,000",
+  "flags": [],
+  "is_freebie": false,
+  "score": 9,
+  "why": "Отличный онлайн-хакатон с крупным денежным призом и возможностью проявить себя в ИИ и программировании.",
+  "link": "",
+  "post_url": "https://twilio.devpost.com/",
+  "source": "Devpost",
+  "id": "fa64132ce2",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-12-02T04:11:29.751592+00:00",
+  "sent_at": "2026-12-02T04:11:37.308123+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
  }
 ]
