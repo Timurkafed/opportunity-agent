@@ -5778,7 +5778,7 @@
    "age_limit"
   ],
   "is_freebie": false,
-  "score": 9,
+  "score": 10,
   "why": "Отличная возможность для студента в Алматы с большим призовым фондом. Пользователь умеет программировать и может найти команду.",
   "link": "https://hackathon.kz/event?slug=ortaq-2026",
   "post_url": "https://t.me/hackathon_kz/156",
@@ -5786,7 +5786,8 @@
   "id": "d4898b58b4",
   "sources": [
    "@hackathon_kz",
-   "@mentoria_organization"
+   "@mentoria_organization",
+   "@startup_course_com"
   ],
   "first_seen": "2026-11-23T04:10:20.209274+00:00",
   "sent_at": "2026-11-23T04:10:27.981964+00:00",
@@ -9657,7 +9658,7 @@
    "Devpost"
   ],
   "first_seen": "2026-11-29T13:10:43.590886+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-03T04:10:53.331145+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -9913,7 +9914,7 @@
    "Devpost"
   ],
   "first_seen": "2026-11-30T13:12:10.285445+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-03T04:10:53.331145+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -11241,23 +11242,24 @@
   "city": "Онлайн",
   "online": true,
   "start_date": "2026-12-03",
-  "end_date": "",
+  "end_date": "2026-12-03",
   "deadline": "",
   "who": "все желающие, студенты",
   "prize": "",
   "flags": [],
   "is_freebie": false,
-  "score": 7,
+  "score": 8,
   "why": "Интересный онлайн-митап по дизайну от сильной казахстанской компании.",
   "link": "https://kolesa.group/kz/media/posts/meetups/kolesa-graphic-design-meetup-2026",
   "post_url": "https://t.me/qazstartup/299",
   "source": "@qazstartup",
   "id": "1153be97a9",
   "sources": [
-   "@qazstartup"
+   "@qazstartup",
+   "@uppertunity"
   ],
   "first_seen": "2026-12-02T13:11:30.482591+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-03T04:10:53.331145+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -11311,7 +11313,7 @@
    "@qazstartup"
   ],
   "first_seen": "2026-12-02T13:11:30.505450+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-03T04:10:53.331145+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -11421,9 +11423,10 @@
    "@hackathonsrus"
   ],
   "first_seen": "2026-12-02T13:11:30.554604+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-03T04:10:53.331145+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Deal Velocity Bootcamp в Ташкенте",
@@ -11480,6 +11483,90 @@
   ],
   "first_seen": "2026-12-02T13:11:30.585651+00:00",
   "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "INFOMATRIX-ASIA 2027",
+  "kind": "contest",
+  "summary": "Международный конкурс научных и технологических проектов для школьников.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2027-01-31",
+  "end_date": "2027-01-31",
+  "deadline": "2027-01-31",
+  "who": "Школьники",
+  "prize": "",
+  "flags": [
+   "school_only"
+  ],
+  "is_freebie": false,
+  "score": 2,
+  "why": "Только для школьников, тебе это не подходит.",
+  "link": "https://hackathon.kz/event?slug=infomatrix-asia-2027",
+  "post_url": "https://t.me/hackathon_kz/175",
+  "source": "@hackathon_kz",
+  "id": "633db8e4dc",
+  "sources": [
+   "@hackathon_kz"
+  ],
+  "first_seen": "2026-12-03T04:10:45.788868+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "IT-стажировка Winter Camp 2027 в Kcell",
+  "kind": "internship",
+  "summary": "Оплачиваемая трёхмесячная IT-стажировка в алматинском офисе компании Kcell.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2027-01-01",
+  "end_date": "2027-03-31",
+  "deadline": "2026-12-03",
+  "who": "Студенты 3–4 курсов, магистранты и недавние выпускники",
+  "prize": "Оплачиваемая стажировка",
+  "flags": [],
+  "is_freebie": false,
+  "score": 9,
+  "why": "Отличная возможность для программиста получить реальный опыт и стажировку в Алматы, дедлайн сегодня.",
+  "link": "https://kcell-winter-camp.kcell.kz/#vacancies",
+  "post_url": "https://t.me/techozimiz/3015",
+  "source": "@techozimiz",
+  "id": "3ed93ee9ef",
+  "sources": [
+   "@techozimiz"
+  ],
+  "first_seen": "2026-12-03T04:10:45.809310+00:00",
+  "sent_at": "2026-12-03T04:10:53.331145+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
+ },
+ {
+  "title": "Dev Winter of Creativity",
+  "kind": "hackathon",
+  "summary": "Online hackathon focused on Enterprise, Low/No Code, and Productivity by Hackspire AI.",
+  "city": "Online",
+  "online": true,
+  "start_date": "2026-12-02",
+  "end_date": "2026-12-08",
+  "deadline": "2026-12-08",
+  "who": "developers and creators",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Онлайн-хакатон, отлично подходит под навыки программирования и проходит прямо сейчас.",
+  "link": "",
+  "post_url": "https://devwoc.devpost.com/",
+  "source": "Devpost",
+  "id": "922b4e7269",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-12-03T04:10:45.818696+00:00",
+  "sent_at": "2026-12-03T04:10:53.331145+00:00",
   "reminded_at": null,
   "feedback": null
  }
