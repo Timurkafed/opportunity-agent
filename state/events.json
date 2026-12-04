@@ -5654,7 +5654,7 @@
   "online": false,
   "start_date": "2026-12-04",
   "end_date": "2026-12-06",
-  "deadline": "",
+  "deadline": "2026-12-04",
   "who": "Все желающие",
   "prize": "Денежный приз",
   "flags": [],
@@ -5673,7 +5673,7 @@
   ],
   "first_seen": "2026-11-23T04:10:20.189991+00:00",
   "sent_at": "2026-11-26T04:11:08.869872+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-04T04:13:19.493635+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -8594,7 +8594,7 @@
    "Opportunities for Youth"
   ],
   "first_seen": "2026-11-27T04:11:16.001078+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-04T04:13:19.493635+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -9082,7 +9082,7 @@
   "online": true,
   "start_date": "2026-12-04",
   "end_date": "2026-12-06",
-  "deadline": "",
+  "deadline": "2026-12-04",
   "who": "Студенты любых вузов",
   "prize": "Дипломы, призы и сюрпризы от партнёров",
   "flags": [
@@ -9100,7 +9100,7 @@
   ],
   "first_seen": "2026-11-28T13:11:13.519312+00:00",
   "sent_at": "2026-11-29T04:11:22.117274+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-04T04:13:19.493635+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -9517,7 +9517,7 @@
    "Opportunity Desk"
   ],
   "first_seen": "2026-11-29T04:11:17.274206+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-04T04:13:19.493635+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -10126,14 +10126,15 @@
    "school_only"
   ],
   "is_freebie": false,
-  "score": 0,
+  "score": 5,
   "why": "Только для школьников, ты не подходишь по возрасту.",
   "link": "http://hackathon.kz/",
   "post_url": "https://t.me/mentoria_organization/846",
   "source": "@mentoria_organization",
   "id": "ad0bf6f17d",
   "sources": [
-   "@mentoria_organization"
+   "@mentoria_organization",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-11-30T13:12:10.414780+00:00",
   "sent_at": null,
@@ -10742,13 +10743,13 @@
   "city": "Онлайн",
   "online": true,
   "start_date": "2026-12-06",
-  "end_date": "",
+  "end_date": "2026-12-06",
   "deadline": "2026-12-04",
   "who": "Все желающие (онлайн), студенты вузов (очно)",
   "prize": "До 200 000 ₸",
   "flags": [],
   "is_freebie": false,
-  "score": 4,
+  "score": 7,
   "why": "Это олимпиадное программирование (ICPC-подобный контест), что не является основным интересом пользователя. Призы разыгрываются среди очных команд, а пользователь будет участвовать онлайн.",
   "link": "https://hackathon.kz/event?slug=beimaral-cup-2026",
   "post_url": "https://t.me/hackathon_kz/172",
@@ -10758,9 +10759,10 @@
    "@hackathon_kz"
   ],
   "first_seen": "2026-12-01T04:09:41.318621+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-04T04:13:19.493635+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Startup Кухня",
@@ -10814,7 +10816,7 @@
   ],
   "first_seen": "2026-12-01T13:11:24.754477+00:00",
   "sent_at": "2026-12-01T13:11:30.572160+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-04T04:13:19.493635+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -11287,7 +11289,7 @@
    "@qazstartup"
   ],
   "first_seen": "2026-12-02T13:11:30.492490+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-04T04:13:19.493635+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -11454,9 +11456,10 @@
    "@startupchoyxona"
   ],
   "first_seen": "2026-12-02T13:11:30.565883+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-04T04:13:19.493635+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Econet E-Novate Hackathon 2026",
@@ -11595,9 +11598,10 @@
    "@startup_course_com"
   ],
   "first_seen": "2026-12-03T13:09:15.226462+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-04T04:13:19.493635+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Saturday Speaking Club: Goodbye 2026, Hello 2027!",
@@ -11680,6 +11684,87 @@
    "Opportunities for Youth"
   ],
   "first_seen": "2026-12-03T13:09:15.314164+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Microsoft Ignite Local",
+  "kind": "meetup",
+  "summary": "Митап и панельная дискуссия с архитекторами и экспертами Microsoft по ИИ, безопасности и облачным решениям в Алматы.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2026-12-05",
+  "end_date": "2026-12-05",
+  "deadline": "",
+  "who": "Все желающие, разработчики, интересующиеся AI и облачными технологиями",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Офлайн-митап в Алматы с инженерами Microsoft, отлично подходит для нетворкинга и опыта.",
+  "link": "https://t.me/blackicehackerspace/115",
+  "post_url": "https://t.me/uppertunity/730",
+  "source": "@uppertunity",
+  "id": "da2c225092",
+  "sources": [
+   "@uppertunity"
+  ],
+  "first_seen": "2026-12-04T04:13:10.703419+00:00",
+  "sent_at": "2026-12-04T04:13:19.493635+00:00",
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Cosmo Hacks 2026",
+  "kind": "hackathon",
+  "summary": "Онлайн-хакатон с призовым фондом от $500.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-18",
+  "end_date": "2026-12-21",
+  "deadline": "2026-12-21",
+  "who": "Разработчики, студенты",
+  "prize": "От $500",
+  "flags": [],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Доступный онлайн-хакатон с денежным призом и достаточным временем на подготовку.",
+  "link": "https://hackathon.kz/event?slug=cosmo-hacks-2026",
+  "post_url": "https://t.me/hackathon_kz/176",
+  "source": "@hackathon_kz",
+  "id": "f9248494fa",
+  "sources": [
+   "@hackathon_kz"
+  ],
+  "first_seen": "2026-12-04T04:13:10.732197+00:00",
+  "sent_at": "dupe",
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Demo Day программы Almaty Hub Incubation",
+  "kind": "startup",
+  "summary": "Демо-день стартапов инкубатора Almaty Hub для нетворкинга и знакомства с проектами.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2026-12-10",
+  "end_date": "2026-12-10",
+  "deadline": "",
+  "who": "Все желающие, инвесторы, стартаперы, разработчики",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Интересно для понимания стартап-рынка и нетворкинга в Алматы, но это зрительское мероприятие.",
+  "link": "http://astanahub.com/ru/event/almaty-hub-demo-day-almaty-hub-incubation?&utm_source=startup.vg",
+  "post_url": "https://t.me/startup_course_com/6449",
+  "source": "@startup_course_com",
+  "id": "81319a257c",
+  "sources": [
+   "@startup_course_com"
+  ],
+  "first_seen": "2026-12-04T04:13:10.767649+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
