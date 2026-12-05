@@ -7223,9 +7223,10 @@
    "Opportunity Desk"
   ],
   "first_seen": "2026-11-25T04:10:52.057583+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-05T13:08:37.565345+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "SparkUp Initiative Fellowship 2027",
@@ -12183,6 +12184,145 @@
    "Opportunity Desk"
   ],
   "first_seen": "2026-12-05T04:09:23.967781+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Воркшоп «Bridging the Gap: A Peacebuilding and Mediation Workshop»",
+  "kind": "meetup",
+  "summary": "Интерактивный воркшоп и симуляция по техникам ведения переговоров, медиации и разрешения конфликтов в Алматы.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2026-12-11",
+  "end_date": "2026-12-11",
+  "deadline": "",
+  "who": "Молодёжь от 14 лет с владением английским языком",
+  "prize": "",
+  "flags": [
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Очный практический воркшоп в Алматы на английском языке, отличная возможность прокачать софт-скилы и презентацию.",
+  "link": "https://docs.google.com/forms/d/12qlSiByVJQ2za5hflTvVxPWG81SJIrSy06SvismH3EU/preview",
+  "post_url": "https://t.me/asmsalmaty/5252",
+  "source": "@asmsalmaty",
+  "id": "6ae18ce3e6",
+  "sources": [
+   "@asmsalmaty"
+  ],
+  "first_seen": "2026-12-05T13:08:18.960180+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Бизнес-лекция «Data Is the New Oil» от NU GSB",
+  "kind": "meetup",
+  "summary": "Онлайн-выступление экономиста Высшей школы бизнеса NU о прикладном анализе данных в Казахстане.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-07",
+  "end_date": "2026-12-07",
+  "deadline": "",
+  "who": "Все желающие, аналитики, интересующиеся бизнесом и данными",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 5,
+  "why": "Качественная казахстанская онлайн-лекция про реальную аналитику данных, но пассивный формат вебинара.",
+  "link": "https://b24-zdey0s.bitrix24.site/crm_form_czslj/",
+  "post_url": "https://t.me/qazstartup/302",
+  "source": "@qazstartup",
+  "id": "883cad3a2c",
+  "sources": [
+   "@qazstartup"
+  ],
+  "first_seen": "2026-12-05T13:08:18.970825+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Хакатон «Уральский вайб код»",
+  "kind": "hackathon",
+  "summary": "Хакатон для студентов с практическими кейсами от Сбера, ЕВРАЗ и регионального министерства.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-12",
+  "end_date": "2026-12-13",
+  "deadline": "2026-12-07",
+  "who": "Студенты и старшеклассники в командах от 3 до 5 человек",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 5,
+  "why": "Хакатон с реальными корпоративными кейсами, но российский организатор и не указаны денежные призы.",
+  "link": "https://hackrus.ru/1408",
+  "post_url": "https://t.me/hackathonsrus/1662",
+  "source": "@hackathonsrus",
+  "id": "01aa2042c8",
+  "sources": [
+   "@hackathonsrus"
+  ],
+  "first_seen": "2026-12-05T13:08:18.981622+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Reading Club в American Corner Almaty",
+  "kind": "meetup",
+  "summary": "Регулярный книжный клуб для обсуждения литературы и практики разговорного английского языка в Алматы.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2026-12-19",
+  "end_date": "2026-12-19",
+  "deadline": "",
+  "who": "Все желающие от 14 лет с уровнем английского Intermediate+",
+  "prize": "",
+  "flags": [
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 4,
+  "why": "Бесплатно и очно в Алматы, развивает разговорный английский, но не связано напрямую со стартапами или IT.",
+  "link": "https://docs.google.com/forms/d/1wGff6xz33-Vkq42Srubo7w33qry7zJl6C6qhMeCPzXs/preview",
+  "post_url": "https://t.me/asmsalmaty/5250",
+  "source": "@asmsalmaty",
+  "id": "951f4616c2",
+  "sources": [
+   "@asmsalmaty"
+  ],
+  "first_seen": "2026-12-05T13:08:18.993442+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Митап «AIDAM: Бизнес с AI: где проходит граница доверия?»",
+  "kind": "meetup",
+  "summary": "Встреча о кейсах применения ИИ в бизнесе и границах делегирования решений алгоритмам.",
+  "city": "Ташкент",
+  "online": false,
+  "start_date": "2026-12-10",
+  "end_date": "2026-12-10",
+  "deadline": "",
+  "who": "Предприниматели, стартаперы, разработчики",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 2,
+  "why": "Тема интересная для бизнеса, но формат строго очный в Ташкенте без компенсации проезда.",
+  "link": "https://osnovaedu.uz/business/events/biznes-s-ai-gde-prohodit-granitsa-doveriya",
+  "post_url": "https://t.me/startupchoyxona/4011",
+  "source": "@startupchoyxona",
+  "id": "77ac971867",
+  "sources": [
+   "@startupchoyxona"
+  ],
+  "first_seen": "2026-12-05T13:08:19.005808+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
