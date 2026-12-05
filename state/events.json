@@ -715,7 +715,7 @@
    "@startup_course_com"
   ],
   "first_seen": "2026-11-19T12:23:22.037399+00:00",
-  "sent_at": null,
+  "sent_at": "dupe",
   "reminded_at": null,
   "feedback": null
  },
@@ -3165,7 +3165,7 @@
   ],
   "first_seen": "2026-11-19T12:23:22.748510+00:00",
   "sent_at": "2026-12-01T04:09:48.812125+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-05T04:10:02.794175+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -10109,7 +10109,7 @@
    "@dsmlkz_news"
   ],
   "first_seen": "2026-11-30T13:12:10.406892+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-05T04:10:02.794175+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -11459,7 +11459,7 @@
   ],
   "first_seen": "2026-12-02T13:11:30.565883+00:00",
   "sent_at": "2026-12-04T04:13:19.493635+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-05T04:10:02.794175+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -11767,7 +11767,7 @@
    "@startup_course_com"
   ],
   "first_seen": "2026-12-04T04:13:10.767649+00:00",
-  "sent_at": null,
+  "sent_at": "dupe",
   "reminded_at": null,
   "feedback": null
  },
@@ -11825,7 +11825,7 @@
    "@hackathonsrus"
   ],
   "first_seen": "2026-12-04T13:13:17.415942+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-05T04:10:02.794175+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -11906,9 +11906,10 @@
    "Devpost"
   ],
   "first_seen": "2026-12-04T13:13:17.434843+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-05T04:10:02.794175+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "День создания Zcash в Астане",
@@ -11933,9 +11934,10 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-12-04T13:13:17.448076+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-05T04:10:02.794175+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Бесплатный пробный урок по Go в Алматы",
@@ -12041,6 +12043,146 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-12-04T13:13:17.482420+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Demo Day: AI'preneurs × Tech Incubator",
+  "kind": "startup",
+  "summary": "Совместный демо-день стартапов AI'preneurs и Tech Incubator в стиле GTA 6 с питчами AI-проектов и нетворкингом.",
+  "city": "Астана",
+  "online": false,
+  "start_date": "2026-12-18",
+  "end_date": "2026-12-18",
+  "deadline": "",
+  "who": "все желающие, стартаперы, разработчики",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 5,
+  "why": "Интересный технологичный демо-день с AI-стартапами, но проходит очно в Астане.",
+  "link": "https://form.astanahub.com/form/view/248018",
+  "post_url": "https://t.me/astana_hub/7535",
+  "source": "@astana_hub",
+  "id": "2bea5673fd",
+  "sources": [
+   "@astana_hub"
+  ],
+  "first_seen": "2026-12-05T04:09:23.916899+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "TechnoWomen Mentor Day: Честно о неудачах!",
+  "kind": "meetup",
+  "summary": "Встреча в Нархозе с разбором факапов, формулированием целей на 2027 год и последующими менторскими сессиями.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2026-12-17",
+  "end_date": "2026-12-17",
+  "deadline": "",
+  "who": "женщины в бизнесе и технологиях",
+  "prize": "",
+  "flags": [
+   "women_only",
+   "paid"
+  ],
+  "is_freebie": false,
+  "score": 3,
+  "why": "Мероприятие в Алматы, но рассчитано только на девушек и является платным для гостей.",
+  "link": "http://forms.gle/mytZ5ZTmQp696Pvo6",
+  "post_url": "https://t.me/startup_course_com/6450",
+  "source": "@startup_course_com",
+  "id": "f6f6de7aa7",
+  "sources": [
+   "@startup_course_com"
+  ],
+  "first_seen": "2026-12-05T04:09:23.927595+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "WIPO Young Experts Program 2027–2028",
+  "kind": "internship",
+  "summary": "Двухлетняя оплачиваемая программа в Женеве со стипендией 5 000 CHF в месяц для молодых специалистов в области интеллектуальной собственности.",
+  "city": "Женева",
+  "online": false,
+  "start_date": "2027-05-01",
+  "end_date": "",
+  "deadline": "2026-12-17",
+  "who": "специалисты до 30 лет с опытом от 2 лет",
+  "prize": "5 000 CHF в месяц",
+  "flags": [
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 3,
+  "why": "Высокая стипендия в Женеве, но программа требует 2 года опыта в сфере IP и долгосрочный переезд за рубеж.",
+  "link": "https://www.wipo.int/academy/en/",
+  "post_url": "https://opportunitiesforyouth.org/2026/12/05/wipo-young-experts-program-2027-2028-eligibility-benefits-and-how-to-apply/",
+  "source": "Opportunities for Youth",
+  "id": "93c7220911",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-12-05T04:09:23.937341+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "От MVP к первым юзерам",
+  "kind": "meetup",
+  "summary": "Митап о том, как презентовать MVP, показать ценность продукта первым пользователям и подготовиться к Demo Day.",
+  "city": "Павлодар",
+  "online": true,
+  "start_date": "2026-12-05",
+  "end_date": "2026-12-05",
+  "deadline": "",
+  "who": "стартаперы, начинающие фаундеры, разработчики",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Полезная тема про презентации и первые продажи/MVP, доступен гибридный формат, но событие проходит сегодня и в источнике нет прямой ссылки.",
+  "link": "",
+  "post_url": "https://astanahub.com/ru/event/ot-mvp-k-pervym-iuzeram",
+  "source": "Astana Hub (календарь)",
+  "id": "87d2e5f8ba",
+  "sources": [
+   "Astana Hub (календарь)"
+  ],
+  "first_seen": "2026-12-05T04:09:23.945360+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Opportunity Desk Impact Challenge (ODIC) 2026",
+  "kind": "social",
+  "summary": "Глобальный конкурс для молодежи, создающей инновационные и социальные решения для решения проблем сообществ.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "молодежные лидеры, авторы социальных и инновационных проектов",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 5,
+  "why": "Международный челлендж социальных проектов и инициатив, но в тексте отсутствуют ссылки и точные даты дедлайна.",
+  "link": "",
+  "post_url": "https://opportunitydesk.org/2026/12/04/final-call-applications-for-the-opportunity-desk-impact-challenge-odic-2026-are-closing-soon/",
+  "source": "Opportunity Desk",
+  "id": "46c87c2b8b",
+  "sources": [
+   "Opportunity Desk"
+  ],
+  "first_seen": "2026-12-05T04:09:23.967781+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
