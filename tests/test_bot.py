@@ -351,3 +351,13 @@ def test_catalog_lists_only_still_open_and_splits_cleanly():
         assert len(t) <= 1500
         last = t.rstrip().splitlines()[-1]
         assert last[:1].isdigit(), f"message ends with a header: {last}"
+
+
+def test_stars_raise_priority_and_only_cloud_reads_them(monkeypatch):
+    s = m.llm.feedback_summary([ev("XCELERATE", kind="hackathon", feedback="up")])
+    assert "не значит «не нравится»" in s and "XCELERATE (hackathon, Алматы)" in s
+    assert "не значит «не нравится»" in m.llm.feedback_summary([])
+    monkeypatch.setenv("OPP_RUNNER", "pc")
+    assert not m.reads_votes()
+    monkeypatch.setenv("OPP_RUNNER", "cloud")
+    assert m.reads_votes()

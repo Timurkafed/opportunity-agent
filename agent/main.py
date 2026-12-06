@@ -201,6 +201,8 @@ def process_updates(bot, meta, events, pages=10):
         if len(ups) < 100:
             break
     print(f"  updates: {total}, votes: {votes}")
+    if total and not votes:
+        print("  ! updates without votes: check that nothing else reads this bot's updates")
 
 
 def _handle_update(bot, meta, by_id, u, keyboards=None):
@@ -243,6 +245,12 @@ def _handle_update(bot, meta, by_id, u, keyboards=None):
         except Exception:
             pass  # old callbacks can't be answered; that's fine
     return 1
+
+
+def reads_votes():
+    """Telegram hands each button press to whoever asks first. Only the main (cloud) runner reads them,
+    so presses never end up in a backup runner whose memory may not reach the repository."""
+    return os.environ.get("OPP_RUNNER", "") != "pc"
 
 
 def notify_failure(meta, text):
@@ -413,8 +421,11 @@ def run(meta, dry, no_send, mode=None):
         bot = tg.Bot(os.environ["TELEGRAM_BOT_TOKEN"])
         if os.environ.get("TELEGRAM_CHAT_ID"):
             meta["chat_id"] = int(os.environ["TELEGRAM_CHAT_ID"])
-        print("1) Reading 👍/👎 ...")
-        process_updates(bot, meta, events)
+        print("1) Reading ⭐ ...")
+        if reads_votes():
+            process_updates(bot, meta, events)
+        else:
+            print("  skipped: the laptop leaves button presses for the cloud run")
 
     print("2) Collecting ...")
     items, stats, errors = collect.collect_all(sources, seen, days_back=14 if first_run else 10)
@@ -471,7 +482,7 @@ def run(meta, dry, no_send, mode=None):
         print(f"\nGemini calls: {gem.calls}  (preview: memory not saved)")
         return
 
-    if not meta.get("chat_id"):  # maybe Start was pressed while we were collecting
+    if not meta.get("chat_id") and reads_votes():  # maybe Start was pressed while we were collecting
         process_updates(bot, meta, events)
     chat = meta.get("chat_id")
     if not chat:

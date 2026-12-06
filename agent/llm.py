@@ -218,22 +218,29 @@ EXTRACT_RULES = """Ты отбираешь возможности для одн�
 - link: ссылка на регистрацию или подробности ТОЛЬКО из списка ссылок этого материала; если подходящей нет — пустая строка."""
 
 
+STAR_RULE = ("Как читать отметки: ⭐ пользователь ставит тому, что ему особенно интересно и куда он, скорее всего, "
+             "регистрируется. Такие события и похожие на них (тот же тип, тема, организатор, формат) ставь выше. "
+             "Отсутствие ⭐ НЕ значит «не нравится»: он часто смотрит и даже регистрируется без отметок. "
+             "Неотмеченное оценивай как обычно и не занижай.")
+
+
 def feedback_summary(events):
     rated = [e for e in events if e.get("feedback")]
     if not rated:
-        return "Пока нет оценок."
-    lines = []
-    by_kind = {}
+        return "Пока нет отметок. " + STAR_RULE
+    lines = [STAR_RULE]
+    kinds = {}
     for e in rated:
-        k = by_kind.setdefault(e["kind"], [0, 0])
-        k[0 if e["feedback"] == "up" else 1] += 1
-    lines.append("По типам (👍/👎): " + ", ".join(f"{k} {u}/{d}" for k, (u, d) in by_kind.items()))
-    ups = [e["title"] for e in rated if e["feedback"] == "up"][-15:]
+        if e["feedback"] == "up":
+            kinds[e["kind"]] = kinds.get(e["kind"], 0) + 1
+    if kinds:
+        lines.append("Отмечено ⭐ по типам: " + ", ".join(f"{k} {n}" for k, n in sorted(kinds.items(), key=lambda x: -x[1])))
+    ups = [f"{e['title']} ({e['kind']}, {e.get('city') or '?'})" for e in rated if e["feedback"] == "up"][-20:]
     downs = [e["title"] for e in rated if e["feedback"] == "down"][-15:]
     if ups:
-        lines.append("Понравилось: " + "; ".join(ups))
+        lines.append("Отмечено ⭐: " + "; ".join(ups))
     if downs:
-        lines.append("Не понравилось: " + "; ".join(downs))
+        lines.append("Не понравилось (👎 из старых кнопок): " + "; ".join(downs))
     return "\n".join(lines)
 
 
