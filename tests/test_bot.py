@@ -332,3 +332,22 @@ def test_feed_page_lists_live_events_with_filters():
     assert page.count("<article") == 2 and "Старое" not in page and "Повтор" not in page
     assert page.index("Отмеченное &lt;b&gt;") < page.index("Decentrathon")   # starred first, escaped
     assert 'data-place="almaty"' in page and "подать до 25 ноя (3 дн.)" in page
+
+
+def test_catalog_lists_only_still_open_and_splits_cleanly():
+    from agent import catalog
+    today = datetime(2026, 12, 6, 14, 0, tzinfo=m.ALMATY)
+    events = [ev(f"Хакатон номер {i} " + "очень длинное название " * 4, "2026-12-20", kind="hackathon",
+                 city="Алматы" if i % 2 else "Онлайн", id=f"h{i}") for i in range(40)]
+    events += [ev("Прошёл дедлайн", "2026-12-20", deadline="2026-12-01", id="old"),
+               ev("Уже началось", "2026-12-01", id="started"),
+               ev("Повтор", "2026-12-20", sent_at="dupe", id="dup")]
+    msgs = catalog.build(events, today, limit=1500)
+    numbered = [e for _, nums in msgs for e in nums]
+    assert len(numbered) == 40 and len(msgs) > 1
+    text = "\n".join(t for t, _ in msgs)
+    assert "Прошёл дедлайн" not in text and "Уже началось" not in text and "Повтор" not in text
+    for t, _ in msgs:
+        assert len(t) <= 1500
+        last = t.rstrip().splitlines()[-1]
+        assert last[:1].isdigit(), f"message ends with a header: {last}"

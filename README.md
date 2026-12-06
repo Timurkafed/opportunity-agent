@@ -40,6 +40,7 @@ GitHub Actions заблокирован из-за оплаты, `digest.yml` в�
 python -m agent.main --dry       # только сбор, ключи не нужны
 python -m agent.main --no-send   # сбор + Gemini, дайджест печатается в консоль (нужен GEMINI_API_KEY)
 python -m agent.main --force     # настоящий запуск, даже если другой был меньше 4 часов назад
+python -m agent.catalog          # прислать в Telegram всё, куда ещё можно успеть (--print: только показать)
 python -m pytest tests           # проверки
 ```
 
