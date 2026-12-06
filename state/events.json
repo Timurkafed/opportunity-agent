@@ -9946,9 +9946,10 @@
    "@thetechkz"
   ],
   "first_seen": "2026-11-30T13:12:10.300027+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-06T04:08:33.833630+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Young Leaders Program, Global Baku Forum",
@@ -11908,7 +11909,7 @@
   ],
   "first_seen": "2026-12-04T13:13:17.434843+00:00",
   "sent_at": "2026-12-05T04:10:02.794175+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-06T04:08:33.833630+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -12240,7 +12241,7 @@
    "@qazstartup"
   ],
   "first_seen": "2026-12-05T13:08:18.970825+00:00",
-  "sent_at": null,
+  "sent_at": "dupe",
   "reminded_at": null,
   "feedback": null
  },
@@ -12267,9 +12268,10 @@
    "@hackathonsrus"
   ],
   "first_seen": "2026-12-05T13:08:18.981622+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-06T04:08:33.833630+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Reading Club в American Corner Almaty",
@@ -12323,6 +12325,62 @@
    "@startupchoyxona"
   ],
   "first_seen": "2026-12-05T13:08:19.005808+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Minimalist Hack",
+  "kind": "hackathon",
+  "summary": "Онлайн-хакатон для начинающих по разработке мобильных и игровых проектов.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-05",
+  "end_date": "2026-12-07",
+  "deadline": "2026-12-07",
+  "who": "Все желающие, разработчики (beginner friendly)",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 5,
+  "why": "Онлайн-хакатон, доступен для участия, но без призового фонда и очень мало участников.",
+  "link": "",
+  "post_url": "https://minimum-hack.devpost.com/",
+  "source": "Devpost",
+  "id": "c61e1c9d84",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-12-06T04:08:07.312670+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "European Solidarity Corps: Volunteering & Local Projects",
+  "kind": "volunteer",
+  "summary": "Программа оплачиваемого международного волонтёрства в странах Европы и проектах солидарности.",
+  "city": "Онлайн",
+  "online": false,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "Молодёжь от 18 до 30 лет (гуманитарная помощь до 35 лет)",
+  "prize": "Полное финансирование (проживание, дорога, карманные расходы)",
+  "flags": [
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Полностью оплачиваемое волонтёрство за рубежом, подходит по возрасту, развивает социальные и лидерские навыки.",
+  "link": "https://youth.europa.eu/solidarity/register_en",
+  "post_url": "https://opportunitiesforyouth.org/2026/12/05/european-solidarity-corps-volunteering-local-projects-and-humanitarian-aid-fully-funded/",
+  "source": "Opportunities for Youth",
+  "id": "937d937dd6",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-12-06T04:08:07.338653+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
