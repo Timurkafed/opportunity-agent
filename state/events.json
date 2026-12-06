@@ -11358,7 +11358,7 @@
   "city": "Онлайн",
   "online": true,
   "start_date": "2026-12-09",
-  "end_date": "",
+  "end_date": "2026-12-09",
   "deadline": "",
   "who": "студенты",
   "prize": "",
@@ -11933,7 +11933,8 @@
   "source": "Astana Hub (календарь)",
   "id": "6ff4a86872",
   "sources": [
-   "Astana Hub (календарь)"
+   "Astana Hub (календарь)",
+   "@mentoria_organization"
   ],
   "first_seen": "2026-12-04T13:13:17.448076+00:00",
   "sent_at": "2026-12-05T04:10:02.794175+00:00",
