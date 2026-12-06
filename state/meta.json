@@ -1,7 +1,7 @@
 {
  "last_run": "2026-12-06T13:13:53.334690+00:00",
  "gemini_calls_last_run": 3,
- "tg_offset": 992753181,
+ "tg_offset": 992753199,
  "chat_id": 841226328,
  "sources": {
   "Opportunity Desk": {
@@ -161,6 +161,6 @@
    "last_new": "2026-12-05T13:08"
   }
  },
- "saved_at": "2026-12-06T18:23:59.261011+00:00",
+ "saved_at": "2026-12-06T19:29:26.859386+00:00",
  "runner": "cloud"
 }

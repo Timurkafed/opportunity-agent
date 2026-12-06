@@ -2406,7 +2406,7 @@
   "first_seen": "2026-11-19T12:23:22.476374+00:00",
   "sent_at": "2026-11-21T04:10:45.971270+00:00",
   "reminded_at": null,
-  "feedback": null,
+  "feedback": "up",
   "tier": "top"
  },
  {
@@ -2434,7 +2434,7 @@
   "first_seen": "2026-11-19T12:23:22.480903+00:00",
   "sent_at": "2026-11-21T04:10:45.971270+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": "up"
  },
  {
   "title": "Reddit’s Game of the Day Hackathon",
@@ -2704,7 +2704,7 @@
   "first_seen": "2026-11-19T12:23:22.523399+00:00",
   "sent_at": "2026-11-27T04:11:21.293045+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": "up"
  },
  {
   "title": "ESE1110 Fall 2026",
@@ -8152,7 +8152,7 @@
   "first_seen": "2026-11-26T13:09:39.289289+00:00",
   "sent_at": "2026-11-27T04:11:21.293045+00:00",
   "reminded_at": null,
-  "feedback": null,
+  "feedback": "up",
   "tier": "top"
  },
  {
@@ -11212,7 +11212,7 @@
   "first_seen": "2026-12-02T04:11:29.751592+00:00",
   "sent_at": "2026-12-02T04:11:37.308123+00:00",
   "reminded_at": null,
-  "feedback": null,
+  "feedback": "up",
   "tier": "top"
  },
  {
