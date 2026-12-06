@@ -224,11 +224,18 @@ STAR_RULE = ("Как читать отметки: ⭐ пользователь �
              "Неотмеченное оценивай как обычно и не занижай.")
 
 
+# 06.12.2026: most presses were lost (someone else reads the bot's updates), so the few stars we have are
+# not representative. While True, stars are only a weak hint. Set to False once presses arrive reliably.
+STARS_INCOMPLETE = True
+WEAK_NOTE = ("ВАЖНО: сейчас до бота дошла лишь малая часть отметок, поэтому список ниже неполный. Используй его "
+             "только как слабую подсказку и не поднимай похожее сильно.")
+
+
 def feedback_summary(events):
     rated = [e for e in events if e.get("feedback")]
     if not rated:
         return "Пока нет отметок. " + STAR_RULE
-    lines = [STAR_RULE]
+    lines = [STAR_RULE] + ([WEAK_NOTE] if STARS_INCOMPLETE else [])
     kinds = {}
     for e in rated:
         if e["feedback"] == "up":
