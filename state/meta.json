@@ -10,13 +10,13 @@
   },
   "Devpost": {
    "errors_in_row": 0,
-   "last_new": "2026-12-06T04:08"
+   "last_new": "2026-12-07T04:10"
   },
   "@aieseckz": {
    "errors_in_row": 0
   },
   "The Tech: IT-афиша": {
-   "errors_in_row": 17,
+   "errors_in_row": 18,
    "last_new": "2026-11-24T04:12",
    "last_error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
   },
@@ -25,12 +25,13 @@
    "last_new": "2026-12-05T04:09"
   },
   "Astana Hub (календарь)": {
-   "errors_in_row": 0,
-   "last_new": "2026-12-05T04:09"
+   "errors_in_row": 1,
+   "last_new": "2026-12-05T04:09",
+   "last_error": "HTTP Error 502: Bad Gateway"
   },
   "Opportunities for Youth": {
    "errors_in_row": 0,
-   "last_new": "2026-12-06T13:13"
+   "last_new": "2026-12-07T04:10"
   },
   "@wwaikz": {
    "errors_in_row": 0
@@ -67,11 +68,11 @@
   },
   "@hackathonsrus": {
    "errors_in_row": 0,
-   "last_new": "2026-12-05T13:08"
+   "last_new": "2026-12-07T04:10"
   },
   "@startupchoyxona": {
    "errors_in_row": 0,
-   "last_new": "2026-12-06T13:13"
+   "last_new": "2026-12-07T04:10"
   },
   "Unstop": {
    "errors_in_row": 0,
@@ -96,7 +97,7 @@
   },
   "dev.events (Казахстан)": {
    "errors_in_row": 0,
-   "last_new": "2026-12-06T13:13"
+   "last_new": "2026-12-07T04:10"
   },
   "@digitaljuz": {
    "errors_in_row": 0,
@@ -136,7 +137,7 @@
    "errors_in_row": 0
   },
   "ETHGlobal": {
-   "errors_in_row": 19,
+   "errors_in_row": 20,
    "last_new": "2026-11-21T04:10",
    "last_error": "HTTP Error 403: Forbidden"
   },
@@ -150,7 +151,7 @@
   },
   "@startup_course_com": {
    "errors_in_row": 0,
-   "last_new": "2026-12-06T13:13"
+   "last_new": "2026-12-07T04:10"
   },
   "@startupVGlobal": {
    "errors_in_row": 0,
@@ -161,6 +162,6 @@
    "last_new": "2026-12-05T13:08"
   }
  },
- "saved_at": "2026-12-06T19:29:26.859386+00:00",
+ "saved_at": "2026-12-07T04:10:47.266878+00:00",
  "runner": "cloud"
 }

@@ -12385,5 +12385,88 @@
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
+ },
+ {
+  "title": "ada4her Case Championship 2027",
+  "kind": "case",
+  "summary": "Международный чемпионат кейсов по направлениям STEM & ICT и Economics & Business с финалом в Алматы.",
+  "city": "Алматы",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-01-05",
+  "who": "Девушки от 10 до 20 лет",
+  "prize": "Ценный опыт и призы от организаторов",
+  "flags": [
+   "women_only"
+  ],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Интересный кейс-чемпионат с финалом в Алматы, но только для девушек.",
+  "link": "https://ada4her.vercel.app/#register",
+  "post_url": "https://t.me/startupchoyxona/4014",
+  "source": "@startupchoyxona",
+  "id": "d4c3034257",
+  "sources": [
+   "@startupchoyxona"
+  ],
+  "first_seen": "2026-12-07T04:10:45.699604+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Fuckup Talks: December Edition",
+  "kind": "meetup",
+  "summary": "Митап в Ташкенте, где основатели образовательных компаний делятся своими ошибками и факапами в EdTech.",
+  "city": "Ташкент",
+  "online": false,
+  "start_date": "2026-12-26",
+  "end_date": "2026-12-26",
+  "deadline": "",
+  "who": "Фаундеры, инвесторы, IT-специалисты",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 3,
+  "why": "Очное мероприятие в Ташкенте без оплаты дороги, далеко от Алматы.",
+  "link": "https://t.me/stanbasetech",
+  "post_url": "https://t.me/startupchoyxona/4017",
+  "source": "@startupchoyxona",
+  "id": "85d648f12d",
+  "sources": [
+   "@startupchoyxona"
+  ],
+  "first_seen": "2026-12-07T04:10:45.706871+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "TechArenaX Vibe Coding Challenge — Season 01",
+  "kind": "hackathon",
+  "summary": "Онлайн-хакатон на платформе Devpost для разработчиков любого уровня.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-06",
+  "end_date": "2026-12-09",
+  "deadline": "2026-12-09",
+  "who": "Разработчики, начинающие",
+  "prize": "$50",
+  "flags": [],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Короткий онлайн-хакатон на Devpost, отличный формат для практики и портфолио.",
+  "link": "",
+  "post_url": "https://techarenax-vcc-s01.devpost.com/",
+  "source": "Devpost",
+  "id": "9e338bfedf",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-12-07T04:10:45.716108+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
  }
 ]
