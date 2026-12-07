@@ -12468,5 +12468,59 @@
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
+ },
+ {
+  "title": "ИИ-агенты в работе продакт-менеджера: от discovery до delivery",
+  "kind": "meetup",
+  "summary": "Митап в Almaty Hub об использовании AI-агентов в работе продакт-менеджера от Серика Мергенбаева.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2026-12-15",
+  "end_date": "2026-12-15",
+  "deadline": "",
+  "who": "все желающие, разработчики, продакт-менеджеры",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Проходит очно в Алматы, интересная тема про ИИ для продуктовых задач.",
+  "link": "",
+  "post_url": "https://astanahub.com/ru/event/ii-agenty-v-rabote-prodakt-menedzhera-ot-discovery-do-delivery",
+  "source": "Astana Hub (календарь)",
+  "id": "2940baddf5",
+  "sources": [
+   "Astana Hub (календарь)"
+  ],
+  "first_seen": "2026-12-07T13:12:52.514053+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Google Play x Unity Game Developer Training Program 2027",
+  "kind": "freebie",
+  "summary": "Бесплатная обучающая программа по разработке игр от Google Play и Unity с возможностью подготовки к сертификации.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2026-12-13",
+  "who": "разработчики, энтузиасты",
+  "prize": "Сертификация Unity Certified Associate",
+  "flags": [],
+  "is_freebie": true,
+  "score": 7,
+  "why": "Отличная бесплатная программа и шанс получить сертификат от Unity и Google.",
+  "link": "",
+  "post_url": "https://opportunitydesk.org/2026/12/07/google-play-x-unity-game-developer-training-program-2027/",
+  "source": "Opportunity Desk",
+  "id": "626776fa03",
+  "sources": [
+   "Opportunity Desk"
+  ],
+  "first_seen": "2026-12-07T13:12:52.538237+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
  }
 ]
