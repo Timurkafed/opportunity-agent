@@ -6,7 +6,7 @@
  "sources": {
   "Opportunity Desk": {
    "errors_in_row": 0,
-   "last_new": "2026-12-09T04:10"
+   "last_new": "2026-12-09T13:08"
   },
   "Devpost": {
    "errors_in_row": 0,
@@ -17,20 +17,20 @@
    "last_new": "2026-12-09T04:10"
   },
   "The Tech: IT-афиша": {
-   "errors_in_row": 22,
+   "errors_in_row": 23,
    "last_new": "2026-11-24T04:12",
    "last_error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
   },
   "@grants_scholarships": {
    "errors_in_row": 0,
-   "last_new": "2026-12-09T04:10"
+   "last_new": "2026-12-09T13:08"
   },
   "Astana Hub (календарь)": {
    "errors_in_row": 0,
-   "last_new": "2026-12-09T04:10"
+   "last_new": "2026-12-09T13:08"
   },
   "Opportunities for Youth": {
-   "errors_in_row": 1,
+   "errors_in_row": 2,
    "last_new": "2026-12-08T13:14",
    "last_error": "HTTP Error 403: Forbidden"
   },
@@ -39,25 +39,26 @@
   },
   "@qazstartup": {
    "errors_in_row": 0,
-   "last_new": "2026-12-09T04:10"
+   "last_new": "2026-12-09T13:08"
   },
   "@thetechkz": {
    "errors_in_row": 0,
-   "last_new": "2026-12-09T04:10"
+   "last_new": "2026-12-09T13:08"
   },
   "Taikai": {
    "errors_in_row": 0,
    "last_new": "2026-12-05T04:09"
   },
   "@aiesecinalmaty": {
-   "errors_in_row": 0
+   "errors_in_row": 0,
+   "last_new": "2026-12-09T13:08"
   },
   "GDG Almaty": {
    "errors_in_row": 0
   },
   "@huntmeinternship": {
    "errors_in_row": 0,
-   "last_new": "2026-12-09T04:10"
+   "last_new": "2026-12-09T13:08"
   },
   "@datanomika": {
    "errors_in_row": 0,
@@ -69,11 +70,11 @@
   },
   "@hackathonsrus": {
    "errors_in_row": 0,
-   "last_new": "2026-12-08T13:14"
+   "last_new": "2026-12-09T13:08"
   },
   "@startupchoyxona": {
    "errors_in_row": 0,
-   "last_new": "2026-12-09T04:10"
+   "last_new": "2026-12-09T13:08"
   },
   "Unstop": {
    "errors_in_row": 0,
@@ -91,7 +92,7 @@
   },
   "@uppertunity": {
    "errors_in_row": 0,
-   "last_new": "2026-12-09T04:10"
+   "last_new": "2026-12-09T13:08"
   },
   "@nuacmsc": {
    "errors_in_row": 0
@@ -106,13 +107,14 @@
   },
   "@techgardenalmaty": {
    "errors_in_row": 0,
-   "last_new": "2026-12-09T04:10"
+   "last_new": "2026-12-09T13:08"
   },
   "@nu_caseclub": {
    "errors_in_row": 0
   },
   "@itnomads_kz": {
-   "errors_in_row": 0
+   "errors_in_row": 0,
+   "last_new": "2026-12-09T13:08"
   },
   "@mlcomkz": {
    "errors_in_row": 0,
@@ -128,7 +130,7 @@
   },
   "@codenrock": {
    "errors_in_row": 0,
-   "last_new": "2026-12-09T04:10"
+   "last_new": "2026-12-09T13:08"
   },
   "@astana_hub": {
    "errors_in_row": 0,
@@ -138,17 +140,17 @@
    "errors_in_row": 0
   },
   "ETHGlobal": {
-   "errors_in_row": 24,
+   "errors_in_row": 25,
    "last_new": "2026-11-21T04:10",
    "last_error": "HTTP Error 403: Forbidden"
   },
   "@dsmlkz_news": {
    "errors_in_row": 0,
-   "last_new": "2026-12-09T04:10"
+   "last_new": "2026-12-09T13:08"
   },
   "@techozimiz": {
    "errors_in_row": 0,
-   "last_new": "2026-12-08T13:14"
+   "last_new": "2026-12-09T13:08"
   },
   "@startup_course_com": {
    "errors_in_row": 0,
@@ -160,9 +162,9 @@
   },
   "@hackathon_kz": {
    "errors_in_row": 0,
-   "last_new": "2026-12-09T04:10"
+   "last_new": "2026-12-09T13:08"
   }
  },
- "saved_at": "2026-12-09T04:10:39.489142+00:00",
+ "saved_at": "2026-12-09T13:08:54.821169+00:00",
  "runner": "cloud"
 }

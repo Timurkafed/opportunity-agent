@@ -4413,7 +4413,8 @@
   "source": "Astana Hub (календарь)",
   "id": "1f9d1155ac",
   "sources": [
-   "Astana Hub (календарь)"
+   "Astana Hub (календарь)",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-11-21T04:10:39.094733+00:00",
   "sent_at": "2026-11-28T04:10:37.113007+00:00",
@@ -8901,7 +8902,8 @@
   "sources": [
    "@startup_course_com",
    "@mentoria_organization",
-   "@mlcomkz"
+   "@mlcomkz",
+   "@aiesecinalmaty"
   ],
   "first_seen": "2026-11-28T04:10:29.456455+00:00",
   "sent_at": "2026-11-28T04:10:37.113007+00:00",
@@ -12549,7 +12551,8 @@
   "id": "f82f51b8b8",
   "sources": [
    "@uppertunity",
-   "@qazstartup"
+   "@qazstartup",
+   "@techozimiz"
   ],
   "first_seen": "2026-12-08T04:08:38.200824+00:00",
   "sent_at": null,
@@ -13351,6 +13354,226 @@
    "Opportunity Desk"
   ],
   "first_seen": "2026-12-09T04:10:37.620584+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Неконференция в Терриконовой долине",
+  "kind": "meetup",
+  "summary": "Обсуждение практического опыта в бизнесе, маркетинге, финансах и применении ИИ.",
+  "city": "Караганда",
+  "online": true,
+  "start_date": "2026-12-11",
+  "end_date": "2026-12-11",
+  "deadline": "",
+  "who": "Маркетологи, предприниматели, IT-специалисты",
+  "prize": "",
+  "flags": [],
+  "is_freebie": true,
+  "score": 6,
+  "why": "Бесплатное гибридное мероприятие по бизнесу и ИИ.",
+  "link": "https://terricon.kz/kz/neconf?utm_source=tg#form",
+  "post_url": "https://t.me/qazstartup/314",
+  "source": "@qazstartup",
+  "id": "e24cff0c40",
+  "sources": [
+   "@qazstartup"
+  ],
+  "first_seen": "2026-12-09T13:08:52.710205+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "CINQUE CHALLENGE",
+  "kind": "contest",
+  "summary": "Командный междисциплинарный турнир по логике, креативности, бизнесу и инженерии.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2026-12-26",
+  "end_date": "2026-12-26",
+  "deadline": "2026-12-22",
+  "who": "Студенты 1-2 курса, школьники 8-11 классов",
+  "prize": "",
+  "flags": [
+   "paid"
+  ],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Интересный очный турнир в Алматы с кейсовыми и аналитическими задачами.",
+  "link": "https://cinque-challenge.vercel.app/",
+  "post_url": "https://t.me/itnomads_kz/1465",
+  "source": "@itnomads_kz",
+  "id": "6963a0d610",
+  "sources": [
+   "@itnomads_kz"
+  ],
+  "first_seen": "2026-12-09T13:08:52.716179+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "AI-хакатон Zero to One в Ташкенте",
+  "kind": "hackathon",
+  "summary": "Трехдневный хакатон по созданию реальных AI-продуктов с призовым фондом 48 млн сум.",
+  "city": "Ташкент",
+  "online": false,
+  "start_date": "2026-12-18",
+  "end_date": "2026-12-20",
+  "deadline": "2026-12-14",
+  "who": "Разработчики, энтузиасты AI",
+  "prize": "48 млн сум",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Крупный хакатон по искусственному интеллекту, но проходит очно в Ташкенте.",
+  "link": "https://t.me/foundershub_uz",
+  "post_url": "https://t.me/startupchoyxona/4025",
+  "source": "@startupchoyxona",
+  "id": "19a7048349",
+  "sources": [
+   "@startupchoyxona"
+  ],
+  "first_seen": "2026-12-09T13:08:52.725354+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Новогодний розыгрыш подарков от Almaty Hub",
+  "kind": "freebie",
+  "summary": "Розыгрыш MacBook Neo, очков Ray-Ban и наушников AirPods Pro среди подписчиков Instagram.",
+  "city": "Алматы",
+  "online": true,
+  "start_date": "2026-12-09",
+  "end_date": "2026-12-30",
+  "deadline": "2026-12-30",
+  "who": "Все желающие",
+  "prize": "MacBook Neo, Ray-Ban, AirPods Pro",
+  "flags": [
+   "giveaway"
+  ],
+  "is_freebie": true,
+  "score": 5,
+  "why": "Технологический розыгрыш, можно поучаствовать ради халявы.",
+  "link": "https://t.me/almaty_hub",
+  "post_url": "https://t.me/techgardenalmaty/1751",
+  "source": "@techgardenalmaty",
+  "id": "886d9ca41d",
+  "sources": [
+   "@techgardenalmaty"
+  ],
+  "first_seen": "2026-12-09T13:08:52.733586+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Цифровизация сельского хозяйства",
+  "kind": "meetup",
+  "summary": "Онлайн-встреча об опыте цифровизации, учете техники и запчастей в сельхозпредприятиях.",
+  "city": "Астана",
+  "online": true,
+  "start_date": "2026-12-15",
+  "end_date": "2026-12-15",
+  "deadline": "",
+  "who": "все желающие, разработчики",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 4,
+  "why": "Обычный вебинар/митап без соревновательного элемента, но можно глянуть онлайн.",
+  "link": "",
+  "post_url": "https://astanahub.com/ru/event/tsifrovizatsiia-selskogo-khoziaistva1796721127",
+  "source": "Astana Hub (календарь)",
+  "id": "67ae66e909",
+  "sources": [
+   "Astana Hub (календарь)"
+  ],
+  "first_seen": "2026-12-09T13:08:52.739962+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "YouInWay меняет продукт: ERP-система STAITER с ИИ-агентом для производства",
+  "kind": "meetup",
+  "summary": "Презентация и живой показ ERP-системы с ИИ-агентом для производств.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-15",
+  "end_date": "2026-12-15",
+  "deadline": "",
+  "who": "предприниматели, разработчики",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 5,
+  "why": "Интересная тема про ИИ-агентов в бизнесе, проходит онлайн.",
+  "link": "",
+  "post_url": "https://astanahub.com/ru/event/onlain-mitap-youinway-meniaet-produkt-erp-sistema-staiter-s-ii-agentom-dlia-proizvodstva1796730644",
+  "source": "Astana Hub (календарь)",
+  "id": "1ed921d567",
+  "sources": [
+   "Astana Hub (календарь)"
+  ],
+  "first_seen": "2026-12-09T13:08:52.751902+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Кибернетика ETL: объединение данных из 1С и Excel для единой аналитики",
+  "kind": "meetup",
+  "summary": "Вебинар об автоматизации загрузок данных, ETL и построении единой аналитики.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-18",
+  "end_date": "2026-12-18",
+  "deadline": "",
+  "who": "IT-специалисты, аналитики",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 4,
+  "why": "Обычный информационный митап, не хакатон и не стартап-конкурс.",
+  "link": "",
+  "post_url": "https://astanahub.com/ru/event/kibernetika-etl-obedinenie-dannykh-iz-1s-i-excel-dlia-edinoi-analitiki",
+  "source": "Astana Hub (календарь)",
+  "id": "998e396fd2",
+  "sources": [
+   "Astana Hub (календарь)"
+  ],
+  "first_seen": "2026-12-09T13:08:52.763331+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Практикум. Как внедрить ИИ агентов в бизнесе",
+  "kind": "meetup",
+  "summary": "Трехдневный практикум в Алматы по внедрению ИИ-агентов, созданию сайтов и настройке автоматизации для бизнеса.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2026-12-21",
+  "end_date": "2026-12-23",
+  "deadline": "",
+  "who": "предприниматели, разработчики",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Очное событие в Алматы на интересную тему ИИ-агентов и создания продуктов.",
+  "link": "",
+  "post_url": "https://astanahub.com/ru/event/vorkshop-kak-plavno-vnedrit-ii-v-kompaniiu",
+  "source": "Astana Hub (календарь)",
+  "id": "191683cf37",
+  "sources": [
+   "Astana Hub (календарь)"
+  ],
+  "first_seen": "2026-12-09T13:08:52.772112+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
