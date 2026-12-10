@@ -6,20 +6,20 @@
  "sources": {
   "Opportunity Desk": {
    "errors_in_row": 0,
-   "last_new": "2026-12-10T04:13"
+   "last_new": "2026-12-10T06:14"
   },
   "Devpost": {
    "errors_in_row": 0,
-   "last_new": "2026-12-10T04:13"
+   "last_new": "2026-12-10T06:14"
   },
   "@aieseckz": {
    "errors_in_row": 0,
    "last_new": "2026-12-09T04:10"
   },
   "The Tech: IT-афиша": {
-   "errors_in_row": 24,
+   "errors_in_row": 25,
    "last_new": "2026-11-24T04:12",
-   "last_error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "last_error": "syntax error: line 1, column 0"
   },
   "@grants_scholarships": {
    "errors_in_row": 0,
@@ -27,7 +27,7 @@
   },
   "Astana Hub (календарь)": {
    "errors_in_row": 0,
-   "last_new": "2026-12-09T13:08"
+   "last_new": "2026-12-10T06:14"
   },
   "Opportunities for Youth": {
    "errors_in_row": 0,
@@ -73,7 +73,7 @@
   },
   "@startupchoyxona": {
    "errors_in_row": 0,
-   "last_new": "2026-12-10T04:13"
+   "last_new": "2026-12-10T06:14"
   },
   "Unstop": {
    "errors_in_row": 0,
@@ -98,7 +98,7 @@
   },
   "dev.events (Казахстан)": {
    "errors_in_row": 0,
-   "last_new": "2026-12-10T04:13"
+   "last_new": "2026-12-10T06:14"
   },
   "@digitaljuz": {
    "errors_in_row": 0,
@@ -139,7 +139,7 @@
    "errors_in_row": 0
   },
   "ETHGlobal": {
-   "errors_in_row": 26,
+   "errors_in_row": 27,
    "last_new": "2026-11-21T04:10",
    "last_error": "HTTP Error 403: Forbidden"
   },
@@ -161,9 +161,9 @@
   },
   "@hackathon_kz": {
    "errors_in_row": 0,
-   "last_new": "2026-12-10T04:13"
+   "last_new": "2026-12-10T06:14"
   }
  },
- "saved_at": "2026-12-10T04:13:34.184227+00:00",
+ "saved_at": "2026-12-10T06:14:33.620487+00:00",
  "runner": "cloud"
 }
