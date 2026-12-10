@@ -13577,5 +13577,177 @@
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
+ },
+ {
+  "title": "Каталог отечественных технологических решений Industry 4.0",
+  "kind": "project",
+  "summary": "Astana Hub формирует каталог промышленных IT-решений для презентации разработчиков крупным заказчикам.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2026-12-21",
+  "who": "IT-компании и разработчики решений для промышленности",
+  "prize": "Прямой контакт с промышленными заказчиками",
+  "flags": [
+   "needs_project"
+  ],
+  "is_freebie": false,
+  "score": 5,
+  "why": "Полезный казахстанский канал для B2B-рынка, но требуется собственный готовый проект в сфере Industry 4.0.",
+  "link": "https://astanahub.com/ru/tech_task/formirovanie-kataloga-otechestvennykh-tekhnologicheskikh-reshenii-industry-4-0-dlia-tsifrovizatsii-promyshlenn",
+  "post_url": "https://t.me/astana_hub/7561",
+  "source": "@astana_hub",
+  "id": "b709b676d6",
+  "sources": [
+   "@astana_hub"
+  ],
+  "first_seen": "2026-12-10T04:13:31.999758+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Воркшоп Semey Hub: Eltex Day",
+  "kind": "meetup",
+  "summary": "Практический воркшоп по телекоммуникационному оборудованию и сетевым решениям Eltex.",
+  "city": "Семей",
+  "online": false,
+  "start_date": "2026-12-15",
+  "end_date": "2026-12-15",
+  "deadline": "",
+  "who": "IT-директора, сетевые инженеры, системные администраторы",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 2,
+  "why": "Офлайн в Семее, узкопрофильная инженерная тема и нет компенсации дороги из Алматы.",
+  "link": "https://hackathon.kz/event?slug=semey-hub-eltex-day-dec-2026",
+  "post_url": "https://t.me/hackathon_kz/198",
+  "source": "@hackathon_kz",
+  "id": "c4d9a6502a",
+  "sources": [
+   "@hackathon_kz"
+  ],
+  "first_seen": "2026-12-10T04:13:32.008517+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Technovation Girls Kazakhstan 2027",
+  "kind": "hackathon",
+  "summary": "Международная программа и конкурс по разработке мобильных и AI-проектов для решения социальных задач.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-11-10",
+  "end_date": "2027-05-06",
+  "deadline": "2027-03-11",
+  "who": "Девушки от 8 до 18 лет в командах",
+  "prize": "",
+  "flags": [
+   "women_only",
+   "school_only",
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 1,
+  "why": "Программа исключительно для школьниц (девушек 8–18 лет), участие взрослому парню недоступно.",
+  "link": "https://hackathon.kz/event?slug=technovation-girls-kazakhstan-2027",
+  "post_url": "https://t.me/hackathon_kz/199",
+  "source": "@hackathon_kz",
+  "id": "2da33c4fb6",
+  "sources": [
+   "@hackathon_kz"
+  ],
+  "first_seen": "2026-12-10T04:13:32.016605+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Data & Society New Futures Fellowship 2027",
+  "kind": "project",
+  "summary": "Удалённая стипендиальная программа с выплатой $10 000 для исследователей и практиков, разрабатывающих идеи на стыке технологий и политики.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2027-04-01",
+  "end_date": "2027-12-15",
+  "deadline": "2027-01-15",
+  "who": "исследователи, разработчики и специалисты по технологической политике",
+  "prize": "$10,000",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Полностью удалённый формат и хорошая стипендия, но уклон в research и policy, а не в продуктовый бизнес или чистую разработку.",
+  "link": "",
+  "post_url": "https://opportunitydesk.org/2026/12/10/data-society-new-futures-fellowship-2027/",
+  "source": "Opportunity Desk",
+  "id": "4a19c3e5db",
+  "sources": [
+   "Opportunity Desk"
+  ],
+  "first_seen": "2026-12-10T04:13:32.026361+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "The Smart Family Fund Grants 2027",
+  "kind": "social",
+  "summary": "Грантовое финансирование и менторская поддержка для ранних некоммерческих и социальных проектов.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "социальные предприниматели и ранние некоммерческие организации",
+  "prize": "$25,000–$100,000",
+  "flags": [
+   "needs_project"
+  ],
+  "is_freebie": false,
+  "score": 3,
+  "why": "Крупный грант, но требуется зарегистрированная некоммерческая организация или действующий социальный проект.",
+  "link": "https://www.smartfamilyfund.org/introduce-yourself",
+  "post_url": "https://opportunitiesforyouth.org/2026/12/09/the-smart-family-fund-grants-2027-funding-of-25000-100000-for-early-stage-nonprofits-driving-scalable-social-impact/",
+  "source": "Opportunities for Youth",
+  "id": "4a927e6607",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-12-10T04:13:32.046631+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Samarkand Global Banking Forum 2027",
+  "kind": "forum",
+  "summary": "Международный финтех-форум о будущем цифрового банкинга, ИИ и финансовой экосистемы.",
+  "city": "Самарканд",
+  "online": false,
+  "start_date": "2027-03-11",
+  "end_date": "2027-03-12",
+  "deadline": "2026-12-31",
+  "who": "представители финтеха, банков и ИТ-компаний",
+  "prize": "",
+  "flags": [
+   "paid"
+  ],
+  "is_freebie": false,
+  "score": 2,
+  "why": "Офлайн в Самарканде, участие платное (от $299) и тревел-грантов нет.",
+  "link": "https://sgbf.uz/",
+  "post_url": "https://t.me/startupchoyxona/4029",
+  "source": "@startupchoyxona",
+  "id": "1e735f980d",
+  "sources": [
+   "@startupchoyxona"
+  ],
+  "first_seen": "2026-12-10T04:13:32.054719+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
  }
 ]
