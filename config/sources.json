@@ -48,7 +48,7 @@
     {
       "type": "rss",
       "name": "The Tech: IT-афиша",
-      "url": "https://the-tech.kz/?s=IT-%D0%B0%D1%84%D0%B8%D1%88%D0%B0&feed=rss2",
+      "url": "https://the-tech.media/rss.xml",
       "title_filter": "афиша",
       "limit": 1
     },

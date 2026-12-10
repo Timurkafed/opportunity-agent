@@ -6,14 +6,36 @@ The bot itself can't report that it never started, so this check lives outside i
 import sys
 from datetime import datetime, timedelta
 
-from . import gitstate, store
+import os
+
+from . import gitstate, store, tg
 from .main import load_env_file, notify_failure
 
 MAX_SILENCE_HOURS = 30
 
 
+def telegram_problem():
+    """None if the bot key works, otherwise a short reason (the alert then can't go through Telegram)."""
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+    if not token:
+        return "в облаке нет ключа Telegram (TELEGRAM_BOT_TOKEN)"
+    try:
+        tg.Bot(token).call("getMe")
+        return None
+    except tg.TelegramError as e:
+        return {401: "Telegram не принимает ключ бота (401): его отозвали или заменили",
+                404: "ключ бота вставлен с ошибкой (404): лишние символы или не целиком"}.get(
+            e.code, f"Telegram ответил ошибкой: {str(e)[:80]}")
+    except Exception as e:
+        return f"нет связи с Telegram: {str(e)[:80]}"
+
+
 def main():
     load_env_file()
+    problem = telegram_problem()
+    if problem:  # can't tell the owner through the bot; the scheduled task's push notification carries this line
+        print(f"WATCHDOG ALERT: {problem}")
+        return 1
     gitstate.refresh()
     meta = store.load("meta.json", {})
     last = meta.get("last_run")
