@@ -13430,19 +13430,21 @@
   "prize": "48 млн сум",
   "flags": [],
   "is_freebie": false,
-  "score": 6,
+  "score": 8,
   "why": "Крупный хакатон по искусственному интеллекту, но проходит очно в Ташкенте.",
   "link": "https://t.me/foundershub_uz",
   "post_url": "https://t.me/startupchoyxona/4025",
   "source": "@startupchoyxona",
   "id": "19a7048349",
   "sources": [
-   "@startupchoyxona"
+   "@startupchoyxona",
+   "@thetechkz"
   ],
   "first_seen": "2026-12-09T13:08:52.725354+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-10T13:11:05.465129+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Новогодний розыгрыш подарков от Almaty Hub",
@@ -13940,6 +13942,117 @@
    "Devpost"
   ],
   "first_seen": "2026-12-10T06:18:20.816010+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "ИИ и токенизация в финансах Казахстана",
+  "kind": "meetup",
+  "summary": "Презентация результатов исследований с Нацбанком РК по внедрению ИИ и цифровых активов в финтехе.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2026-12-17",
+  "end_date": "2026-12-17",
+  "deadline": "",
+  "who": "Все желающие, разработчики, финтех-энтузиасты",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 9,
+  "why": "Интересная офлайн-встреча по ИИ прямо в Almaty Hub в Алматы.",
+  "link": "https://astanahub.com/ru/event/ii-i-tokenizatsiia-v-finansakh-kazakhstana-chto-pokazyvaiut-dannye/",
+  "post_url": "https://t.me/techgardenalmaty/1757",
+  "source": "@techgardenalmaty",
+  "id": "e54a323106",
+  "sources": [
+   "@techgardenalmaty",
+   "Astana Hub (календарь)"
+  ],
+  "first_seen": "2026-12-10T13:10:57.571421+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Хакатон Devpost: Smart Infrastructure",
+  "kind": "hackathon",
+  "summary": "Международный онлайн-хакатон по теме умной инфраструктуры с упором на beginner-friendly и low/no-code.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-10",
+  "end_date": "2026-12-26",
+  "deadline": "2026-12-26",
+  "who": "Все желающие",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Онлайн-хакатон, подходит для прокачки навыков и портфолио.",
+  "link": "",
+  "post_url": "https://smart-infrastructure.devpost.com/",
+  "source": "Devpost",
+  "id": "2ac869c4c7",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-12-10T13:10:57.581001+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Хакатон JanHacks 2027",
+  "kind": "hackathon",
+  "summary": "Международный молодежный хакатон без использования ИИ для создания сайтов, игр или приложений.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2027-01-01",
+  "end_date": "2027-03-02",
+  "deadline": "2027-03-02",
+  "who": "Возраст 13-18 лет",
+  "prize": "Подписки CodeCrafters VIP и др.",
+  "flags": [
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Пользователю 20 лет, поэтому есть ограничение по возрасту до 18 лет, но проект интересный.",
+  "link": "",
+  "post_url": "https://t.me/mentoria_organization/858",
+  "source": "@mentoria_organization",
+  "id": "a146157338",
+  "sources": [
+   "@mentoria_organization"
+  ],
+  "first_seen": "2026-12-10T13:10:57.587582+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "10 лекций от создателей ИИ",
+  "kind": "freebie",
+  "summary": "Подборка бесплатных образовательных лекций от сотрудников Anthropic, OpenAI и Андрея Карпатого.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "Все желающие",
+  "prize": "Бесплатные знания",
+  "flags": [],
+  "is_freebie": true,
+  "score": 6,
+  "why": "Полезные бесплатные материалы для прокачки навыков работы с ИИ.",
+  "link": "",
+  "post_url": "https://t.me/thetechkz/12641",
+  "source": "@thetechkz",
+  "id": "a4c03dd5e4",
+  "sources": [
+   "@thetechkz"
+  ],
+  "first_seen": "2026-12-10T13:10:57.604942+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
