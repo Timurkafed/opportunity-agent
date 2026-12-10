@@ -7675,7 +7675,7 @@
   ],
   "first_seen": "2026-11-25T13:12:49.302841+00:00",
   "sent_at": "2026-11-25T13:12:55.031699+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-10T06:18:38.754416+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -11434,7 +11434,7 @@
   ],
   "first_seen": "2026-12-02T13:11:30.554604+00:00",
   "sent_at": "2026-12-03T04:10:53.331145+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-10T06:18:38.754416+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -12110,7 +12110,7 @@
    "@qazstartup"
   ],
   "first_seen": "2026-12-05T04:09:23.927595+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-10T06:18:38.754416+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -12418,7 +12418,7 @@
    "@startupchoyxona"
   ],
   "first_seen": "2026-12-07T04:10:45.699604+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-10T06:18:38.754416+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -12499,7 +12499,7 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-12-07T13:12:52.514053+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-10T06:18:38.754416+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -12526,7 +12526,7 @@
    "Opportunity Desk"
   ],
   "first_seen": "2026-12-07T13:12:52.538237+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-10T06:18:38.754416+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -12555,7 +12555,7 @@
    "@techozimiz"
   ],
   "first_seen": "2026-12-08T04:08:38.200824+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-10T06:18:38.754416+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -12582,9 +12582,10 @@
    "@hackathon_kz"
   ],
   "first_seen": "2026-12-08T04:08:38.208858+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-10T06:18:38.754416+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "CADATHON International 2026",
@@ -12810,7 +12811,7 @@
    "@hackathonsrus"
   ],
   "first_seen": "2026-12-08T04:08:38.309997+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-10T06:18:38.754416+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -12920,7 +12921,7 @@
    "Opportunities for Youth"
   ],
   "first_seen": "2026-12-08T04:08:38.346158+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-10T06:18:38.754416+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -12974,7 +12975,7 @@
    "Opportunity Desk"
   ],
   "first_seen": "2026-12-08T04:08:38.380521+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-10T06:18:38.754416+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -13084,7 +13085,7 @@
    "@huntmeinternship"
   ],
   "first_seen": "2026-12-09T04:10:37.496301+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-10T06:18:38.754416+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -13165,9 +13166,10 @@
    "Devpost"
   ],
   "first_seen": "2026-12-09T04:10:37.531658+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-10T06:18:38.754416+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Онлайн лекция: ИИ в разработке игр. Как не дать ИИ сломать игру",
@@ -13301,7 +13303,7 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-12-09T04:10:37.586332+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-10T06:18:38.754416+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -13911,6 +13913,33 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-12-10T06:14:30.755180+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Future Materials",
+  "kind": "hackathon",
+  "summary": "Онлайн-хакатон на Devpost по созданию проектов в сфере инновационных материалов с фокусом на дизайн и DevOps.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-10",
+  "end_date": "2026-12-26",
+  "deadline": "2026-12-26",
+  "who": "все желающие, начинающие разработчики и дизайнеры",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Онлайн-хакатон на интересные темы (дизайн, DevOps), но призовой фонд отсутствует.",
+  "link": "",
+  "post_url": "https://future-materials.devpost.com/",
+  "source": "Devpost",
+  "id": "80c8154fcd",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-12-10T06:18:20.816010+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
