@@ -1,12 +1,12 @@
 {
- "last_run": "2026-12-10T13:11:05.465183+00:00",
- "gemini_calls_last_run": 5,
+ "last_run": "2026-12-11T04:15:15.172088+00:00",
+ "gemini_calls_last_run": 4,
  "tg_offset": 992753199,
  "chat_id": 841226328,
  "sources": {
   "Opportunity Desk": {
    "errors_in_row": 0,
-   "last_new": "2026-12-10T13:11"
+   "last_new": "2026-12-11T04:14"
   },
   "Devpost": {
    "errors_in_row": 0,
@@ -26,18 +26,18 @@
   },
   "Astana Hub (календарь)": {
    "errors_in_row": 0,
-   "last_new": "2026-12-10T13:11"
+   "last_new": "2026-12-11T04:14"
   },
   "Opportunities for Youth": {
    "errors_in_row": 0,
-   "last_new": "2026-12-10T13:11"
+   "last_new": "2026-12-11T04:14"
   },
   "@wwaikz": {
    "errors_in_row": 0
   },
   "@qazstartup": {
    "errors_in_row": 0,
-   "last_new": "2026-12-10T04:13"
+   "last_new": "2026-12-11T04:14"
   },
   "@thetechkz": {
    "errors_in_row": 0,
@@ -56,7 +56,7 @@
   },
   "@huntmeinternship": {
    "errors_in_row": 0,
-   "last_new": "2026-12-10T13:11"
+   "last_new": "2026-12-11T04:14"
   },
   "@datanomika": {
    "errors_in_row": 0,
@@ -90,14 +90,14 @@
   },
   "@uppertunity": {
    "errors_in_row": 0,
-   "last_new": "2026-12-09T13:08"
+   "last_new": "2026-12-11T04:14"
   },
   "@nuacmsc": {
    "errors_in_row": 0
   },
   "dev.events (Казахстан)": {
    "errors_in_row": 0,
-   "last_new": "2026-12-10T06:14"
+   "last_new": "2026-12-11T04:14"
   },
   "@digitaljuz": {
    "errors_in_row": 0,
@@ -132,19 +132,19 @@
   },
   "@astana_hub": {
    "errors_in_row": 0,
-   "last_new": "2026-12-10T04:13"
+   "last_new": "2026-12-11T04:14"
   },
   "@qazaqtech": {
    "errors_in_row": 0
   },
   "ETHGlobal": {
-   "errors_in_row": 29,
+   "errors_in_row": 30,
    "last_new": "2026-11-21T04:10",
    "last_error": "HTTP Error 403: Forbidden"
   },
   "@dsmlkz_news": {
    "errors_in_row": 0,
-   "last_new": "2026-12-10T04:13"
+   "last_new": "2026-12-11T04:14"
   },
   "@techozimiz": {
    "errors_in_row": 0,
@@ -152,17 +152,17 @@
   },
   "@startup_course_com": {
    "errors_in_row": 0,
-   "last_new": "2026-12-10T13:11"
+   "last_new": "2026-12-11T04:14"
   },
   "@startupVGlobal": {
    "errors_in_row": 0,
-   "last_new": "2026-11-22T04:10"
+   "last_new": "2026-12-11T04:14"
   },
   "@hackathon_kz": {
    "errors_in_row": 0,
-   "last_new": "2026-12-10T13:11"
+   "last_new": "2026-12-11T04:14"
   }
  },
- "saved_at": "2026-12-10T13:11:05.465199+00:00",
+ "saved_at": "2026-12-11T04:15:15.172108+00:00",
  "runner": "cloud"
 }

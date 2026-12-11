@@ -338,7 +338,8 @@
   "source": "@astana_hub",
   "id": "309ea9ef37",
   "sources": [
-   "@astana_hub"
+   "@astana_hub",
+   "Astana Hub (календарь)"
   ],
   "first_seen": "2026-11-19T12:23:22.009786+00:00",
   "sent_at": "2026-11-23T04:10:27.981964+00:00",
@@ -9979,9 +9980,10 @@
    "@thetechkz"
   ],
   "first_seen": "2026-11-30T13:12:10.321785+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-11T04:15:15.172041+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "sPEAK lab — Speaking Club",
@@ -11043,7 +11045,8 @@
   "source": "Astana Hub (календарь)",
   "id": "c85382be10",
   "sources": [
-   "Astana Hub (календарь)"
+   "Astana Hub (календарь)",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-12-01T13:11:24.893146+00:00",
   "sent_at": "2026-12-02T04:11:37.308123+00:00",
@@ -12491,12 +12494,13 @@
   "is_freebie": false,
   "score": 7,
   "why": "Проходит очно в Алматы, интересная тема про ИИ для продуктовых задач.",
-  "link": "",
+  "link": "https://hackathon.kz/event?slug=almaty-hub-ai-agents-for-pm-dec-2026",
   "post_url": "https://astanahub.com/ru/event/ii-agenty-v-rabote-prodakt-menedzhera-ot-discovery-do-delivery",
   "source": "Astana Hub (календарь)",
   "id": "2940baddf5",
   "sources": [
-   "Astana Hub (календарь)"
+   "Astana Hub (календарь)",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-12-07T13:12:52.514053+00:00",
   "sent_at": "2026-12-10T06:18:38.754416+00:00",
@@ -12838,7 +12842,7 @@
    "Devpost"
   ],
   "first_seen": "2026-12-08T04:08:38.315477+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-11T04:15:15.172041+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -12865,7 +12869,7 @@
    "Devpost"
   ],
   "first_seen": "2026-12-08T04:08:38.322137+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-11T04:15:15.172041+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -12948,7 +12952,7 @@
    "Opportunities for Youth"
   ],
   "first_seen": "2026-12-08T04:08:38.364417+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-11T04:15:15.172041+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -13413,9 +13417,10 @@
    "@itnomads_kz"
   ],
   "first_seen": "2026-12-09T13:08:52.716179+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-11T04:15:15.172041+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "AI-хакатон Zero to One в Ташкенте",
@@ -13517,12 +13522,13 @@
   "is_freebie": false,
   "score": 5,
   "why": "Интересная тема про ИИ-агентов в бизнесе, проходит онлайн.",
-  "link": "",
+  "link": "https://hackathon.kz/event?slug=youinway-staiter-erp-ai-meetup-dec-2026",
   "post_url": "https://astanahub.com/ru/event/onlain-mitap-youinway-meniaet-produkt-erp-sistema-staiter-s-ii-agentom-dlia-proizvodstva1796730644",
   "source": "Astana Hub (календарь)",
   "id": "1ed921d567",
   "sources": [
-   "Astana Hub (календарь)"
+   "Astana Hub (календарь)",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-12-09T13:08:52.751902+00:00",
   "sent_at": null,
@@ -13970,7 +13976,7 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-12-10T13:10:57.571421+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-11T04:15:15.172041+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -14053,6 +14059,200 @@
    "@thetechkz"
   ],
   "first_seen": "2026-12-10T13:10:57.604942+00:00",
+  "sent_at": "2026-12-11T04:15:15.172041+00:00",
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Narxoz Technopark EXPO и Incubator DemoDay",
+  "kind": "forum",
+  "summary": "Выставка 40+ студенческих проектов, Demo Day инкубатора и лекции по искусственному интеллекту и автоматизации.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2026-12-14",
+  "end_date": "2026-12-14",
+  "deadline": "",
+  "who": "Студенты, разработчики, начинающие предприниматели",
+  "prize": "500 000 ₸ для финалистов инкубатора",
+  "flags": [],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Офлайн в Алматы, отличный нетворкинг в стартап-среде, возможность посмотреть на питчи и послушать лекции по AI.",
+  "link": "http://docs.google.com/forms/d/e/1FAIpQLSfs3lFz55-tq_2ur5U75xYG6xWP_rgxG4uz3Y0I-NeirJ9ZGg/viewform?&utm_source=startup.vg",
+  "post_url": "https://t.me/startup_course_com/6460",
+  "source": "@startup_course_com",
+  "id": "ced5775d42",
+  "sources": [
+   "@startup_course_com"
+  ],
+  "first_seen": "2026-12-11T04:14:26.956348+00:00",
+  "sent_at": "2026-12-11T04:15:15.172041+00:00",
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "ScienceBridge Global Forum 2026",
+  "kind": "forum",
+  "summary": "Форум по DeepTech-стартапам, венчурным инвестициям и коммерциализации научных разработок.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2026-12-25",
+  "end_date": "2026-12-25",
+  "deadline": "",
+  "who": "Все желающие, IT-специалисты, исследователи, стартаперы",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Офлайн-форум в Алматы с участием известных венчурных инвесторов и фаундеров (MA7 Ventures, Cerebra AI).",
+  "link": "https://science-bridge-forum.vercel.app/",
+  "post_url": "https://t.me/dsmlkz_news/1358",
+  "source": "@dsmlkz_news",
+  "id": "c919de3a80",
+  "sources": [
+   "@dsmlkz_news"
+  ],
+  "first_seen": "2026-12-11T04:14:26.963863+00:00",
+  "sent_at": "2026-12-11T04:15:15.172041+00:00",
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "НеКонфа Терриконки",
+  "kind": "forum",
+  "summary": "Конференция с докладами о бизнесе, маркетинге, вайбкодинге, UI-дизайне и внедрении ИИ.",
+  "city": "Караганда",
+  "online": true,
+  "start_date": "2026-12-11",
+  "end_date": "2026-12-11",
+  "deadline": "",
+  "who": "IT-специалисты, дизайнеры, маркетологи и предприниматели",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Бесплатное онлайн-участие, темы охватывают и разработку, и бизнес с дизайном.",
+  "link": "http://terricon.kz/ru/neconf?&utm_source=startup.vg",
+  "post_url": "https://t.me/startup_course_com/6457",
+  "source": "@startup_course_com",
+  "id": "126aab7a0c",
+  "sources": [
+   "@startup_course_com"
+  ],
+  "first_seen": "2026-12-11T04:14:26.969389+00:00",
+  "sent_at": "dupe",
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "PITCH UP — Republican Startup Battle",
+  "kind": "startup",
+  "summary": "Республиканский онлайн-батл стартапов для команд и соло-фаундеров Казахстана.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-11",
+  "end_date": "2026-12-18",
+  "deadline": "2026-12-17",
+  "who": "Команды и соло-основатели со стартапом",
+  "prize": "Формируется из взносов участников",
+  "flags": [
+   "needs_project",
+   "paid"
+  ],
+  "is_freebie": false,
+  "score": 4,
+  "why": "Требуется готовый проект и платная регистрация (2000-3000 тенге).",
+  "link": "https://hackathon.kz/hackathon?slug=pitchup-startup-battle-2026",
+  "post_url": "https://t.me/hackathon_kz/210",
+  "source": "@hackathon_kz",
+  "id": "3f28ff008e",
+  "sources": [
+   "@hackathon_kz"
+  ],
+  "first_seen": "2026-12-11T04:14:26.988375+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Митап: «Кто защищает искусственный интеллект? Новые угрозы эпохи AI»",
+  "kind": "meetup",
+  "summary": "Онлайн-митап о Prompt Injection, уязвимостях AI-агентов, утечках корпоративных данных и защите систем искусственного интеллекта.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-11",
+  "end_date": "2026-12-11",
+  "deadline": "",
+  "who": "Разработчики, предприниматели, специалисты по ИБ и все, кто применяет AI",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Актуальная техническая тема про безопасность AI, формат онлайн, но это лекция без практического отбора/призов.",
+  "link": "",
+  "post_url": "https://astanahub.com/ru/event/mitap-kto-zashchishchaet-iskusstvennyi-intellekt-novye-ugrozy-epokhi-ai1796904085",
+  "source": "Astana Hub (календарь)",
+  "id": "0e606c0feb",
+  "sources": [
+   "Astana Hub (календарь)"
+  ],
+  "first_seen": "2026-12-11T04:14:27.008602+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "IEP Ambassador Program",
+  "kind": "project",
+  "summary": "Шестинедельная международная онлайн-программа от Institute for Economics & Peace по изучению миротворческих исследований и реализации местных социальных инициатив.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "Все желающие, заинтересованные в социальных проектах и международных инициативах",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 5,
+  "why": "Международный проект и опыт лидерства онлайн, но направлен на peacebuilding, а не на коммерческий стартап или IT.",
+  "link": "https://www.economicsandpeace.org/training/iep-ambassador-program/",
+  "post_url": "https://opportunitiesforyouth.org/2026/12/10/iep-ambassador-program-join-a-global-movement-for-peacebuilding-and-community-impact-through-a-six-week-international-programme/",
+  "source": "Opportunities for Youth",
+  "id": "e503c7667e",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-12-11T04:14:27.024802+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "ITF 2027 Young Researcher Award",
+  "kind": "contest",
+  "summary": "Международный конкурс исследовательских работ по теме устойчивого транспорта с денежным призом и оплачиваемой поездкой в Германию.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "Молодые исследователи в сфере транспорта и городской мобильности",
+  "prize": "€5,000 и поездка на саммит в Лейпциге",
+  "flags": [
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 4,
+  "why": "Крупный денежный приз и оплата поездки за рубеж, однако конкурс чисто академический по транспортной политике.",
+  "link": "https://summit.itf-oecd.org/content/young-researcher-award",
+  "post_url": "https://opportunitiesforyouth.org/2026/12/10/itf-2027-young-researcher-award-win-e5000-for-outstanding-transport-research-and-attend-the-international-transport-forum-summit-in-germany/",
+  "source": "Opportunities for Youth",
+  "id": "57621ad258",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-12-11T04:14:27.042562+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
