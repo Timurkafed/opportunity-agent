@@ -13270,7 +13270,7 @@
   "online": true,
   "start_date": "2026-12-18",
   "end_date": "2026-12-18",
-  "deadline": "",
+  "deadline": "2026-12-18",
   "who": "разработчики, ИТ-специалисты",
   "prize": "",
   "flags": [],
@@ -13282,7 +13282,8 @@
   "source": "Astana Hub (календарь)",
   "id": "4351fc0ae1",
   "sources": [
-   "Astana Hub (календарь)"
+   "Astana Hub (календарь)",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-12-09T04:10:37.576963+00:00",
   "sent_at": null,
@@ -13956,7 +13957,7 @@
    "Devpost"
   ],
   "first_seen": "2026-12-10T06:18:20.816010+00:00",
-  "sent_at": null,
+  "sent_at": "dupe",
   "reminded_at": null,
   "feedback": null
  },
@@ -14566,6 +14567,116 @@
   ],
   "first_seen": "2026-12-12T04:13:24.269071+00:00",
   "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "OpenAI Codex Meetup",
+  "kind": "meetup",
+  "summary": "Митап про интеграцию OpenAI Codex в рабочий процесс с возможностью получить кредиты за участие.",
+  "city": "Астана",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "Разработчики, основатели стартапов и студенты",
+  "prize": "$50 в кредитах",
+  "flags": [],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Интересная IT-встреча с бонусом в виде кредитов и онлайн-доступом.",
+  "link": "https://luma.com/4mpgyx08",
+  "post_url": "https://t.me/astana_hub/7575",
+  "source": "@astana_hub",
+  "id": "3b6e085db4",
+  "sources": [
+   "@astana_hub"
+  ],
+  "first_seen": "2026-12-12T13:12:37.013246+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "City Lab 2027",
+  "kind": "contest",
+  "summary": "Студентский конкурс исследовательских проектов по улучшению городской среды и решении проблем улиц.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2027-03-13",
+  "end_date": "2027-03-13",
+  "deadline": "2026-12-15",
+  "who": "Студенты физических или инженерных специальностей (1-2 курс)",
+  "prize": "",
+  "flags": [
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Конкурс в Алматы с оплатой дороги, подходит для получения опыта и командной работы.",
+  "link": "https://docs.google.com/forms/d/e/1FAIpQLScyVKpGHMRtM4HcHPt2wXeqMpq9tRKsMBlrJ_Q611lwVWDz1w/viewform?usp=dialog",
+  "post_url": "https://t.me/qazstartup/325",
+  "source": "@qazstartup",
+  "id": "572fe092e5",
+  "sources": [
+   "@qazstartup"
+  ],
+  "first_seen": "2026-12-12T13:12:37.018850+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Global AI and Robotics Hackathon 2026",
+  "kind": "hackathon",
+  "summary": "Онлайн-хакатон по направлениям ИИ и робототехника.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-12",
+  "end_date": "2026-12-13",
+  "deadline": "2026-12-13",
+  "who": "все желающие, разработчики",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Онлайн-хакатон по ИИ отлично подходит под профиль и интересы пользователя.",
+  "link": "",
+  "post_url": "https://aimlhacktathon2026.devpost.com/",
+  "source": "Devpost",
+  "id": "113267d631",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-12-12T13:12:37.039754+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "AI Sprouts Winter Hackathon",
+  "kind": "hackathon",
+  "summary": "Зимний онлайн-хакатон по машинному обучению и веб-разработке.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-12",
+  "end_date": "2026-12-13",
+  "deadline": "2026-12-13",
+  "who": "все желающие, разработчики",
+  "prize": "$100",
+  "flags": [],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Удобный онлайн-формат и тема ИИ/веба, подходит для опыта.",
+  "link": "",
+  "post_url": "https://ai-sprouts-winter-hackathon.devpost.com/",
+  "source": "Devpost",
+  "id": "42acb65233",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-12-12T13:12:37.049463+00:00",
+  "sent_at": "dupe",
   "reminded_at": null,
   "feedback": null
  }
