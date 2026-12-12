@@ -9981,7 +9981,7 @@
   ],
   "first_seen": "2026-11-30T13:12:10.321785+00:00",
   "sent_at": "2026-12-11T04:15:15.172041+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-12T04:14:32.368250+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -10062,9 +10062,10 @@
    "@huntmeinternship"
   ],
   "first_seen": "2026-11-30T13:12:10.369210+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-12T04:14:32.368250+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Junior developer",
@@ -12079,7 +12080,8 @@
   "source": "@astana_hub",
   "id": "2bea5673fd",
   "sources": [
-   "@astana_hub"
+   "@astana_hub",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-12-05T04:09:23.916899+00:00",
   "sent_at": null,
@@ -13228,7 +13230,7 @@
    "@hackathon_kz"
   ],
   "first_seen": "2026-12-09T04:10:37.562111+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-12T04:14:32.368250+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -13252,7 +13254,8 @@
   "source": "Astana Hub (календарь)",
   "id": "093e416996",
   "sources": [
-   "Astana Hub (календарь)"
+   "Astana Hub (календарь)",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-12-09T04:10:37.568288+00:00",
   "sent_at": null,
@@ -13450,7 +13453,7 @@
   ],
   "first_seen": "2026-12-09T13:08:52.725354+00:00",
   "sent_at": "2026-12-10T13:11:05.465129+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-12T04:14:32.368250+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -13553,12 +13556,13 @@
   "is_freebie": false,
   "score": 4,
   "why": "Обычный информационный митап, не хакатон и не стартап-конкурс.",
-  "link": "",
+  "link": "https://hackathon.kz/event?slug=kibernetika-etl-1c-excel-webinar-dec-2026",
   "post_url": "https://astanahub.com/ru/event/kibernetika-etl-obedinenie-dannykh-iz-1s-i-excel-dlia-edinoi-analitiki",
   "source": "Astana Hub (календарь)",
   "id": "998e396fd2",
   "sources": [
-   "Astana Hub (календарь)"
+   "Astana Hub (календарь)",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-12-09T13:08:52.763331+00:00",
   "sent_at": null,
@@ -13870,9 +13874,10 @@
    "Devpost"
   ],
   "first_seen": "2026-12-10T06:14:30.733762+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-12T04:14:32.368250+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Meltdown Hacks",
@@ -14006,7 +14011,7 @@
    "Devpost"
   ],
   "first_seen": "2026-12-10T13:10:57.581001+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-12T04:14:32.368250+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -14170,10 +14175,11 @@
   "source": "@hackathon_kz",
   "id": "3f28ff008e",
   "sources": [
-   "@hackathon_kz"
+   "@hackathon_kz",
+   "@mentoria_organization"
   ],
   "first_seen": "2026-12-11T04:14:26.988375+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-12T04:14:32.368250+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -14336,10 +14342,11 @@
   "source": "@startup_course_com",
   "id": "352d9105c9",
   "sources": [
-   "@startup_course_com"
+   "@startup_course_com",
+   "@mentoria_organization"
   ],
   "first_seen": "2026-12-11T13:15:05.320258+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-12T04:14:32.368250+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -14447,7 +14454,7 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-12-11T13:15:05.379611+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-12T04:14:32.368250+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -14474,6 +14481,90 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-12-11T13:15:05.391841+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Youth Climate Grants 2026",
+  "kind": "social",
+  "summary": "Микрогранты до 1 000 $ от GYCAF для молодежных команд и проектов в сфере климата, технологий и инноваций.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2026-12-31",
+  "who": "Молодежные команды и инициативы (от 18 до 30 лет)",
+  "prize": "до 1 000 $ и менторство",
+  "flags": [
+   "needs_project",
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Международный грант на проекты и технологии, открыт для Казахстана, подходит по возрасту.",
+  "link": "https://docs.google.com/forms/d/e/1FAIpQLSc1Z4OGpU9-T3FzxRzxwZdATo9NLfFNzN_mirL6i1dLFmn5Wg/viewform",
+  "post_url": "https://opportunitiesforyouth.org/2026/12/11/youth-climate-grants-2026-get-up-to-1000-for-your-climate-action-project/",
+  "source": "Opportunities for Youth",
+  "id": "1739aefedb",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-12-12T04:13:24.218800+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Онлайн-курс ВОЗ: The Primary Health Care Approach",
+  "kind": "freebie",
+  "summary": "Бесплатный короткий курс от WHO Academy с получением официального подтверждения прохождения (Award of Completion).",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "Все желающие",
+  "prize": "Бесплатный сертификат ВОЗ",
+  "flags": [],
+  "is_freebie": true,
+  "score": 4,
+  "why": "Бесплатный курс и сертификат от международной организации, но тема здравоохранения не профильная.",
+  "link": "https://whoacademy.org/learning/course-v1:WHOA+0137_PHC_EN+2026",
+  "post_url": "https://opportunitiesforyouth.org/2026/12/11/free-who-academy-online-course-on-primary-health-care-2029-enrol-in-the-short-course-and-earn-a-who-award-of-completion/",
+  "source": "Opportunities for Youth",
+  "id": "53bc21a34e",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-12-12T04:13:24.257725+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Хакатон bitsxlaMarató 2026",
+  "kind": "hackathon",
+  "summary": "Хакатон по разработке решений в сфере здравоохранения и Social Good.",
+  "city": "Барселона",
+  "online": false,
+  "start_date": "2026-12-11",
+  "end_date": "2026-12-13",
+  "deadline": "2026-12-13",
+  "who": "Начинающие разработчики",
+  "prize": "€ 400",
+  "flags": [],
+  "is_freebie": false,
+  "score": 1,
+  "why": "Очный хакатон в Барселоне без покрытия расходов на дорогу, дедлайн завтра.",
+  "link": "",
+  "post_url": "https://bitsxlamarato-2026.devpost.com/",
+  "source": "Devpost",
+  "id": "bbe0b0d5fc",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-12-12T04:13:24.269071+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
