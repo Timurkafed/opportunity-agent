@@ -11074,7 +11074,8 @@
   "source": "Astana Hub (календарь)",
   "id": "89b370fcea",
   "sources": [
-   "Astana Hub (календарь)"
+   "Astana Hub (календарь)",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-12-01T13:11:24.914460+00:00",
   "sent_at": "2026-12-02T04:11:37.308123+00:00",
@@ -12900,7 +12901,7 @@
    "Opportunities for Youth"
   ],
   "first_seen": "2026-12-08T04:08:38.330121+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-13T04:14:21.803259+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -13585,12 +13586,13 @@
   "is_freebie": false,
   "score": 6,
   "why": "Очное событие в Алматы на интересную тему ИИ-агентов и создания продуктов.",
-  "link": "",
+  "link": "https://hackathon.kz/event?slug=higroup-ai-agents-business-practicum-dec-2026",
   "post_url": "https://astanahub.com/ru/event/vorkshop-kak-plavno-vnedrit-ii-v-kompaniiu",
   "source": "Astana Hub (календарь)",
   "id": "191683cf37",
   "sources": [
-   "Astana Hub (календарь)"
+   "Astana Hub (календарь)",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-12-09T13:08:52.772112+00:00",
   "sent_at": null,
@@ -14593,7 +14595,7 @@
    "@astana_hub"
   ],
   "first_seen": "2026-12-12T13:12:37.013246+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-13T04:14:21.803259+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -14622,9 +14624,10 @@
    "@qazstartup"
   ],
   "first_seen": "2026-12-12T13:12:37.018850+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-13T04:14:21.803259+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Global AI and Robotics Hackathon 2026",
@@ -14649,7 +14652,7 @@
    "Devpost"
   ],
   "first_seen": "2026-12-12T13:12:37.039754+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-13T04:14:21.803259+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -14679,5 +14682,33 @@
   "sent_at": "dupe",
   "reminded_at": null,
   "feedback": null
+ },
+ {
+  "title": "Yenching Global Symposium 2027",
+  "kind": "forum",
+  "summary": "Международный молодёжный форум в Китае с полной оплатой перелёта, проживания и питания для обсуждения роли Китая в мире и нетворкинга с лидерами со всего мира.",
+  "city": "Хайнань",
+  "online": false,
+  "start_date": "2027-04-15",
+  "end_date": "2027-04-18",
+  "deadline": "2027-01-11",
+  "who": "Студенты выпускных курсов и выпускники бакалавриата, владеющие английским",
+  "prize": "Полное покрытие расходов: авиабилеты в обе стороны, проживание, питание",
+  "flags": [],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Престижный международный форум с полностью оплачиваемой дорогой и проживанием; подходит молодым лидерам, интересующимся бизнесом и глобальными проектами.",
+  "link": "https://www.yenchingglobalsymposium.com/apply-to-be-delegate",
+  "post_url": "https://opportunitiesforyouth.org/2026/12/12/yenching-global-symposium-2027-fully-funded-international-conference-in-china-applications-open-to-all-nationalities/",
+  "source": "Opportunities for Youth",
+  "id": "67b848c07a",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-12-13T04:13:37.232849+00:00",
+  "sent_at": "2026-12-13T04:14:21.803259+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
  }
 ]
