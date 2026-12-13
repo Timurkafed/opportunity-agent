@@ -11945,7 +11945,8 @@
   "sources": [
    "Astana Hub (календарь)",
    "@mentoria_organization",
-   "@uppertunity"
+   "@uppertunity",
+   "@startup_course_com"
   ],
   "first_seen": "2026-12-04T13:13:17.448076+00:00",
   "sent_at": "2026-12-05T04:10:02.794175+00:00",
@@ -14710,5 +14711,145 @@
   "reminded_at": null,
   "feedback": null,
   "tier": "top"
+ },
+ {
+  "title": "PITCH UP: республиканский батл стартапов",
+  "kind": "startup",
+  "summary": "Онлайн-конкурс стартап-идей и проектов со всего Казахстана с растущим призовым фондом.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-18",
+  "end_date": "2026-12-18",
+  "deadline": "2026-12-17",
+  "who": "Команды до 5 человек или соло-основатели",
+  "prize": "Растущий призовой фонд",
+  "flags": [
+   "paid"
+  ],
+  "is_freebie": false,
+  "score": 5,
+  "why": "Онлайн-батл идей по Казахстану, но участие платное (2 000–3 000 ₸).",
+  "link": "https://hackathon.kz/hackathon?slug=pitchup-startup-battle-2026",
+  "post_url": "https://t.me/hackathon_kz/222",
+  "source": "@hackathon_kz",
+  "id": "fd70a9bbbc",
+  "sources": [
+   "@hackathon_kz"
+  ],
+  "first_seen": "2026-12-13T13:12:43.486180+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "CADATHON International 2026",
+  "kind": "contest",
+  "summary": "Онлайн-батлы по скоростному 3D-моделированию для школьников с призом $100.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-19",
+  "end_date": "2026-12-19",
+  "deadline": "2026-12-17",
+  "who": "Школьники 13–18 лет",
+  "prize": "$100",
+  "flags": [
+   "school_only",
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 1,
+  "why": "Только для школьников до 18 лет, пользователь не проходит по возрасту.",
+  "link": "https://hackathon.kz/hackathon?slug=cadathon-international-2026",
+  "post_url": "https://t.me/hackathon_kz/222",
+  "source": "@hackathon_kz",
+  "id": "129de535ed",
+  "sources": [
+   "@hackathon_kz"
+  ],
+  "first_seen": "2026-12-13T13:12:43.498293+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Хакатон Devpost: NeuroAI Hackathon",
+  "kind": "hackathon",
+  "summary": "Онлайн-хакатон по машинному обучению, веб- и мобильной разработке.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-13",
+  "end_date": "2026-12-27",
+  "deadline": "2026-12-27",
+  "who": "Все желающие разработчики",
+  "prize": "$50",
+  "flags": [],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Онлайн-хакатон по программированию и AI, формат хакатонов интересен пользователю, хотя приз небольшой.",
+  "link": "",
+  "post_url": "https://neuroai-hackathon.devpost.com/",
+  "source": "Devpost",
+  "id": "e9f56348b5",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-12-13T13:12:43.518016+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Codex Community Meetup Astana",
+  "kind": "meetup",
+  "summary": "Митап сообщества по ИИ-агенту Codex в Astana Hub с начислением $50 в кредитах.",
+  "city": "Астана",
+  "online": false,
+  "start_date": "2026-12-15",
+  "end_date": "2026-12-15",
+  "deadline": "",
+  "who": "Разработчики, студенты и стартаперы",
+  "prize": "$50 в виде кредитов",
+  "flags": [],
+  "is_freebie": false,
+  "score": 4,
+  "why": "Митап с полезными бонусами ($50 кредитов), но проходит очно в Астане.",
+  "link": "https://luma.com/4mpgyx08",
+  "post_url": "https://t.me/startupchoyxona/4037",
+  "source": "@startupchoyxona",
+  "id": "d287664c97",
+  "sources": [
+   "@startupchoyxona"
+  ],
+  "first_seen": "2026-12-13T13:12:43.529186+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Virtual DevFest Central Asia 2026: воркшоп по ИИ-агентам",
+  "kind": "meetup",
+  "summary": "Онлайн-практикум от Google по разработке автономных ИИ-агентов с бонусом $5 в облачных кредитах.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-20",
+  "end_date": "2026-12-20",
+  "deadline": "",
+  "who": "Разработчики из Центральной Азии",
+  "prize": "$5 в виде облачных кредитов",
+  "flags": [],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Бесплатный онлайн-воркшоп от Google по трендовой теме AI-агентов с практикой создания проекта.",
+  "link": "https://rsvp.withgoogle.com/events/devfest_ca",
+  "post_url": "https://t.me/startupchoyxona/4038",
+  "source": "@startupchoyxona",
+  "id": "a04d16ddfe",
+  "sources": [
+   "@startupchoyxona"
+  ],
+  "first_seen": "2026-12-13T13:12:43.543281+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
  }
 ]
