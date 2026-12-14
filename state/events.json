@@ -6347,7 +6347,7 @@
   ],
   "first_seen": "2026-11-24T04:12:16.489934+00:00",
   "sent_at": "2026-11-24T04:12:20.759941+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-14T04:13:28.239623+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -12016,19 +12016,20 @@
   "online": true,
   "start_date": "2026-12-25",
   "end_date": "2026-12-25",
-  "deadline": "",
+  "deadline": "2026-12-25",
   "who": "Студенты, предприниматели, фрилансеры",
   "prize": "",
   "flags": [],
   "is_freebie": true,
   "score": 6,
   "why": "Интересный онлайн-воркшоп по автоматизации задач с получением шаблона и кода.",
-  "link": "",
+  "link": "https://hackathon.kz/event?slug=low-code-task-tracker-google-workshop-dec-2026",
   "post_url": "https://astanahub.com/ru/event/sozdai-svoi-low-code-task-trekker-avtomatizatsiia-zadach-v-servisakh-google",
   "source": "Astana Hub (календарь)",
   "id": "a5f1541015",
   "sources": [
-   "Astana Hub (календарь)"
+   "Astana Hub (календарь)",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-12-04T13:13:17.475055+00:00",
   "sent_at": null,
@@ -14515,9 +14516,10 @@
    "Opportunities for Youth"
   ],
   "first_seen": "2026-12-12T04:13:24.218800+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-14T04:13:28.239623+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Онлайн-курс ВОЗ: The Primary Health Care Approach",
@@ -14626,7 +14628,7 @@
   ],
   "first_seen": "2026-12-12T13:12:37.018850+00:00",
   "sent_at": "2026-12-13T04:14:21.803259+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-14T04:13:28.239623+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -14737,7 +14739,7 @@
    "@hackathon_kz"
   ],
   "first_seen": "2026-12-13T13:12:43.486180+00:00",
-  "sent_at": null,
+  "sent_at": "dupe",
   "reminded_at": null,
   "feedback": null
  },
@@ -14848,7 +14850,7 @@
    "@startupchoyxona"
   ],
   "first_seen": "2026-12-13T13:12:43.543281+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-14T04:13:28.239623+00:00",
   "reminded_at": null,
   "feedback": null
  }
