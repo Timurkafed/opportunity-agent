@@ -3902,7 +3902,7 @@
   ],
   "first_seen": "2026-11-20T12:14:51.272305+00:00",
   "sent_at": "2026-11-23T13:13:03.029942+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-15T04:16:34.058838+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -9720,7 +9720,7 @@
   ],
   "first_seen": "2026-11-29T13:10:43.607303+00:00",
   "sent_at": "2026-11-30T04:09:44.882870+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-15T04:16:34.058838+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -13042,9 +13042,10 @@
    "@hackathon_kz"
   ],
   "first_seen": "2026-12-09T04:10:37.456568+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-15T04:16:34.058838+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "AI Education Hackathon Pavlodar",
@@ -13315,7 +13316,8 @@
   "id": "7e2455a57d",
   "sources": [
    "Astana Hub (календарь)",
-   "@hackathonsrus"
+   "@hackathonsrus",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-12-09T04:10:37.586332+00:00",
   "sent_at": "2026-12-10T06:18:38.754416+00:00",
@@ -14797,7 +14799,7 @@
    "Devpost"
   ],
   "first_seen": "2026-12-13T13:12:43.518016+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-15T04:16:34.058838+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -14854,5 +14856,117 @@
   "sent_at": "2026-12-14T04:13:28.239623+00:00",
   "reminded_at": null,
   "feedback": null
+ },
+ {
+  "title": "Law Workshop в MOST IT Hub: Как защитить IT-бизнес в Казахстане",
+  "kind": "meetup",
+  "summary": "Очный воркшоп от юристов и бухгалтеров о правах на код, оформлении стартапа и льготах Astana Hub.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2026-12-18",
+  "end_date": "2026-12-18",
+  "deadline": "",
+  "who": "IT-фаундеры, разработчики, начинающие предприниматели",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Офлайн в Алматы, полезно для погружения в бизнес и IT-право, но по формату это лекция/воркшоп.",
+  "link": "http://forms.gle/DQgTRArVhiHxyUQn6?&utm_source=startup.vg",
+  "post_url": "https://t.me/startup_course_com/6463",
+  "source": "@startup_course_com",
+  "id": "736c07d035",
+  "sources": [
+   "@startup_course_com"
+  ],
+  "first_seen": "2026-12-15T04:16:26.519365+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Open Data Challenge",
+  "kind": "hackathon",
+  "summary": "Ежегодный хакатон по разработке решений на основе открытых данных с призами для лучших проектов.",
+  "city": "Ташкент",
+  "online": false,
+  "start_date": "2026-12-18",
+  "end_date": "2026-12-20",
+  "deadline": "2026-12-18",
+  "who": "Все желающие, индивидуально или в командах до 3 человек",
+  "prize": "Призы для авторов лучших решений",
+  "flags": [],
+  "is_freebie": false,
+  "score": 3,
+  "why": "Очный хакатон в Ташкенте, оплата дороги не упоминается, поэтому низкий приоритет.",
+  "link": "https://forms.gle/W461cWJYj8iZiicLA",
+  "post_url": "https://t.me/startupchoyxona/4042",
+  "source": "@startupchoyxona",
+  "id": "2d39ec46a2",
+  "sources": [
+   "@startupchoyxona"
+  ],
+  "first_seen": "2026-12-15T04:16:26.546753+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Zcash Build Weekend Kazakhstan",
+  "kind": "hackathon",
+  "summary": "Казахстанский хакатон по разработке решений на базе блокчейна Zcash с призовым фондом $4 000.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-19",
+  "end_date": "2026-12-20",
+  "deadline": "",
+  "who": "Студенты, выпускники и разработчики (соло или команды 2-4 человека)",
+  "prize": "$4 000 (в ZEC)",
+  "flags": [],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Хакатон для Казахстана с хорошим призом, разработка с нуля или свой проект, отличный трек для программиста.",
+  "link": "https://luma.com/eujxqyi8",
+  "post_url": "https://t.me/startupchoyxona/4043",
+  "source": "@startupchoyxona",
+  "id": "9dd6a9f967",
+  "sources": [
+   "@startupchoyxona"
+  ],
+  "first_seen": "2026-12-15T04:16:26.560364+00:00",
+  "sent_at": "2026-12-15T04:16:34.058838+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
+ },
+ {
+  "title": "Республиканский конкурс «Цифровое здравоохранение»",
+  "kind": "startup",
+  "summary": "Конкурс медицинских стартапов и цифровых решений для граждан Казахстана.",
+  "city": "Талдыкорган",
+  "online": true,
+  "start_date": "2026-12-18",
+  "end_date": "2026-12-18",
+  "deadline": "2026-12-18",
+  "who": "Стартап-команды, разработчики, граждане РК",
+  "prize": "Экспертная поддержка и пилотирование в клиниках",
+  "flags": [
+   "needs_project"
+  ],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Интересный конкурс для стартапов в Казахстане, но требуется готовый прототип или MVP.",
+  "link": "",
+  "post_url": "https://astanahub.com/ru/event/jetisu-digital-respublikanskii-konkurs-tsifrovoe-zdravookhranenie-lidery-goda-tsifrovizatsii-i-iskusstvennogo-intellekta",
+  "source": "Astana Hub (календарь)",
+  "id": "060689db79",
+  "sources": [
+   "Astana Hub (календарь)"
+  ],
+  "first_seen": "2026-12-15T04:16:26.574784+00:00",
+  "sent_at": "2026-12-15T04:16:34.058838+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
  }
 ]
