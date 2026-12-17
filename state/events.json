@@ -11811,7 +11811,7 @@
   ],
   "first_seen": "2026-12-04T13:13:17.398835+00:00",
   "sent_at": "2026-12-04T13:13:23.408265+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-17T04:14:21.560246+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -14736,14 +14736,15 @@
    "paid"
   ],
   "is_freebie": false,
-  "score": 5,
+  "score": 7,
   "why": "Онлайн-батл идей по Казахстану, но участие платное (2 000–3 000 ₸).",
   "link": "https://hackathon.kz/hackathon?slug=pitchup-startup-battle-2026",
   "post_url": "https://t.me/hackathon_kz/222",
   "source": "@hackathon_kz",
   "id": "fd70a9bbbc",
   "sources": [
-   "@hackathon_kz"
+   "@hackathon_kz",
+   "@startupVGlobal"
   ],
   "first_seen": "2026-12-13T13:12:43.486180+00:00",
   "sent_at": "dupe",
@@ -14928,7 +14929,7 @@
   "prize": "$4 000 (в ZEC)",
   "flags": [],
   "is_freebie": false,
-  "score": 9,
+  "score": 10,
   "why": "Хакатон для Казахстана с хорошим призом, разработка с нуля или свой проект, отличный трек для программиста.",
   "link": "https://luma.com/eujxqyi8",
   "post_url": "https://t.me/startupchoyxona/4043",
@@ -14936,11 +14937,13 @@
   "id": "9dd6a9f967",
   "sources": [
    "@startupchoyxona",
-   "@mentoria_organization"
+   "@mentoria_organization",
+   "@uppertunity",
+   "@qazstartup"
   ],
   "first_seen": "2026-12-15T04:16:26.560364+00:00",
   "sent_at": "2026-12-15T04:16:34.058838+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-17T04:14:21.560246+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -15023,11 +15026,12 @@
   "source": "@qazstartup",
   "id": "ccac51c7f5",
   "sources": [
-   "@qazstartup"
+   "@qazstartup",
+   "@startup_course_com"
   ],
   "first_seen": "2026-12-15T13:16:55.249677+00:00",
   "sent_at": "2026-12-15T13:17:02.134650+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-17T04:14:21.560246+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -15447,9 +15451,10 @@
    "Devpost"
   ],
   "first_seen": "2026-12-16T13:12:30.282883+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-17T04:14:21.560246+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "ETHGlobal Cannes 2027",
@@ -15555,6 +15560,95 @@
    "ETHGlobal"
   ],
   "first_seen": "2026-12-16T13:12:30.320252+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "International Research Olympiad (IRO) 2027",
+  "kind": "contest",
+  "summary": "Международная олимпиада по научным исследованиям софинансируемым очным финалом в Гарварде.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-02-20",
+  "who": "школьники 6–12 классов и gap year студенты без вышки",
+  "prize": "медали и покрытие расходов на очный финал в США",
+  "flags": [
+   "school_only",
+   "paid"
+  ],
+  "is_freebie": false,
+  "score": 3,
+  "why": "Ориентировано на школьников и младших студентов, участие платное (хотя есть гранты), финал за рубежом.",
+  "link": "https://www.internationalresearcholympiad.org/",
+  "post_url": "https://t.me/mentoria_organization/880",
+  "source": "@mentoria_organization",
+  "id": "9971e74727",
+  "sources": [
+   "@mentoria_organization"
+  ],
+  "first_seen": "2026-12-17T04:14:08.228674+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Vital Voices VV Visionaries Program 2027",
+  "kind": "contest",
+  "summary": "Виртуальная программа лидерства и развития для женщин-лидеров, развивающих социальные проекты.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-01-04",
+  "who": "Женщины-лидеры социальных проектов",
+  "prize": "Сертификат и международная сеть контактов",
+  "flags": [
+   "women_only",
+   "needs_project"
+  ],
+  "is_freebie": false,
+  "score": 4,
+  "why": "Программа только для женщин и требует готовый социальный проект, но проходит онлайн.",
+  "link": "https://vitalvoicesapply.smapply.us/prog/visionaries/",
+  "post_url": "https://opportunitiesforyouth.org/2026/12/17/vital-voices-vv-visionaries-program-2027-applications-open-for-women-social-impact-leaders-worldwide/",
+  "source": "Opportunities for Youth",
+  "id": "1420049ef2",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-12-17T04:14:08.262604+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "International Children’s Peace Prize 2027",
+  "kind": "contest",
+  "summary": "Международная премия для молодых лидеров и правозащитников в возрасте от 12 до 18 лет с финансированием проектов.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "Молодежь 12–18 лет",
+  "prize": "50 000 € на проект",
+  "flags": [
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 3,
+  "why": "Возрастное ограничение до 18 лет (пользователю 20).",
+  "link": "https://form.jotform.com/261391283471357",
+  "post_url": "https://opportunitiesforyouth.org/2026/12/16/international-childrens-peace-prize-2027-nominations-now-open-for-young-changemakers-worldwide-win-global-recognition-and-e50000-project-funding/",
+  "source": "Opportunities for Youth",
+  "id": "383d16c2f9",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-12-17T04:14:08.295106+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
