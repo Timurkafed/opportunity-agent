@@ -1,12 +1,12 @@
 {
- "last_run": "2026-12-18T04:16:55.000488+00:00",
- "gemini_calls_last_run": 9,
+ "last_run": "2026-12-18T13:17:50.612280+00:00",
+ "gemini_calls_last_run": 4,
  "tg_offset": 992753199,
  "chat_id": 841226328,
  "sources": {
   "Opportunity Desk": {
    "errors_in_row": 0,
-   "last_new": "2026-12-18T04:16"
+   "last_new": "2026-12-18T13:17"
   },
   "Devpost": {
    "errors_in_row": 0,
@@ -26,12 +26,11 @@
   },
   "Astana Hub (календарь)": {
    "errors_in_row": 0,
-   "last_new": "2026-12-18T04:16"
+   "last_new": "2026-12-18T13:17"
   },
   "Opportunities for Youth": {
-   "errors_in_row": 2,
-   "last_new": "2026-12-17T04:14",
-   "last_error": "HTTP Error 403: Forbidden"
+   "errors_in_row": 0,
+   "last_new": "2026-12-18T13:17"
   },
   "@wwaikz": {
    "errors_in_row": 0
@@ -42,11 +41,11 @@
   },
   "@thetechkz": {
    "errors_in_row": 0,
-   "last_new": "2026-12-18T04:16"
+   "last_new": "2026-12-18T13:17"
   },
   "Taikai": {
    "errors_in_row": 0,
-   "last_new": "2026-12-18T04:16"
+   "last_new": "2026-12-18T13:17"
   },
   "@aiesecinalmaty": {
    "errors_in_row": 0,
@@ -57,23 +56,23 @@
   },
   "@huntmeinternship": {
    "errors_in_row": 0,
-   "last_new": "2026-12-18T04:16"
+   "last_new": "2026-12-18T13:17"
   },
   "@datanomika": {
    "errors_in_row": 0,
-   "last_new": "2026-12-09T04:10"
+   "last_new": "2026-12-18T13:17"
   },
   "@asmsalmaty": {
    "errors_in_row": 0,
-   "last_new": "2026-12-18T04:16"
+   "last_new": "2026-12-18T13:17"
   },
   "@hackathonsrus": {
    "errors_in_row": 0,
-   "last_new": "2026-12-15T13:16"
+   "last_new": "2026-12-18T13:17"
   },
   "@startupchoyxona": {
    "errors_in_row": 0,
-   "last_new": "2026-12-17T13:17"
+   "last_new": "2026-12-18T13:17"
   },
   "Unstop": {
    "errors_in_row": 0,
@@ -91,7 +90,7 @@
   },
   "@uppertunity": {
    "errors_in_row": 0,
-   "last_new": "2026-12-18T04:16"
+   "last_new": "2026-12-18T13:17"
   },
   "@nuacmsc": {
    "errors_in_row": 0
@@ -121,7 +120,7 @@
   },
   "@mentoria_organization": {
    "errors_in_row": 0,
-   "last_new": "2026-12-18T04:16"
+   "last_new": "2026-12-18T13:17"
   },
   "@superteamkz": {
    "errors_in_row": 0,
@@ -129,11 +128,11 @@
   },
   "@codenrock": {
    "errors_in_row": 0,
-   "last_new": "2026-12-17T13:17"
+   "last_new": "2026-12-18T13:17"
   },
   "@astana_hub": {
    "errors_in_row": 0,
-   "last_new": "2026-12-18T04:16"
+   "last_new": "2026-12-18T13:17"
   },
   "@qazaqtech": {
    "errors_in_row": 0
@@ -144,15 +143,15 @@
   },
   "@dsmlkz_news": {
    "errors_in_row": 0,
-   "last_new": "2026-12-17T13:17"
+   "last_new": "2026-12-18T13:17"
   },
   "@techozimiz": {
    "errors_in_row": 0,
-   "last_new": "2026-12-17T13:17"
+   "last_new": "2026-12-18T13:17"
   },
   "@startup_course_com": {
    "errors_in_row": 0,
-   "last_new": "2026-12-18T04:16"
+   "last_new": "2026-12-18T13:17"
   },
   "@startupVGlobal": {
    "errors_in_row": 0,
@@ -160,9 +159,9 @@
   },
   "@hackathon_kz": {
    "errors_in_row": 0,
-   "last_new": "2026-12-18T04:16"
+   "last_new": "2026-12-18T13:17"
   }
  },
- "saved_at": "2026-12-18T04:16:55.000506+00:00",
+ "saved_at": "2026-12-18T13:17:50.612300+00:00",
  "runner": "cloud"
 }
