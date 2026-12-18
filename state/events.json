@@ -2398,12 +2398,13 @@
   "is_freebie": false,
   "score": 9,
   "why": "Международный онлайн-хакатон с большим призовым фондом и интересными темами, отличная возможность для опыта и поиска команды.",
-  "link": "",
+  "link": "https://hackathon.kz/event?slug=cloud9-jetbrains-hackathon-2026",
   "post_url": "https://cloud9.devpost.com/",
   "source": "Devpost",
   "id": "e71fafb4d8",
   "sources": [
-   "Devpost"
+   "Devpost",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-11-19T12:23:22.476374+00:00",
   "sent_at": "2026-11-21T04:10:45.971270+00:00",
@@ -2426,12 +2427,13 @@
   "is_freebie": false,
   "score": 9,
   "why": "Международный онлайн-челлендж с призовым фондом и актуальными темами, идеален для получения опыта и поиска команды.",
-  "link": "",
+  "link": "https://hackathon.kz/event?slug=open-agentic-web-challenge-2026",
   "post_url": "https://cognizant-agenticweb.devpost.com/",
   "source": "Devpost",
   "id": "b44e043819",
   "sources": [
-   "Devpost"
+   "Devpost",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-11-19T12:23:22.480903+00:00",
   "sent_at": "2026-11-21T04:10:45.971270+00:00",
@@ -8143,14 +8145,15 @@
    "age_limit"
   ],
   "is_freebie": false,
-  "score": 8,
+  "score": 9,
   "why": "Международный онлайн-хакатон с денежными призами, подходит для развития навыков программирования и создания проектов, что интересно пользователю.",
   "link": "https://cosmohacks.devpost.com/",
   "post_url": "https://t.me/mentoria_organization/819",
   "source": "@mentoria_organization",
   "id": "8db9a27752",
   "sources": [
-   "@mentoria_organization"
+   "@mentoria_organization",
+   "@qazstartup"
   ],
   "first_seen": "2026-11-26T13:09:39.289289+00:00",
   "sent_at": "2026-11-27T04:11:21.293045+00:00",
@@ -10817,12 +10820,13 @@
   "is_freebie": false,
   "score": 9,
   "why": "Онлайн-хакатон с крупным призовым фондом, подходящий для программиста, который хочет попробовать себя в бизнесе и дизайне. Дедлайн скоро.",
-  "link": "",
+  "link": "https://hackathon.kz/event?slug=zyrelyx-global-ai-hackathon-2026",
   "post_url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
   "source": "Devpost",
   "id": "e9ef510478",
   "sources": [
-   "Devpost"
+   "Devpost",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-12-01T13:11:24.754477+00:00",
   "sent_at": "2026-12-01T13:11:30.572160+00:00",
@@ -11210,12 +11214,13 @@
   "is_freebie": false,
   "score": 9,
   "why": "Отличный онлайн-хакатон с крупным денежным призом и возможностью проявить себя в ИИ и программировании.",
-  "link": "",
+  "link": "https://hackathon.kz/event?slug=twilio-voice-ai-hackathon-2026",
   "post_url": "https://twilio.devpost.com/",
   "source": "Devpost",
   "id": "fa64132ce2",
   "sources": [
-   "Devpost"
+   "Devpost",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-12-02T04:11:29.751592+00:00",
   "sent_at": "2026-12-02T04:11:37.308123+00:00",
@@ -12756,7 +12761,7 @@
   "end_date": "",
   "deadline": "2027-01-15",
   "who": "Аналитики, Data Scientists, инженеры, исследователи",
-  "prize": "",
+  "prize": "статуэтки и признание комьюнити",
   "flags": [],
   "is_freebie": false,
   "score": 7,
@@ -12767,7 +12772,8 @@
   "id": "c5b607bdac",
   "sources": [
    "@techozimiz",
-   "@startup_course_com"
+   "@startup_course_com",
+   "@thetechkz"
   ],
   "first_seen": "2026-12-08T04:08:38.292357+00:00",
   "sent_at": "2026-12-16T04:14:50.538347+00:00",
@@ -15172,9 +15178,10 @@
    "@startupchoyxona"
   ],
   "first_seen": "2026-12-15T13:16:55.345053+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-18T04:16:55.000450+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Онлайн-воркшоп: 3D-моделирование с помощью AI",
@@ -15677,9 +15684,10 @@
    "@techozimiz"
   ],
   "first_seen": "2026-12-17T13:17:53.658266+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-18T04:16:55.000450+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Сортировочный центр Деда Мороза от Codenrock",
@@ -15761,7 +15769,7 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-12-17T13:17:53.712679+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-18T04:16:55.000450+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -15815,6 +15823,231 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-12-17T13:17:53.741940+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Codegeist 2026",
+  "kind": "hackathon",
+  "summary": "Ежегодный хакатон Atlassian по созданию контекстных AI-приложений для Jira и Confluence на платформе Forge.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-10-27",
+  "end_date": "2026-12-22",
+  "deadline": "2026-12-22",
+  "who": "Разработчики старше 18 лет из Казахстана и мира",
+  "prize": "$120 000",
+  "flags": [
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Огромный призовой фонд, онлайн-формат, подходит по навыкам программирования (дедлайн через 4 дня).",
+  "link": "https://hackathon.kz/event?slug=codegeist-2026",
+  "post_url": "https://t.me/hackathon_kz/229",
+  "source": "@hackathon_kz",
+  "id": "f0eeee8bbc",
+  "sources": [
+   "@hackathon_kz"
+  ],
+  "first_seen": "2026-12-18T04:16:44.757200+00:00",
+  "sent_at": "2026-12-18T04:16:55.000450+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
+ },
+ {
+  "title": "PITCH UP: Startup Battle 2026",
+  "kind": "startup",
+  "summary": "Онлайн-конкурс питчей технологических идей и стартапов с денежными призами.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-25",
+  "end_date": "2026-12-26",
+  "deadline": "2026-12-25",
+  "who": "Все желающие (соло или до 5 человек)",
+  "prize": "от 205 000 ₸",
+  "flags": [
+   "paid"
+  ],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Возможность потренировать питчинг и презентацию бизнес-идеи онлайн, но есть оргвзнос 3 000 ₸.",
+  "link": "https://hackathon.kz/hackathon?slug=pitchup-startup-battle-2026",
+  "post_url": "https://t.me/hackathon_kz/228",
+  "source": "@hackathon_kz",
+  "id": "f03c43fec7",
+  "sources": [
+   "@hackathon_kz"
+  ],
+  "first_seen": "2026-12-18T04:16:44.772749+00:00",
+  "sent_at": "dupe",
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Global Leadership Dialogue 2027",
+  "kind": "forum",
+  "summary": "Международный молодежный форум по лидерству и инновациям в Будапеште с полным покрытием расходов.",
+  "city": "Будапешт",
+  "online": false,
+  "start_date": "2027-04-26",
+  "end_date": "2027-04-29",
+  "deadline": "2027-01-20",
+  "who": "Молодежь от 16 лет со всего мира",
+  "prize": "Оплата перелета, проживания и питания",
+  "flags": [
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Международная поездка с полной оплатой расходов (перелет и проживание) по интересной теме лидерства.",
+  "link": "https://t.me/amaltapeducation/1751",
+  "post_url": "https://t.me/mentoria_organization/882",
+  "source": "@mentoria_organization",
+  "id": "daa5b261bf",
+  "sources": [
+   "@mentoria_organization"
+  ],
+  "first_seen": "2026-12-18T04:16:44.781578+00:00",
+  "sent_at": "2026-12-18T04:16:55.000450+00:00",
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "DEMODAY Fizmat DeepTech Accelerator",
+  "kind": "meetup",
+  "summary": "Финальный смотр 10 лучших deeptech-стартапов программы акселерации с участием инвесторов.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2026-12-19",
+  "end_date": "2026-12-19",
+  "deadline": "",
+  "who": "Предприниматели, разработчики и все интересующиеся стартапами",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Очное мероприятие в Алматы, возможность посмотреть на питчи стартапов и завести полезные контакты.",
+  "link": "http://docs.google.com/forms/d/e/1FAIpQLSd6arxyOmBimlzUmLXJPBosUtZjc8fMhdVDjF98dne64Lpd2g/viewform",
+  "post_url": "https://t.me/startup_course_com/6478",
+  "source": "@startup_course_com",
+  "id": "8640093810",
+  "sources": [
+   "@startup_course_com"
+  ],
+  "first_seen": "2026-12-18T04:16:44.792082+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Бесплатные онлайн-курсы Astana Hub Education",
+  "kind": "freebie",
+  "summary": "Бесплатный доступ к курсам по Prompt Engineering, No-Code, запуску стартапов и фрилансу по промокоду.",
+  "city": "Алматы",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "Все желающие",
+  "prize": "Бесплатное обучение",
+  "flags": [],
+  "is_freebie": true,
+  "score": 6,
+  "why": "Полезная халява по AI, стартапам и цифровым навыкам от Almaty Hub.",
+  "link": "https://t.me/almaty_hub",
+  "post_url": "https://t.me/grants_scholarships/7673",
+  "source": "@grants_scholarships",
+  "id": "599f9dad4c",
+  "sources": [
+   "@grants_scholarships"
+  ],
+  "first_seen": "2026-12-18T04:16:44.817818+00:00",
+  "sent_at": "2026-12-18T04:16:55.000450+00:00",
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Celebrate Christmas with FLEX Abroad Students",
+  "kind": "meetup",
+  "summary": "Праздничная встреча в American Corner Almaty с нетворкингом, практикой английского языка и квизом с призами.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2026-12-23",
+  "end_date": "2026-12-23",
+  "deadline": "",
+  "who": "все желающие от 14 лет",
+  "prize": "призы победителям квиза",
+  "flags": [
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 5,
+  "why": "Офлайн-событие в Алматы, хорошая возможность попрактиковать разговорный английский с носителями, но не связано с IT или бизнесом.",
+  "link": "https://docs.google.com/forms/d/e/1FAIpQLSf7JSz6R6UMFcFXENxuu7u1k-xtSiInojDf5s-2rO7d0KHUZw/viewform",
+  "post_url": "https://t.me/asmsalmaty/5277",
+  "source": "@asmsalmaty",
+  "id": "8b27383e40",
+  "sources": [
+   "@asmsalmaty"
+  ],
+  "first_seen": "2026-12-18T04:16:44.841250+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Онлайн-разбор «Год с AI-агентами в проде: что работает, что нет»",
+  "kind": "meetup",
+  "summary": "Практический разбор архитектуры соло-фаундера и интеграции AI-агентов (Cline, Claude Code, MCP) в реальный цикл разработки.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-22",
+  "end_date": "2026-12-22",
+  "deadline": "",
+  "who": "разработчики, продакт-лиды, начинающие фаундеры",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Полезный практический разбор по стеку AI-агентов и соло-предпринимательству, онлайн, формат вебинара.",
+  "link": "",
+  "post_url": "https://astanahub.com/ru/event/god-s-ai-agentami-v-prode-chto-rabotaet-chto-net-60-min-razbora-15-q-a",
+  "source": "Astana Hub (календарь)",
+  "id": "7e3ad540a5",
+  "sources": [
+   "Astana Hub (календарь)"
+  ],
+  "first_seen": "2026-12-18T04:16:44.855790+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Мастер-класс «От исследовательской идеи до научной публикации: AI как научный ассистент»",
+  "kind": "meetup",
+  "summary": "Практический вебинар о применении AI-инструментов для сбора данных, анализа литературы и написания исследовательских работ.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-21",
+  "end_date": "2026-12-21",
+  "deadline": "",
+  "who": "студенты, исследователи, разработчики",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 5,
+  "why": "Бесплатный вебинар по инструментам ИИ для академических задач, формат доклада.",
+  "link": "",
+  "post_url": "https://astanahub.com/ru/event/ot-issledovatelskoi-idei-do-nauchnoi-publikatsii-kak-ispolzovat-iskusstvennyi-intellekt-v-kachestve-personalnogo-nauchnogo-assistenta",
+  "source": "Astana Hub (календарь)",
+  "id": "c950f0b5e9",
+  "sources": [
+   "Astana Hub (календарь)"
+  ],
+  "first_seen": "2026-12-18T04:16:44.869130+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
