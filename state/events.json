@@ -12414,8 +12414,8 @@
   "summary": "Международный чемпионат кейсов по направлениям STEM & ICT и Economics & Business с финалом в Алматы.",
   "city": "Алматы",
   "online": true,
-  "start_date": "",
-  "end_date": "",
+  "start_date": "2027-01-05",
+  "end_date": "2027-01-20",
   "deadline": "2027-01-05",
   "who": "Девушки от 10 до 20 лет",
   "prize": "Ценный опыт и призы от организаторов",
@@ -12430,7 +12430,8 @@
   "source": "@startupchoyxona",
   "id": "d4c3034257",
   "sources": [
-   "@startupchoyxona"
+   "@startupchoyxona",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-12-07T04:10:45.699604+00:00",
   "sent_at": "2026-12-10T06:18:38.754416+00:00",
@@ -17027,7 +17028,7 @@
    "@asmsalmaty"
   ],
   "first_seen": "2026-12-24T23:31:06.294543+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-25T04:12:04.436655+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -17140,7 +17141,7 @@
    "@mentoria_organization"
   ],
   "first_seen": "2026-12-24T23:31:06.474687+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-25T04:12:04.436655+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -17487,7 +17488,7 @@
    "@dsmlkz_news"
   ],
   "first_seen": "2026-12-24T23:31:07.035733+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-25T04:12:04.436655+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -17514,9 +17515,10 @@
    "@startupchoyxona"
   ],
   "first_seen": "2026-12-24T23:31:07.054420+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-25T04:12:04.436655+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Встреча с победителями President Tech Award 2026",
@@ -17596,7 +17598,7 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-12-24T23:31:07.165039+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-25T04:12:04.436655+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -17650,7 +17652,7 @@
    "Devpost"
   ],
   "first_seen": "2026-12-24T23:31:07.208095+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-25T04:12:04.436655+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -17760,6 +17762,33 @@
    "Opportunities for Youth"
   ],
   "first_seen": "2026-12-24T23:31:07.324728+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "BlueDot Impact Deep Field Fellowship 2027",
+  "kind": "project",
+  "summary": "Международная программа по исследованию и безопасности искусственного интеллекта со стипендией и поездкой в Сан-Франциско.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-01-24",
+  "who": "Разработчики и исследователи в сфере AI",
+  "prize": "$10,000 стипендия + оплачиваемая поездка в Сан-Франциско",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Престижная международная программа по AI с солидной стипендией и оплатой дороги, но в посте нет прямой ссылки.",
+  "link": "",
+  "post_url": "https://opportunitydesk.org/2026/12/25/bluedot-impact-deep-field-fellowship-2027/",
+  "source": "Opportunity Desk",
+  "id": "01bb7c1804",
+  "sources": [
+   "Opportunity Desk"
+  ],
+  "first_seen": "2026-12-25T04:11:22.752790+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
