@@ -13190,7 +13190,7 @@
   ],
   "first_seen": "2026-12-09T04:10:37.531658+00:00",
   "sent_at": "2026-12-10T06:18:38.754416+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-26T04:14:45.340029+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -14061,9 +14061,10 @@
    "@mentoria_organization"
   ],
   "first_seen": "2026-12-10T13:10:57.587582+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-26T04:14:45.340029+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "10 лекций от создателей ИИ",
@@ -15320,9 +15321,10 @@
    "Opportunity Desk"
   ],
   "first_seen": "2026-12-16T04:14:41.810483+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-26T04:14:45.340029+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Apache Doris Meetup в Астане",
@@ -17817,9 +17819,10 @@
    "Astana Hub (календарь)"
   ],
   "first_seen": "2026-12-25T13:14:57.086388+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-26T04:14:45.340029+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Бесплатный учебник по решению бизнес-задач от Changellenge",
@@ -17844,7 +17847,7 @@
    "@mentoria_organization"
   ],
   "first_seen": "2026-12-25T13:14:57.117269+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-26T04:14:45.340029+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -17871,7 +17874,7 @@
    "@mentoria_organization"
   ],
   "first_seen": "2026-12-25T13:14:57.145606+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-26T04:14:45.340029+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -17983,7 +17986,7 @@
    "Devpost"
   ],
   "first_seen": "2026-12-25T13:14:57.213907+00:00",
-  "sent_at": null,
+  "sent_at": "dupe",
   "reminded_at": null,
   "feedback": null
  }

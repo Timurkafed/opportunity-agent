@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-25T13:15:18.818715+00:00",
- "gemini_calls_last_run": 7,
+ "last_run": "2026-12-26T04:14:45.340067+00:00",
+ "gemini_calls_last_run": 4,
  "tg_offset": 992753199,
  "chat_id": 841226328,
  "sources": {
@@ -46,7 +46,7 @@
   },
   "Taikai": {
    "errors_in_row": 0,
-   "last_new": "2026-12-25T13:15"
+   "last_new": "2026-12-26T04:14"
   },
   "@aiesecinalmaty": {
    "errors_in_row": 0,
@@ -164,6 +164,6 @@
    "last_new": "2026-12-25T04:11"
   }
  },
- "saved_at": "2026-12-25T13:15:18.818733+00:00",
+ "saved_at": "2026-12-26T04:14:45.340084+00:00",
  "runner": "cloud"
 }
