@@ -17989,5 +17989,118 @@
   "sent_at": "dupe",
   "reminded_at": null,
   "feedback": null
+ },
+ {
+  "title": "CES 2027",
+  "kind": "startup",
+  "summary": "Возможность для стартапов попасть на крупнейшую тех-выставку в Лас-Вегасе в составе делегации Миссии США в Казахстане.",
+  "city": "Лас-Вегас",
+  "online": false,
+  "start_date": "2027-01-06",
+  "end_date": "2027-01-09",
+  "deadline": "2026-12-27",
+  "who": "Стартапы, ориентированные на рынок США",
+  "prize": "Участие в составе официальной делегации",
+  "flags": [
+   "needs_project"
+  ],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Отличный шанс для фаундеров выйти на американский рынок, дедлайн близко, подходит для гражданина Казахстана.",
+  "link": "https://docs.google.com/forms/d/e/1FAIpQLSef5H0yIBJPd77ACruApNiQ4D4aoy14FeufLbCsndmQsG7CfQ/viewform",
+  "post_url": "https://t.me/astana_hub/7663",
+  "source": "@astana_hub",
+  "id": "090fbefa12",
+  "sources": [
+   "@astana_hub"
+  ],
+  "first_seen": "2026-12-26T13:14:51.002605+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "YRI Global Essay Competition 2027",
+  "kind": "contest",
+  "summary": "Международный конкурс научных эссе и предложений проектов для школьников.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-01-10",
+  "who": "Школьники 8–12 классов",
+  "prize": "Полный грант ($2,997) на научную программу YRI Fellowship",
+  "flags": [
+   "school_only"
+  ],
+  "is_freebie": false,
+  "score": 2,
+  "why": "Конкурс только для школьников, а пользователю 20 лет.",
+  "link": "https://www.yriscience.com/research-proposal-competition",
+  "post_url": "https://t.me/mentoria_organization/931",
+  "source": "@mentoria_organization",
+  "id": "f499633d87",
+  "sources": [
+   "@mentoria_organization"
+  ],
+  "first_seen": "2026-12-26T13:14:51.025275+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "iF DESIGN STUDENT AWARD 2027",
+  "kind": "contest",
+  "summary": "Международный конкурс дизайна и концептов для решения целей устойчивого развития ООН.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-02-03",
+  "who": "Студенты и недавние выпускники",
+  "prize": "Общий призовой фонд 50 000 евро",
+  "flags": [],
+  "is_freebie": false,
+  "score": 9,
+  "why": "Пользователь хотел попробовать себя в дизайне и презентациях, отличный международный онлайн-конкурс для студентов.",
+  "link": "https://ifdesign.com/en/if-magazine/newsroom/applications-for-the-if-design-student-award-are-now-open-for-entries-from-all-over-the-globe",
+  "post_url": "https://t.me/mentoria_organization/933",
+  "source": "@mentoria_organization",
+  "id": "a764879924",
+  "sources": [
+   "@mentoria_organization"
+  ],
+  "first_seen": "2026-12-26T13:14:51.046209+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "GENESIS 2027",
+  "kind": "hackathon",
+  "summary": "Международный онлайн-хакатон по направлениям разработки, дизайна, Data & AI и предпринимательства.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2027-01-03",
+  "end_date": "2027-01-07",
+  "deadline": "2027-01-02",
+  "who": "Разработчики, дизайнеры, предприниматели (индивидуально или команда до 5 человек)",
+  "prize": "Призовой фонд $4 000",
+  "flags": [],
+  "is_freebie": false,
+  "score": 10,
+  "why": "Идеально подходит под профиль: хакатон, онлайн, есть направления дизайна, бизнеса и программирования, денежные призы.",
+  "link": "https://genesis.smartsng.dev/",
+  "post_url": "https://t.me/startupchoyxona/4085",
+  "source": "@startupchoyxona",
+  "id": "3caec81fda",
+  "sources": [
+   "@startupchoyxona"
+  ],
+  "first_seen": "2026-12-26T13:14:51.052646+00:00",
+  "sent_at": "2026-12-26T13:14:58.546250+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
  }
 ]
