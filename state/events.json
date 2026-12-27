@@ -3944,8 +3944,8 @@
   "summary": "Национальный конкурс студенческих технологических проектов, где можно продемонстрировать свои инновационные разработки.",
   "city": "Онлайн",
   "online": true,
-  "start_date": "",
-  "end_date": "",
+  "start_date": "2026-12-27",
+  "end_date": "2027-01-03",
   "deadline": "2026-12-15",
   "who": "Студенты инженерных, последипломных, бакалаврских, управленческих, медицинских, юридических, художественных, коммерческих, научных и других специальностей",
   "prize": "",
@@ -3954,14 +3954,15 @@
    "rf_only"
   ],
   "is_freebie": false,
-  "score": 5,
+  "score": 9,
   "why": "Конкурс проектов, подходит для получения опыта, но ориентирован на студентов из Индии, что снижает шансы на участие.",
   "link": "",
   "post_url": "https://unstop.com/hackathons/buildfest-2026-learnix-labs-1814814",
   "source": "Unstop",
   "id": "cfe6247f62",
   "sources": [
-   "Unstop"
+   "Unstop",
+   "Devpost"
   ],
   "first_seen": "2026-11-20T12:14:51.282263+00:00",
   "sent_at": null,
@@ -15492,9 +15493,10 @@
    "ETHGlobal"
   ],
   "first_seen": "2026-12-16T13:12:30.298577+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-27T13:13:32.367226+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "ETHGlobal New York 2027",
@@ -18130,5 +18132,34 @@
   "reminded_at": null,
   "feedback": null,
   "tier": "top"
+ },
+ {
+  "title": "Commonwealth Young Leaders Fellowship 2027",
+  "kind": "forum",
+  "summary": "Международная лидерская программа с недельной поездкой в Лондон.",
+  "city": "Лондон",
+  "online": false,
+  "start_date": "2027-03-08",
+  "end_date": "",
+  "deadline": "2027-01-05",
+  "who": "Молодые лидеры до 35 лет из стран Содружества",
+  "prize": "Поездка в Лондон и менторство",
+  "flags": [
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Интересная международная программа с оплатой поездки в Лондон.",
+  "link": "https://cwlac.org/young-leaders-fellowship/",
+  "post_url": "https://opportunitiesforyouth.org/2026/12/27/commonwealth-young-leaders-fellowship-2027-eligibility-benefits-and-how-to-apply/",
+  "source": "Opportunities for Youth",
+  "id": "891c2cba09",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-12-27T13:13:24.370400+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
  }
 ]
