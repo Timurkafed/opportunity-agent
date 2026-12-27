@@ -18015,7 +18015,7 @@
    "@astana_hub"
   ],
   "first_seen": "2026-12-26T13:14:51.002605+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-27T04:13:46.727251+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -18071,7 +18071,7 @@
    "@mentoria_organization"
   ],
   "first_seen": "2026-12-26T13:14:51.046209+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-27T04:13:46.727251+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -18099,6 +18099,34 @@
   ],
   "first_seen": "2026-12-26T13:14:51.052646+00:00",
   "sent_at": "2026-12-26T13:14:58.546250+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
+ },
+ {
+  "title": "Coca-Cola Belesteri 2026",
+  "kind": "contest",
+  "summary": "Конкурс бизнес-идей с грантами по 1 млн тенге для молодых предпринимателей Казахстана.",
+  "city": "Казахстан",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2026-12-28",
+  "who": "Молодежь 18-30 лет, граждане РК",
+  "prize": "1 000 000 ₸",
+  "flags": [],
+  "is_freebie": false,
+  "score": 9,
+  "why": "Отличная возможность получить грант для начинающих в Казахстане, подходит по возрасту и гражданству.",
+  "link": "https://ccb.kz/",
+  "post_url": "https://t.me/startupchoyxona/4088",
+  "source": "@startupchoyxona",
+  "id": "b22b6acf0e",
+  "sources": [
+   "@startupchoyxona"
+  ],
+  "first_seen": "2026-12-27T04:13:39.868020+00:00",
+  "sent_at": "2026-12-27T04:13:46.727251+00:00",
   "reminded_at": null,
   "feedback": null,
   "tier": "top"
