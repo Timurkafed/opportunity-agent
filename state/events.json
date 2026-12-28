@@ -17273,7 +17273,7 @@
   "city": "Онлайн",
   "online": true,
   "start_date": "",
-  "end_date": "",
+  "end_date": "2027-05-28",
   "deadline": "2027-01-10",
   "who": "подростки 13–19 лет",
   "prize": "По 10 000 USD для региональных победителей",
@@ -17281,14 +17281,15 @@
    "age_limit"
   ],
   "is_freebie": false,
-  "score": 4,
+  "score": 6,
   "why": "Возрастное ограничение до 19 лет включительно, пользователю 20.",
   "link": "https://www.theearthprize.org/",
   "post_url": "https://t.me/mentoria_organization/916",
   "source": "@mentoria_organization",
   "id": "060195748b",
   "sources": [
-   "@mentoria_organization"
+   "@mentoria_organization",
+   "Opportunities for Youth"
   ],
   "first_seen": "2026-12-24T23:31:06.682136+00:00",
   "sent_at": null,
@@ -18277,5 +18278,86 @@
   "reminded_at": null,
   "feedback": null,
   "tier": "top"
+ },
+ {
+  "title": "Café Monid Meetup in Astana",
+  "kind": "meetup",
+  "summary": "Первый официальный митап Monid в Астане для разработчиков и фаундеров с бесплатной едой и кредитами на сервисы.",
+  "city": "Астана",
+  "online": false,
+  "start_date": "2027-01-21",
+  "end_date": "2027-01-21",
+  "deadline": "",
+  "who": "Разработчики, фаундеры, IT-специалисты",
+  "prize": "$20 в кредитах Monid",
+  "flags": [],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Отличный очный митап в Астане для программистов с бонусами и нетворкингом.",
+  "link": "",
+  "post_url": "https://t.me/startupVGlobal/389",
+  "source": "@startupVGlobal",
+  "id": "b5391540fd",
+  "sources": [
+   "@startupVGlobal"
+  ],
+  "first_seen": "2026-12-28T13:11:26.290775+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Codeforces Good Bye 2026",
+  "kind": "contest",
+  "summary": "Заключительное онлайн-соревнование по программированию на платформе Codeforces в 2026 году.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-29",
+  "end_date": "2026-12-29",
+  "deadline": "2026-12-29",
+  "who": "Программисты с любым уровнем подготовки",
+  "prize": "Повышение рейтинга на Codeforces",
+  "flags": [],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Крупный онлайн-контест по программированию, полезный для практики, хоть и не олимпиадный профиль.",
+  "link": "https://codeforces.com/contests/2301",
+  "post_url": "https://t.me/startupchoyxona/4091",
+  "source": "@startupchoyxona",
+  "id": "d999b128d3",
+  "sources": [
+   "@startupchoyxona"
+  ],
+  "first_seen": "2026-12-28T13:11:26.299760+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Хакатон CrackerHacks",
+  "kind": "hackathon",
+  "summary": "Онлайн-хакатон на платформе Devpost по направлениям Education, Gaming и Web.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-20",
+  "end_date": "2026-12-30",
+  "deadline": "2026-12-30",
+  "who": "Разработчики, все желающие",
+  "prize": "$335",
+  "flags": [],
+  "is_freebie": false,
+  "score": 9,
+  "why": "Идеально подходит под интерес к хакатонам, проходит онлайн, дедлайн совсем скоро.",
+  "link": "",
+  "post_url": "https://cracklehacks.devpost.com/",
+  "source": "Devpost",
+  "id": "2c84001f4b",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-12-28T13:11:26.308527+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
  }
 ]
