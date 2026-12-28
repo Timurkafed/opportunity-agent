@@ -14535,7 +14535,7 @@
   ],
   "first_seen": "2026-12-12T04:13:24.218800+00:00",
   "sent_at": "2026-12-14T04:13:28.239623+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-28T04:11:17.789654+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -17818,7 +17818,8 @@
   "id": "12b8a67e0e",
   "sources": [
    "@techgardenalmaty",
-   "Astana Hub (календарь)"
+   "Astana Hub (календарь)",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-12-25T13:14:57.086388+00:00",
   "sent_at": "2026-12-26T04:14:45.340029+00:00",
@@ -17893,14 +17894,15 @@
   "prize": "",
   "flags": [],
   "is_freebie": false,
-  "score": 5,
+  "score": 6,
   "why": "Онлайн-встреча казахстанского тех-комьюнити, полезно для нетворкинга, но это формат регулярного созвона.",
   "link": "https://luma.com/0j8gx7i1",
   "post_url": "https://t.me/superteamkz/488",
   "source": "@superteamkz",
   "id": "89271cc5ba",
   "sources": [
-   "@superteamkz"
+   "@superteamkz",
+   "@hackathon_kz"
   ],
   "first_seen": "2026-12-25T13:14:57.156510+00:00",
   "sent_at": null,
@@ -18129,7 +18131,7 @@
   ],
   "first_seen": "2026-12-27T04:13:39.868020+00:00",
   "sent_at": "2026-12-27T04:13:46.727251+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-28T04:11:17.789654+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -18158,8 +18160,122 @@
    "Opportunities for Youth"
   ],
   "first_seen": "2026-12-27T13:13:24.370400+00:00",
+  "sent_at": "2026-12-28T04:11:17.789654+00:00",
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Shoqan Hackathon 2027",
+  "kind": "hackathon",
+  "summary": "Школьный хакатон в Алматы по решению кейсов от Documentolog и Galamat Tech.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2027-01-08",
+  "end_date": "2027-01-08",
+  "deadline": "",
+  "who": "Команды 7-12 классов",
+  "prize": "5 000 000 ₸ призовой фонд",
+  "flags": [
+   "school_only",
+   "paid"
+  ],
+  "is_freebie": false,
+  "score": 3,
+  "why": "Событие только для школьников, а тебе 20 лет.",
+  "link": "https://hackathon.kz/event?slug=shoqan-hackathon-2027",
+  "post_url": "https://t.me/hackathon_kz/254",
+  "source": "@hackathon_kz",
+  "id": "8e6f379d1e",
+  "sources": [
+   "@hackathon_kz"
+  ],
+  "first_seen": "2026-12-28T04:11:10.822543+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
+ },
+ {
+  "title": "Митап: От требований до IT-решения",
+  "kind": "meetup",
+  "summary": "Онлайн-митап о трансформации бизнес-требований в готовые IT-решения.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-28",
+  "end_date": "2026-12-28",
+  "deadline": "",
+  "who": "Все желающие",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Интересный онлайн-митап по разработке, можно посмотреть.",
+  "link": "https://hackathon.kz/event?slug=requirements-to-it-solution-dec-2026",
+  "post_url": "https://t.me/hackathon_kz/256",
+  "source": "@hackathon_kz",
+  "id": "13658b244f",
+  "sources": [
+   "@hackathon_kz"
+  ],
+  "first_seen": "2026-12-28T04:11:10.832790+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Митап: Автоматизация HR с AI",
+  "kind": "meetup",
+  "summary": "Онлайн-встреча, посвященная применению искусственного интеллекта в HR-процессах.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-28",
+  "end_date": "2026-12-28",
+  "deadline": "",
+  "who": "Все желающие",
+  "prize": "",
+  "flags": [
+   "sales_hr"
+  ],
+  "is_freebie": false,
+  "score": 5,
+  "why": "Тема HR и AI, проходит онлайн.",
+  "link": "https://hackathon.kz/event?slug=life-hcm-ai-hr-dec-2026",
+  "post_url": "https://t.me/hackathon_kz/256",
+  "source": "@hackathon_kz",
+  "id": "97e17db640",
+  "sources": [
+   "@hackathon_kz"
+  ],
+  "first_seen": "2026-12-28T04:11:10.842109+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "VentureForge: Winter Break Startup Challenge",
+  "kind": "hackathon",
+  "summary": "Онлайн хакатон для создания стартапов в период зимних каникул.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-27",
+  "end_date": "2027-01-03",
+  "deadline": "2027-01-03",
+  "who": "Разработчики, начинающие",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Онлайн-хакатон, отлично подходит под твои интересы к билдингу и стартапам.",
+  "link": "",
+  "post_url": "https://ventureforge.devpost.com/",
+  "source": "Devpost",
+  "id": "50b30c6c3c",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-12-28T04:11:10.876499+00:00",
+  "sent_at": "2026-12-28T04:11:17.789654+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
  }
 ]
