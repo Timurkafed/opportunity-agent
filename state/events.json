@@ -16866,7 +16866,8 @@
   "source": "@hackathon_kz",
   "id": "5115548fc2",
   "sources": [
-   "@hackathon_kz"
+   "@hackathon_kz",
+   "Astana Hub (календарь)"
   ],
   "first_seen": "2026-12-24T23:31:06.121864+00:00",
   "sent_at": null,
@@ -17841,7 +17842,7 @@
   "prize": "",
   "flags": [],
   "is_freebie": true,
-  "score": 6,
+  "score": 7,
   "why": "Полезный бесплатный материал по кейс-чемпионатам и консалтингу — прямо попадает в интерес к бизнес-кейсам.",
   "link": "https://clck.ru/3XrExs",
   "post_url": "https://t.me/mentoria_organization/928",
@@ -18409,7 +18410,8 @@
   "source": "@uppertunity",
   "id": "b7d8d0b5e1",
   "sources": [
-   "@uppertunity"
+   "@uppertunity",
+   "@startup_course_com"
   ],
   "first_seen": "2026-12-29T04:11:29.456852+00:00",
   "sent_at": null,
@@ -18439,6 +18441,143 @@
    "Devpost"
   ],
   "first_seen": "2026-12-29T04:11:29.485417+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Бесплатный тест спутникового интернета Starlink Direct-to-Cell",
+  "kind": "freebie",
+  "summary": "Абоненты Beeline в Казахстане могут бесплатно подключить пакет спутниковой связи Starlink Mobile с безлимитным интернетом до 31 января 2027 года.",
+  "city": "Казахстан",
+  "online": false,
+  "start_date": "2026-12-29",
+  "end_date": "2027-01-31",
+  "deadline": "2027-01-31",
+  "who": "абоненты Beeline в Казахстане с iPhone 13 и новее",
+  "prize": "Бесплатный безлимитный интернет и 10 SMS через Starlink",
+  "flags": [],
+  "is_freebie": true,
+  "score": 5,
+  "why": "Бесплатная полезная акция в Казахстане, но требует совместимого устройства и определенного оператора.",
+  "link": "https://www.gov.kz/org/maidd/press/news/details/1357870?lang=ru",
+  "post_url": "https://t.me/techozimiz/3030",
+  "source": "@techozimiz",
+  "id": "ddfe093a1d",
+  "sources": [
+   "@techozimiz"
+  ],
+  "first_seen": "2026-12-29T13:15:52.080675+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Hult Prize 2027",
+  "kind": "startup",
+  "summary": "Международный студенческий конкурс социальных стартапов, где можно побороться за инвестиции до $1 млн даже со стадией идеи.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-02-28",
+  "who": "Студенты бакалавриата, магистратуры и докторантуры от 18 лет в командах от 2 до 4 человек",
+  "prize": "До $1 000 000 инвестиций",
+  "flags": [
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Идеально подходит под цели попробовать бизнес и презентации; можно подать проект на стадии идеи, огромный приз, открыто для студентов.",
+  "link": "https://www.hultprize.org/register",
+  "post_url": "https://t.me/startupchoyxona/4094",
+  "source": "@startupchoyxona",
+  "id": "82322952a5",
+  "sources": [
+   "@startupchoyxona"
+  ],
+  "first_seen": "2026-12-29T13:15:52.095677+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+  "kind": "hackathon",
+  "summary": "Онлайн-хакатон для начинающих по разработке решений в сфере онкологии и цифрового здравоохранения.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-19",
+  "end_date": "2027-01-06",
+  "deadline": "2027-01-06",
+  "who": "Все желающие разработчики, подходит для начинающих",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Любимый формат хакатона на Devpost в онлайне, но призовой фонд отсутствует и дедлайн уже близко.",
+  "link": "",
+  "post_url": "https://codethecure-winter-hackathon.devpost.com/",
+  "source": "Devpost",
+  "id": "64e7a6aee9",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-12-29T13:15:52.110963+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Презентация маркетплейса Qajet Duken",
+  "kind": "meetup",
+  "summary": "Официальная презентация нового казахстанского маркетплейса и деловой нетворкинг с предпринимателями и экспертами.",
+  "city": "Алматы",
+  "online": false,
+  "start_date": "2027-01-10",
+  "end_date": "2027-01-10",
+  "deadline": "",
+  "who": "Предприниматели, IT-специалисты, все интересующиеся e-commerce",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Очно в Алматы, хорошая возможность для нетворкинга в сфере e-commerce и бизнеса, но формат презентационный.",
+  "link": "https://wa.me/77009005646",
+  "post_url": "https://astanahub.com/ru/event/qajet-duken-novyi-etap-elektronnoi-kommertsii-v-kazakhstane",
+  "source": "Astana Hub (календарь)",
+  "id": "23495a576e",
+  "sources": [
+   "Astana Hub (календарь)"
+  ],
+  "first_seen": "2026-12-29T13:15:52.120913+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "PRISM AI Safety Research Fellowship 2027",
+  "kind": "project",
+  "summary": "16-недельная дистанционная международная программа исследований по безопасности искусственного интеллекта под руководством менторов.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2027-01-31",
+  "end_date": "2027-05-23",
+  "deadline": "",
+  "who": "Начинающие исследователи и разработчики в области ИИ",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Международная онлайн-программа с менторством и командной работой, дает хороший опыт в резюме, но уклон в академические исследования.",
+  "link": "https://airtable.com/appBASJ7ePy9Suyuv/pagdYlcTLf5JsOUcl/form",
+  "post_url": "https://opportunitiesforyouth.org/2026/12/29/prism-ai-safety-research-fellowship-2027-fully-remote-international-research-opportunity-for-aspiring-ai-researchers/",
+  "source": "Opportunities for Youth",
+  "id": "d68c8676e8",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-12-29T13:15:52.141745+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
