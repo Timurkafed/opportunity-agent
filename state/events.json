@@ -18302,7 +18302,7 @@
    "@startupVGlobal"
   ],
   "first_seen": "2026-12-28T13:11:26.290775+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-29T04:11:40.848436+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -18329,7 +18329,7 @@
    "@startupchoyxona"
   ],
   "first_seen": "2026-12-28T13:11:26.299760+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-29T04:11:40.848436+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -18356,6 +18356,89 @@
    "Devpost"
   ],
   "first_seen": "2026-12-28T13:11:26.308527+00:00",
+  "sent_at": "2026-12-29T04:11:40.848436+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
+ },
+ {
+  "title": "Neighborhood Hacks: Accessibility Challenge 2027",
+  "kind": "hackathon",
+  "summary": "Бесплатный онлайн-хакатон по созданию доступных технологий для людей с инвалидностью с крупным призовым фондом.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2027-01-15",
+  "end_date": "2027-01-19",
+  "deadline": "2027-01-19",
+  "who": "Школьники, студенты и магистранты от 13 лет",
+  "prize": "$67 391",
+  "flags": [],
+  "is_freebie": false,
+  "score": 9,
+  "why": "Отличный онлайн-хакатон с крупными призами, в котором ты можешь участвовать из Алматы.",
+  "link": "https://hackathon.kz/event?slug=neighborhood-hacks-accessibility-2027",
+  "post_url": "https://t.me/hackathon_kz/257",
+  "source": "@hackathon_kz",
+  "id": "b600f8329f",
+  "sources": [
+   "@hackathon_kz"
+  ],
+  "first_seen": "2026-12-29T04:11:29.443954+00:00",
+  "sent_at": "2026-12-29T04:11:40.848436+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
+ },
+ {
+  "title": "Technical Leadership Meetup: AI-агенты",
+  "kind": "meetup",
+  "summary": "Митап о влиянии AI-агентов на разработку и карьеру инженера, а также об архитектуре систем.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-12-29",
+  "end_date": "2026-12-29",
+  "deadline": "",
+  "who": "Разработчики middle+",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Полезный технический митап об AI в разработке, но ориентирован на более опытных спецов.",
+  "link": "http://hardsoftskills.dev/meetup_technical_leader_221226?utm_source=startup.vg",
+  "post_url": "https://t.me/uppertunity/745",
+  "source": "@uppertunity",
+  "id": "b7d8d0b5e1",
+  "sources": [
+   "@uppertunity"
+  ],
+  "first_seen": "2026-12-29T04:11:29.456852+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Хакатон Devpost: HackTheFashion Global'26",
+  "kind": "hackathon",
+  "summary": "Международный онлайн-хакатон с фокусом на ИИ и AR/VR в сфере моды.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-01-21",
+  "who": "Все желающие",
+  "prize": "$5,000",
+  "flags": [],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Онлайн-хакатон на Devpost, подходит под твой профиль и интересы к ИИ.",
+  "link": "",
+  "post_url": "https://hackthefashion-global-26.devpost.com/",
+  "source": "Devpost",
+  "id": "c470505911",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-12-29T04:11:29.485417+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
