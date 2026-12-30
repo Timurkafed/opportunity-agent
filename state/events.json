@@ -18105,7 +18105,7 @@
   ],
   "first_seen": "2026-12-26T13:14:51.052646+00:00",
   "sent_at": "2026-12-26T13:14:58.546250+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-30T04:11:51.330777+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -18358,7 +18358,7 @@
   ],
   "first_seen": "2026-12-28T13:11:26.308527+00:00",
   "sent_at": "2026-12-29T04:11:40.848436+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-30T04:11:51.330777+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -18468,7 +18468,7 @@
    "@techozimiz"
   ],
   "first_seen": "2026-12-29T13:15:52.080675+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-30T04:11:51.330777+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -18497,9 +18497,10 @@
    "@startupchoyxona"
   ],
   "first_seen": "2026-12-29T13:15:52.095677+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-30T04:11:51.330777+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
@@ -18579,6 +18580,88 @@
   ],
   "first_seen": "2026-12-29T13:15:52.141745+00:00",
   "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Хакатон Devpost: BeyondTomorrow Summit",
+  "kind": "hackathon",
+  "summary": "Онлайн-хакатон по направлениям Enterprise, Fintech и Health с денежным призом.",
+  "city": "Online",
+  "online": true,
+  "start_date": "2026-12-29",
+  "end_date": "2027-01-03",
+  "deadline": "2027-01-03",
+  "who": "Разработчики и энтузиасты",
+  "prize": "$1,750",
+  "flags": [],
+  "is_freebie": false,
+  "score": 9,
+  "why": "Отличный онлайн-хакатон, полностью подходит по навыкам и интересам, дедлайн близко.",
+  "link": "",
+  "post_url": "https://beyondtomorrow-summit.devpost.com/",
+  "source": "Devpost",
+  "id": "33311be08a",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2026-12-30T04:11:43.410262+00:00",
+  "sent_at": "2026-12-30T04:11:51.330777+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
+ },
+ {
+  "title": "Global Talent | IT, QA & Product Testing",
+  "kind": "internship",
+  "summary": "Международная стажировка по тестированию ПО и QA в Румынии от AIESEC.",
+  "city": "Клуж-Напока, Румыния",
+  "online": false,
+  "start_date": "2027-03-01",
+  "end_date": "2027-04-23",
+  "deadline": "",
+  "who": "Студенты и молодые специалисты с английским и базовыми знанием веб-приложений",
+  "prize": "Проживание и лидерские тренинги бесплатно",
+  "flags": [],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Интересная стажировка за рубежом в сфере IT, но требуется оплата оргвзноса 120 000 ₸ и расходы на дорогу.",
+  "link": "https://aiesec.org/opportunity/global-talent/1340207",
+  "post_url": "https://t.me/aieseckz/1010",
+  "source": "@aieseckz",
+  "id": "9e118180fc",
+  "sources": [
+   "@aieseckz"
+  ],
+  "first_seen": "2026-12-30T04:11:43.422225+00:00",
+  "sent_at": "2026-12-30T04:11:51.330777+00:00",
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "MPIA Summer Internship 2027",
+  "kind": "internship",
+  "summary": "Исследовательская стажировка в Германии в Институте Макса Планка для студентов.",
+  "city": "Гейдельберг, Германия",
+  "online": false,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-01-14",
+  "who": "Студенты бакалавриата и магистратуры",
+  "prize": "€1 000 в месяц и поддержка на поездку",
+  "flags": [],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Престижная научная стажировка с оплатой, но больше подходит профильным студентам-физикам/астрономам.",
+  "link": "https://t.me/amaltapeducation/1774",
+  "post_url": "https://t.me/mentoria_organization/955",
+  "source": "@mentoria_organization",
+  "id": "dff91b16f2",
+  "sources": [
+   "@mentoria_organization"
+  ],
+  "first_seen": "2026-12-30T04:11:43.443182+00:00",
+  "sent_at": "2026-12-30T04:11:51.330777+00:00",
   "reminded_at": null,
   "feedback": null
  }
