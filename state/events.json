@@ -2433,7 +2433,8 @@
   "id": "b44e043819",
   "sources": [
    "Devpost",
-   "@hackathon_kz"
+   "@hackathon_kz",
+   "@startupchoyxona"
   ],
   "first_seen": "2026-11-19T12:23:22.480903+00:00",
   "sent_at": "2026-11-21T04:10:45.971270+00:00",
@@ -11221,7 +11222,8 @@
   "id": "fa64132ce2",
   "sources": [
    "Devpost",
-   "@hackathon_kz"
+   "@hackathon_kz",
+   "@startupchoyxona"
   ],
   "first_seen": "2026-12-02T04:11:29.751592+00:00",
   "sent_at": "2026-12-02T04:11:37.308123+00:00",
@@ -18662,6 +18664,178 @@
   ],
   "first_seen": "2026-12-30T04:11:43.443182+00:00",
   "sent_at": "2026-12-30T04:11:51.330777+00:00",
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Cloud9 × JetBrains Hackathon",
+  "kind": "hackathon",
+  "summary": "Создайте инструмент для анализа матчей киберспорта или мини-игру с использованием инструментов JetBrains.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-01-13",
+  "who": "Совершеннолетние участники из Центральной Азии",
+  "prize": "$25 000",
+  "flags": [],
+  "is_freebie": false,
+  "score": 9,
+  "why": "Интересный онлайн-хакатон с крупным призовым фондом и удобным форматом для программиста.",
+  "link": "https://cloud9.devpost.com/",
+  "post_url": "https://t.me/startupchoyxona/4097",
+  "source": "@startupchoyxona",
+  "id": "0452fde950",
+  "sources": [
+   "@startupchoyxona"
+  ],
+  "first_seen": "2026-12-30T13:15:45.802131+00:00",
+  "sent_at": "2026-12-30T13:15:57.324454+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
+ },
+ {
+  "title": "AI-хакатон APEX HQ Hackathon",
+  "kind": "hackathon",
+  "summary": "Создайте AI-прототип для образования, финансов или экологии с офлайн-финалом в Астане.",
+  "city": "Астана",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-01-15",
+  "who": "Школьники 12–18 лет (команды от 2 до 4 человек)",
+  "prize": "1 000 000+ ₸",
+  "flags": [
+   "school_only",
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 3,
+  "why": "Хакатон предназначен только для школьников до 18 лет, а пользователю 20.",
+  "link": "https://apexhq.space/",
+  "post_url": "https://t.me/mentoria_organization/958",
+  "source": "@mentoria_organization",
+  "id": "9954a5373a",
+  "sources": [
+   "@mentoria_organization"
+  ],
+  "first_seen": "2026-12-30T13:15:45.861461+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Amgen Scholars Program в Японии",
+  "kind": "internship",
+  "summary": "Летняя исследовательская стажировка по биотехнологиям в Киотском университете с полным покрытием расходов.",
+  "city": "Киото, Япония",
+  "online": false,
+  "start_date": "2027-07-01",
+  "end_date": "2027-09-01",
+  "deadline": "2027-02-01",
+  "who": "Студенты бакалавриата из стран Азии",
+  "prize": "Проживание, стипендия 180 000 иен, авиабилеты",
+  "flags": [],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Оплачиваемая зарубежная стажировка для студентов с полным покрытием дороги и проживания.",
+  "link": "https://t.me/amaltapeducation/1775",
+  "post_url": "https://t.me/mentoria_organization/956",
+  "source": "@mentoria_organization",
+  "id": "80e1f439f8",
+  "sources": [
+   "@mentoria_organization"
+  ],
+  "first_seen": "2026-12-30T13:15:45.902309+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Amgen Scholars Program в Сингапуре",
+  "kind": "internship",
+  "summary": "Летняя стажировка по биомедицине в Национальном университете Сингапура.",
+  "city": "Сингапур",
+  "online": false,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-02-01",
+  "who": "Студенты бакалавриата из стран Азии",
+  "prize": "Проживание, стипендия 6 000 SGD, авиабилеты",
+  "flags": [],
+  "is_freebie": false,
+  "score": 8,
+  "why": "Отличная полностью финансируемая стажировка в ведущем вузе с перелетом.",
+  "link": "https://t.me/amaltapeducation/1776",
+  "post_url": "https://t.me/mentoria_organization/959",
+  "source": "@mentoria_organization",
+  "id": "5daab947c5",
+  "sources": [
+   "@mentoria_organization"
+  ],
+  "first_seen": "2026-12-30T13:15:45.933193+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Международный конкурс эссе GRC Solutions for Good 2027",
+  "kind": "contest",
+  "summary": "Конкурс эссе для решения мировых проблем с менторством и публикацией работ.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-01-17",
+  "who": "Школьники со всего мира",
+  "prize": "Менторство и публикация",
+  "flags": [
+   "school_only",
+   "paid"
+  ],
+  "is_freebie": false,
+  "score": 2,
+  "why": "Конкурс для школьников и требует плату за участие.",
+  "link": "https://www.grcglobalgroup.com/2026-high-school-competition-info",
+  "post_url": "https://t.me/mentoria_organization/957",
+  "source": "@mentoria_organization",
+  "id": "1fec86af29",
+  "sources": [
+   "@mentoria_organization"
+  ],
+  "first_seen": "2026-12-30T13:15:45.976103+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Международная программа Tech Girls / Tech Youth 2027",
+  "kind": "forum",
+  "summary": "Программа по технологиям, ИИ и лидерству с поездкой в США.",
+  "city": "США",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "2027-01-12",
+  "who": "Девушки и подростки из Казахстана 15–18 лет",
+  "prize": "Полное финансирование поездки и участия",
+  "flags": [
+   "women_only",
+   "age_limit"
+  ],
+  "is_freebie": false,
+  "score": 3,
+  "why": "Программа только для девушек до 18 лет.",
+  "link": "https://techyouthglobal.org/",
+  "post_url": "https://t.me/mentoria_organization/962",
+  "source": "@mentoria_organization",
+  "id": "61183b541a",
+  "sources": [
+   "@mentoria_organization"
+  ],
+  "first_seen": "2026-12-30T13:15:46.006398+00:00",
+  "sent_at": null,
   "reminded_at": null,
   "feedback": null
  }
