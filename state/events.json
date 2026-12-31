@@ -18278,7 +18278,7 @@
   ],
   "first_seen": "2026-12-28T04:11:10.876499+00:00",
   "sent_at": "2026-12-28T04:11:17.789654+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-31T04:12:15.855939+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -18443,9 +18443,10 @@
    "Devpost"
   ],
   "first_seen": "2026-12-29T04:11:29.485417+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-31T04:12:15.855939+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Бесплатный тест спутникового интернета Starlink Direct-to-Cell",
@@ -18609,7 +18610,7 @@
   ],
   "first_seen": "2026-12-30T04:11:43.410262+00:00",
   "sent_at": "2026-12-30T04:11:51.330777+00:00",
-  "reminded_at": null,
+  "reminded_at": "2026-12-31T04:12:15.855939+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -18748,7 +18749,7 @@
    "@mentoria_organization"
   ],
   "first_seen": "2026-12-30T13:15:45.902309+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-31T04:12:15.855939+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -18775,7 +18776,7 @@
    "@mentoria_organization"
   ],
   "first_seen": "2026-12-30T13:15:45.933193+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-31T04:12:15.855939+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -18836,6 +18837,33 @@
   ],
   "first_seen": "2026-12-30T13:15:46.006398+00:00",
   "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Как стать резидентом Astana Hub",
+  "kind": "meetup",
+  "summary": "Вебинар о том, как получить статус резидента Astana Hub, настроить льготы и подготовить заявку для IT-проекта.",
+  "city": "Астана",
+  "online": true,
+  "start_date": "2026-12-31",
+  "end_date": "2026-12-31",
+  "deadline": "",
+  "who": "IT-предприниматели, разработчики",
+  "prize": "",
+  "flags": [],
+  "is_freebie": false,
+  "score": 7,
+  "why": "Полезный вебинар по экосистеме Astana Hub, проходит онлайн, дедлайнов нет, актуально для старта.",
+  "link": "",
+  "post_url": "https://astanahub.com/ru/event/alatau-hub-vebinar-kak-stat-rezidentom-astana-hub",
+  "source": "Astana Hub (календарь)",
+  "id": "c0d4d3c474",
+  "sources": [
+   "Astana Hub (календарь)"
+  ],
+  "first_seen": "2026-12-31T04:12:10.484543+00:00",
+  "sent_at": "2026-12-31T04:12:15.855939+00:00",
   "reminded_at": null,
   "feedback": null
  }
