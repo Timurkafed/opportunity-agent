@@ -13730,9 +13730,10 @@
    "Opportunity Desk"
   ],
   "first_seen": "2026-12-10T04:13:32.026361+00:00",
-  "sent_at": null,
+  "sent_at": "2026-12-31T13:13:31.754033+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "The Smart Family Fund Grants 2027",
@@ -18864,6 +18865,33 @@
   ],
   "first_seen": "2026-12-31T04:12:10.484543+00:00",
   "sent_at": "2026-12-31T04:12:15.855939+00:00",
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "AI for Good Humanitarian Challenge 2027",
+  "kind": "contest",
+  "summary": "Конкурс ИИ-решений для гуманитарных задач с предоставлением передовых вычислительных ресурсов, GPU и облачных кредитов.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "",
+  "end_date": "",
+  "deadline": "",
+  "who": "исследователи, предприниматели, стартапы и разработчики",
+  "prize": "Облачные кредиты, GPU и техподдержка",
+  "flags": [],
+  "is_freebie": false,
+  "score": 6,
+  "why": "Интересный технологический конкурс с полезными ресурсами для разработки.",
+  "link": "https://sosaic.awardsplatform.com/",
+  "post_url": "https://opportunitiesforyouth.org/2026/12/31/ai-for-good-humanitarian-challenge-2027-apply-for-advanced-ai-gpu-computing-cloud-credits-and-technical-support-to-develop-humanitarian-solutions/",
+  "source": "Opportunities for Youth",
+  "id": "5f28bed3b8",
+  "sources": [
+   "Opportunities for Youth"
+  ],
+  "first_seen": "2026-12-31T13:13:24.477109+00:00",
+  "sent_at": null,
   "reminded_at": null,
   "feedback": null
  }
