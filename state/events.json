@@ -15326,7 +15326,7 @@
   ],
   "first_seen": "2026-12-16T04:14:41.810483+00:00",
   "sent_at": "2026-12-26T04:14:45.340029+00:00",
-  "reminded_at": null,
+  "reminded_at": "2027-01-01T04:14:45.997835+00:00",
   "feedback": null,
   "tier": "top"
  },
@@ -18894,5 +18894,33 @@
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
+ },
+ {
+  "title": "AWS Partnerships re:Imagined - Agents and Automations Hackathon",
+  "kind": "hackathon",
+  "summary": "Участвуй в онлайн-хакатоне от Amazon по машинному обучению и ИИ с призовым фондом $40,000.",
+  "city": "Онлайн",
+  "online": true,
+  "start_date": "2026-11-18",
+  "end_date": "2027-01-20",
+  "deadline": "2027-01-20",
+  "who": "Разработчики, энтузиасты ИИ",
+  "prize": "$40,000",
+  "flags": [],
+  "is_freebie": false,
+  "score": 9,
+  "why": "Отличный онлайн-хакатон по ИИ с крупными призами, совпадает с твоими интересами и опытом в программировании.",
+  "link": "",
+  "post_url": "https://awspartnerautomation.devpost.com/",
+  "source": "Devpost",
+  "id": "1395d836e9",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2027-01-01T04:14:38.923972+00:00",
+  "sent_at": "2027-01-01T04:14:45.997835+00:00",
+  "reminded_at": null,
+  "feedback": null,
+  "tier": "top"
  }
 ]
