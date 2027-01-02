@@ -17092,9 +17092,10 @@
    "@mentoria_organization"
   ],
   "first_seen": "2026-12-24T23:31:06.364948+00:00",
-  "sent_at": null,
+  "sent_at": "2027-01-02T04:10:52.584687+00:00",
   "reminded_at": null,
-  "feedback": null
+  "feedback": null,
+  "tier": "top"
  },
  {
   "title": "Global Youth Science Writing Competition",
@@ -18946,7 +18947,7 @@
    "Devpost"
   ],
   "first_seen": "2027-01-01T13:13:56.983340+00:00",
-  "sent_at": null,
+  "sent_at": "2027-01-02T04:10:52.584687+00:00",
   "reminded_at": null,
   "feedback": null
  },
@@ -19172,6 +19173,33 @@
    "Opportunity Desk"
   ],
   "first_seen": "2027-01-01T13:13:57.234801+00:00",
+  "sent_at": null,
+  "reminded_at": null,
+  "feedback": null
+ },
+ {
+  "title": "Interloop AI Hackathon",
+  "kind": "hackathon",
+  "summary": "Хакатон по разработке решений на базе искусственного интеллекта для кибербезопасности и ритейла с призовым фондом ₹65 000.",
+  "city": "Гуруграм",
+  "online": false,
+  "start_date": "2027-01-01",
+  "end_date": "2027-01-07",
+  "deadline": "2027-01-07",
+  "who": "разработчики, AI-специалисты",
+  "prize": "₹65 000",
+  "flags": [],
+  "is_freebie": false,
+  "score": 2,
+  "why": "Офлайн-хакатон в Индии, дорогу не компенсируют, приз небольшой.",
+  "link": "",
+  "post_url": "https://interloop-ai-hackathon.devpost.com/",
+  "source": "Devpost",
+  "id": "dbc4d9f48b",
+  "sources": [
+   "Devpost"
+  ],
+  "first_seen": "2027-01-02T04:10:27.012668+00:00",
   "sent_at": null,
   "reminded_at": null,
   "feedback": null
